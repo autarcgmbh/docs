@@ -1,0 +1,49 @@
+---
+title: "Heat Loss Estimates for UK Enquiries in autarc"
+sidebarTitle: "Estimate"
+description: "Create a fast, EPC-based heat loss estimate in autarc — heat loss, recommended heat pump, indicative cost, and BUS grant eligibility, ready to send to the customer."
+---
+
+Most enquiries don't need a site visit to get a first answer — they need a credible number, quickly. A **heat loss estimate** gives you exactly that: from the property's address and its EPC, autarc estimates the heat loss, recommends a heat pump, calculates an indicative price, and checks Boiler Upgrade Scheme (BUS) grant eligibility — all in a couple of minutes, ready to send to the customer.
+
+An estimate is not a survey: it works from EPC data and sensible assumptions, and the full [MCS heat loss calculation](/uk/heating/heat-loss-calculation) supersedes it once you've surveyed the property.
+
+**Prerequisites:** heat loss estimates are available to UK companies.
+
+## Where to Create One
+
+- **From anywhere:** click **Create** in the top bar and choose **Heat loss estimate**. Enter the property address (and the UPRN, if you know it) — autarc looks up the EPC and builds the estimate. If no EPC is found, you can continue and enter the property details manually.
+- **On a project:** open the project's **Estimate** tab.
+- **On a lead:** the estimate is part of qualifying an enquiry — the heat loss, cost, and deal amount sit alongside the lead, and sending the estimate is the natural first reply. See [lead management](/uk/administration/lead-management).
+
+{/* screenshot: app=pro route=/projects/:projectId/estimate name=uk-heat-loss-estimate alt="The Estimate tab with the property details, EPC-based heat loss, and cost estimate" */}
+
+## What's in an Estimate
+
+The estimate is organised into three tabs:
+
+<Steps>
+  <Step title="Details">
+    The property details — building type, floor size, floor height, design temperature — pre-filled from the EPC where available, plus the EPC itself with its energy rating and scores. The heat loss is broken down by element (external walls, party walls, windows, floors, roof, ventilation), and every assumed value can be reviewed and amended; **Reset to defaults** brings back the calculated assumptions.
+  </Step>
+  <Step title="Cost estimate">
+    An indicative price built from the recommended heat pump plus your typical additional costs — hardware and materials, site survey, and labour and installation. On a lead, the **Deal amount** auto-fills from the cost estimate and can be overridden.
+  </Step>
+  <Step title="Preview">
+    Exactly what the customer receives. Pick and edit the **Customer email** (the message that's sent) and the **Estimate cover note** (the message shown on the estimate itself) from your templates, then send the estimate by email — to the customer's address and any additional recipients.
+  </Step>
+</Steps>
+
+The customer's estimate also shows the potential impact — estimated bill savings and carbon savings per year — and, where the property qualifies, its **BUS grant eligibility**: autarc checks that the property is in England or Wales and that a fossil-fuel or electric system is being replaced, and shows the reasoning behind the verdict.
+
+## Configure What the Customer Sees
+
+Under **Settings → Product → Estimate** (requires the Manage Company permission) you choose which sections appear in the customer's estimate preview and PDF — estimate overview, impact and savings, the heat-pump explainer, next steps, the recommended heat pump, system design, the cost breakdown, and common questions — and set the default property values used to pre-fill new estimates when the enquiry doesn't provide them.
+
+## From Estimate to Survey
+
+When the customer wants to proceed, the project is already there: the estimate lives on the same project the [MCS heat loss survey](/uk/heating/heat-loss-calculation) continues on, the EPC is already attached, and the [heating design](/uk/heating/heating-design) picks up where the estimate's recommendation left off.
+
+<Tip>
+  The project's **Overview** tab keeps the heat loss estimate to hand even later in the project — useful when the customer asks how the final survey compares with the first figure they saw.
+</Tip>

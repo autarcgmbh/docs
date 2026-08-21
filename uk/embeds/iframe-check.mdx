@@ -1,0 +1,58 @@
+---
+title: "Embed the autarc Suitability Check on Your Website"
+sidebarTitle: "iFrame Check"
+description: "Embed the autarc heating or PV suitability check as an iFrame — capture leads, pre-qualify customers, and sync submitted data directly to autarc CRM."
+---
+
+Configurators are the online forms you build in autarc — a heat pump check, a solar check, or an energy check — that ask visitors about their building and energy needs. Embedded on your website, a configurator works around the clock: a visitor answers a few questions, and their responses land in autarc as a new lead with all the details your team needs for a meaningful first conversation.
+
+This page covers getting a configurator onto your website. For building and configuring one, see [Configurators](/uk/administration/configurators).
+
+## Before You Start
+
+- You need at least one active configurator — create and manage them under **Configurators** in the sidebar. Creating configurators is available on higher plans.
+- Set the legal links (imprint, privacy policy, terms) in the configurator's **Legal** section before publishing it on your website.
+
+## Get the Embed Code
+
+<Steps>
+  <Step title="Open your configurator">
+    Click **Configurators** in the sidebar and open the configurator you want to publish.
+  </Step>
+  <Step title="Open the sharing dialog">
+    Click **Embed in your website**.
+  </Step>
+  <Step title="Copy the iFrame code">
+    Click **Copy iFrame** to copy the HTML snippet, and paste it into your website wherever the configurator should appear — your web designer or website builder can place it like any other HTML block. Prefer a link instead? **Copy Link** gives you a direct address you can use in emails, social media, or a button on your site.
+  </Step>
+</Steps>
+
+{/* screenshot: app=pro route=/checks/:checkId name=uk-configurator-embed-dialog alt="The Embed in your website dialog with the iFrame code and the Copy Link button" */}
+
+The snippet contains the configurator frame plus a small helper script. The frame fills the available width of your page up to a sensible maximum; if the height does not suit your layout, your web designer can adjust it in the snippet's style.
+
+<Note>
+  The direct link has the form `https://check.autarc.energy/<your-url-ending>/<configurator>/`. You can customise the URL ending under **Settings → Products → Lead Acquisition** — but be careful: changing it makes previously shared configurator links inaccessible.
+</Note>
+
+## Make It Match Your Brand
+
+The embedded configurator uses your company's look: customise colours, buttons, and form styling under **Settings → Company → Branding**. Inside each configurator you also control the start page — your logo, a headline, a description, and up to three bullet points — plus an optional side image and the language it is displayed in.
+
+## What Visitors Experience
+
+Visitors answer question blocks you have selected — building information, heating questions, solar questions, and any custom questions you have added. Depending on your configuration, they can see a personal recommendation, browse your proposal templates, and leave their contact details in the closing contact form. If you want, add a Meta Pixel ID in the configurator's **Tracking** section to measure conversions, and redirect visitors to your own thank-you page after they submit.
+
+{/* screenshot: app=check route=/:companySlug/:checkSlug name=uk-configurator-visitor-view alt="A configurator as website visitors see it, showing building questions" */}
+
+## After a Submission
+
+Every submitted configurator automatically creates a lead in the **New** lead stage, complete with all collected details — no re-typing before your team can follow up. See [Lead Management](/uk/administration/lead-management) for what happens next.
+
+- **Notify your team:** click **Notification** on the configurator to choose team members — or external email addresses — that should be emailed for every submission.
+- **Track performance:** the configurators list shows views, submissions, and the conversion rate for each configurator.
+- **Follow up automatically:** the follow-up email can invite the customer straight into your [customer portal](/uk/customer-portal/overview), where they can download their report and stay in touch.
+
+<Tip>
+  Configurators work well as lead magnets — embed them on a dedicated landing page as well as your homepage. You can use the same snippet on as many pages as you like.
+</Tip>

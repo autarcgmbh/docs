@@ -1,0 +1,88 @@
+---
+title: "AC Planning and Cooling Load Calculation in autarc"
+sidebarTitle: "AC Planning"
+description: "Plan air-conditioning systems in autarc — per-room cooling loads from your existing building data, single- and multi-split design, and a customer-ready report."
+---
+
+When you plan an air-conditioning installation, you need two things: a reliable cooling load for every room, and a system design that matches those loads to real products. autarc's **AC Planner** does both in one guided workflow — and it reuses the room dimensions, window areas, and U-values you already captured for the project, so there is no second survey and no re-typing.
+
+<Note>
+  You need rooms in the project before you can size an AC system. Capture them with a [LiDAR room scan](/heating/room-scanning) or draw them in the floor plan — the same floor plan that powers the [heat loss calculation](/heating/heat-loss-calculation).
+</Note>
+
+AC planning is included in specific plans; on other plans you unlock it per project, with a monthly allowance of free unlocks used first.
+
+## Single-split or Multi-split?
+
+The AC Planner works with split systems and uses two system types:
+
+| System type | What it means |
+| --- | --- |
+| **Single split** | Each cooled room gets its own pair of one indoor and one outdoor unit. Suitable for up to two rooms. |
+| **Multi split** | Several indoor units — one per cooled room — share a single outdoor unit. Best when the rooms are close together. |
+
+autarc recommends a system type based on the rooms you select, and you can override it at any time.
+
+## Step-by-step Workflow
+
+Open your project, go to the **Survey & Design** tab, and start the **AC Planner** in the **Climate** section. The planner walks you through five steps:
+
+<Steps>
+  <Step title="Building data">
+    The building details and central U-values are carried over from the project's heating data, so the cooling calculation rests on the same assumptions as the rest of your planning.
+  </Step>
+  <Step title="Rooms">
+    Tick the rooms the AC should cover — whole floors at once with **Select floor**, everything with **Select all**, or room by room. Room dimensions and window areas come straight from the project's floor plan.
+  </Step>
+  <Step title="Cooling load">
+    Set the design conditions: the **Design outdoor temperature** is suggested from the project's location (in Germany it follows the VDI 2078 cooling-load zones; other countries use the nearest reference location), and you set the **Indoor target temperature**.
+
+    autarc then shows the cooling load per room, built from transmission through the envelope, solar gain through the windows, and internal gains, plus a latent margin on top to cover dehumidification. For each room you can:
+
+    - Confirm or set the **Window orientation** — LiDAR scans detect it automatically; on drawn or imported plans you set it manually, and unset windows are calculated worst-case.
+    - Use **Estimate** to build the **Internal gains** figure from occupants, activity level, equipment, and lighting.
+    - Enter a **Room load override** if you want your own value to win over the calculated one.
+
+    You can also record on-site documentation here — condensation and power line notes, and photos of the planned outdoor and indoor unit positions, the electrical connection, and the cable routing. These appear in the final report.
+  </Step>
+  <Step title="AC planning">
+    Confirm the system type, then assign products. In multi-split you pick one outdoor unit for the whole system and one indoor unit per room; in single-split every room gets its own outdoor and indoor pair. autarc recommends a capacity class per room and warns you when a unit is undersized or oversized, when an outdoor unit has too few ports for the selected rooms, or when the indoor units exceed the outdoor unit's capacity.
+
+    {/* screenshot: app=pro route=/projects/:projectId/cooling-planning/ac-planning name=ac-planner-unit-selection alt="The AC planning step with an outdoor unit selected and indoor units assigned per room" */}
+
+    The units come from your own catalogue — use **Add Products** if you have no AC products yet (see [Products](/administration/products)).
+  </Step>
+  <Step title="Summary">
+    Review the checklist — all rooms captured, a cooling load for every room, one indoor unit per room, a correctly sized outdoor unit — together with the totals: sensible load, latent margin, the system sizing load (with a diversity factor applied for multi-split systems, since not all rooms peak at once), the outdoor unit class, and an estimated annual energy consumption. Then create the report.
+
+    {/* screenshot: app=pro route=/projects/:projectId/cooling-planning/summary name=ac-planner-summary alt="The AC Planner summary with the checklist, load totals, and the report action" */}
+  </Step>
+</Steps>
+
+## The AC Planner Report
+
+The **AC Planner Report** is a customer-ready document containing the per-room cooling loads, a system summary with the selected system type and sizing figures, the chosen outdoor and indoor units per room, and your on-site documentation notes and photos. You can view, download, and share it from the **Climate** section of the **Survey & Design** tab.
+
+<Tip>
+  Once the planning resolves to at least one AC product, use **Create proposal** in the planner to turn the result directly into a proposal draft with the selected units as positions — see the [offer tool](/administration/offer-tool).
+</Tip>
+
+## Related Topics
+
+<CardGroup cols={2}>
+  <Card title="Heat Loss Calculation" icon="fire" href="/heating/heat-loss-calculation">
+    Room-by-room heat loss from the same floor plan your AC planning uses.
+  </Card>
+
+  <Card title="Room Scanning" icon="cube" href="/heating/room-scanning">
+    Capture room dimensions and windows with a LiDAR scan.
+  </Card>
+
+  <Card title="Products" icon="box" href="/administration/products">
+    Maintain the indoor and outdoor AC units the planner can select.
+  </Card>
+
+  <Card title="Ventilation Planning" icon="wind" href="/hvac/ventilation-planning">
+    Plan decentralised ventilation from the same building data.
+  </Card>
+</CardGroup>

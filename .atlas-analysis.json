@@ -1,0 +1,169 @@
+{
+  "projectType": "saas",
+  "projectName": "autarc",
+  "projectDescription": "All-in-one software platform for HVAC and solar installers to manage the entire project lifecycle — from CRM and quoting to heating/PV planning, field operations, and customer communication — powered by AI.",
+  "theme": "almond",
+  "primaryColor": "#fbcb04",
+  "lightColor": "#da0604",
+  "darkColor": "#040404",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Product Guide",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "getting-started/account-setup",
+              "getting-started/navigation-overview"
+            ]
+          },
+          {
+            "group": "Administration & CRM",
+            "pages": [
+              "administration/overview",
+              "administration/project-management",
+              "administration/lead-management",
+              "administration/scheduling",
+              "administration/offer-tool"
+            ]
+          },
+          {
+            "group": "Heating Planning",
+            "pages": [
+              "heating/overview",
+              "heating/heat-loss-calculation",
+              "heating/heating-design",
+              "heating/hydraulic-balancing",
+              "heating/heat-pump-planning"
+            ]
+          },
+          {
+            "group": "Solar & PV Planning",
+            "pages": [
+              "solar/overview",
+              "solar/photogrammetry",
+              "solar/module-layout",
+              "solar/shading-analysis",
+              "solar/system-simulation"
+            ]
+          },
+          {
+            "group": "Ventilation & Cooling",
+            "pages": [
+              "hvac/cooling-load",
+              "hvac/ventilation-planning"
+            ]
+          },
+          {
+            "group": "Field App",
+            "pages": [
+              "field-app/overview",
+              "field-app/daily-planning",
+              "field-app/documentation",
+              "field-app/offline-mode"
+            ]
+          },
+          {
+            "group": "Customer Portal",
+            "pages": [
+              "customer-portal/overview",
+              "customer-portal/suitability-check",
+              "customer-portal/project-tracking",
+              "customer-portal/customization"
+            ]
+          },
+          {
+            "group": "Scotty AI Assistant",
+            "pages": [
+              "scotty/overview",
+              "scotty/ai-phone",
+              "scotty/whatsapp-integration",
+              "scotty/ai-workflows"
+            ]
+          },
+          {
+            "group": "Services",
+            "pages": [
+              "services/overview",
+              "services/grid-registration",
+              "services/subsidy-applications",
+              "services/energy-certificates"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Integrations & API",
+        "groups": [
+          {
+            "group": "Integrations",
+            "pages": [
+              "integrations/overview",
+              "integrations/crm-erp",
+              "integrations/accounting",
+              "integrations/productivity"
+            ]
+          },
+          {
+            "group": "API & MCP",
+            "pages": [
+              "api/overview",
+              "api/authentication",
+              "api/endpoints",
+              "api/mcp"
+            ]
+          },
+          {
+            "group": "iFrame & Embeds",
+            "pages": [
+              "embeds/iframe-check",
+              "embeds/customer-portal-embed"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Scotty AI assistant — answers project questions via app or WhatsApp 24/7",
+    "AI Voice Agent — automatically handles inbound calls, classifies requests, and routes to CRM",
+    "LiDAR Scan — room capture with iPhone/iPad in under 15 minutes for heat loss calculations",
+    "Heat Loss Calculation — DIN EN 12831 compliant, automatic report generation",
+    "Heating Design — VDI 4645 compliant heat pump sizing and bivalence point optimization",
+    "Hydraulic Balancing — Procedure B with 500+ valve models, KfW/BAFA-eligible documentation",
+    "PV Planning — photogrammetry, module layout, string planning, shading analysis, yield simulation",
+    "Field App — mobile project management with offline support, GPS-stamped photo documentation",
+    "Customer Portal — self-service heat pump suitability check, project tracking, online booking",
+    "Offer Tool — create professional quotes on mobile with digital signature and subsidy integration",
+    "Lead Management — centralized inquiry capture, qualification, and pipeline tracking",
+    "Scheduling Board — visual drag-and-drop resource and workforce planner",
+    "Integrations — Zapier, HubSpot, Salesforce, Lexoffice, sevDesk, Outlook, Gmail, and more",
+    "Open API & MCP — connect custom workflows and third-party systems",
+    "iFrame Check — embeddable qualification checks for installer websites"
+  ],
+  "publicApiSurface": [
+    "REST API — project and customer data access",
+    "MCP (Model Context Protocol) — AI-native integration layer",
+    "Zapier integration",
+    "HubSpot integration",
+    "Salesforce integration",
+    "ZOHO CRM integration",
+    "HERO Software integration",
+    "Lexoffice integration",
+    "sevDesk integration",
+    "Microsoft Outlook integration",
+    "Gmail integration",
+    "OneDrive integration",
+    "Dropbox integration",
+    "Trello integration",
+    "Clockify integration",
+    "Toggl integration",
+    "Cloover integration",
+    "Stiebel Eltron integration",
+    "Tecalor integration",
+    "mfr Germany integration",
+    "iFrame embeddable checks"
+  ]
+}

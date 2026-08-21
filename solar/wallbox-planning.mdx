@@ -1,0 +1,41 @@
+---
+title: "Wallbox and EV Charging Planning in autarc"
+sidebarTitle: "Wallbox Planning"
+description: "Add a wallbox to your PV project — select the charging hardware and include electric-vehicle charging in the energy simulation."
+---
+
+The wallbox planning records the EV charging side of a project: which wallbox is installed where, which vehicles charge on it, and how much of their charging happens at home. Connected to a solar design, it lets the [system simulation](/solar/system-simulation) show the customer what solar-powered driving is worth.
+
+## Where to Find It
+
+Open **Projects** in the sidebar, select a project, and click **Wallbox Planning**. A planning is created automatically; you can create, rename, and delete plannings from the actions menu, just like solar designs.
+
+{/* screenshot: app=pro route=/projects/:projectId/wallbox-planning/:planningId name=wallbox-planning alt="The wallbox planning with a wallbox and an assigned electric vehicle" */}
+
+## Add a Wallbox
+
+1. Click **Add** and choose **Wallbox**, then search and select a product. Wallboxes come from your [product catalogue](/administration/products), with their specifications — charging power, number of charging points, connections, and phases — attached.
+2. Record the installation details: the **Installation location**, the **Cable distance to main distribution board**, the **Number of units**, and any installation notes.
+3. If the customer already owns the wallbox, mark it as **Already purchased** and enter the purchase price — it is then treated as existing rather than quoted.
+
+## Add the Electric Vehicles
+
+Charging demand comes from the vehicles, so add each one:
+
+1. Click **Add** and choose **Electric Vehicle**, then pick the model. Range, battery size, and consumption come with the product.
+2. Assign the vehicle to a wallbox and describe how it is used: the **Annual mileage**, the **Home charging percentage** (how much of the charging happens at this wallbox), and the **Charging price at home** — prefilled with the household electricity price.
+
+From these inputs autarc derives the vehicle's annual consumption at home and the yearly cost of charging it — the numbers the energy simulation builds on.
+
+## Connect It to the Solar Planning
+
+In the solar system setup, choose whether the wallbox is connected to an existing or planned PV system and select the solar design. In the [system simulation](/solar/system-simulation), switch on the **Wallbox / EV** part of the system: the vehicles' home-charging demand joins the household consumption, and the results show how solar production, battery storage, and EV charging interact — including the effect on self-consumption, autarky, and savings. The wallbox can also be priced as part of the investment.
+
+<Tip>
+  A customer who is merely considering an EV is still worth a wallbox planning: adding a typical vehicle to the simulation shows how the PV system's value grows once the car arrives — often a deciding argument for a larger roof layout or a battery.
+</Tip>
+
+## Good to Know
+
+- A wallbox also appears as a component in the [circuit diagram](/solar/technical-documentation) when you document the electrical installation.
+- Presentations generated from the project can include the wallbox and EV figures alongside the solar results — see [Presentations](/administration/proposals).

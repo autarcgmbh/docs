@@ -1,0 +1,85 @@
+---
+title: "autarc Field App for Installation Teams and Technicians"
+sidebarTitle: "Overview"
+description: "Give field installers their daily schedule, all prepared project data, and signable protocols on their phone — with full offline support and automatic office sync."
+---
+
+Your installation team should spend their time on site doing the work, not calling the office for addresses, documents, or project details. **autarc Field** is a separate mobile app for mechanics and installers: it puts the daily schedule, all prepared project data, signable protocols, and photo documentation on their phone — and keeps working when there is no signal on site.
+
+## What the Field App Does
+
+While office staff plan and manage everything in autarc Pro, the Field App shows a mechanic exactly what they need for their working day:
+
+- **Daily schedule** — the day's projects and jobs in order, with times, addresses, one-tap directions, weather at the site, and the driving time between stops.
+- **Project data** — everything the office prepared: materials, work items, documents, photos, tools, contacts, and instructions.
+- **Protocols and signatures** — measurement records, handover and commissioning protocols, job reports, and more, signed directly on the phone. See [Protocols](/uk/field-app/protocols).
+- **Photo and document capture** — photos and files taken on site are assigned to the right project automatically and appear in the office. See [Documentation](/uk/field-app/documentation).
+- **Time tracking** — working hours and absences recorded against projects and jobs.
+- **Offline-first** — the app keeps working without a connection and syncs automatically afterwards. See [Offline Mode](/uk/field-app/offline-mode).
+
+The app is available in more than ten languages — every mechanic picks their own language in the app settings.
+
+## How It Connects to autarc Pro
+
+The Field App and autarc Pro are two sides of the same system:
+
+- The office prepares the installation in the project in autarc Pro — dates, team, materials, documents, photos, tools, contacts, and instructions. The assigned mechanics see the prepared data in their Field App under **Shared with you**.
+- Individual jobs (maintenance visits, repairs, consultations, and so on) are scheduled on the [Jobs board](/uk/administration/scheduling) and appear in the assigned mechanic's day view.
+- Everything the mechanic does on site — signed protocols, photos, uploaded documents, notes, status changes, and time entries — flows back into the project in autarc Pro automatically.
+
+## Getting the App
+
+autarc Field is a separate app from autarc Pro and is **invite-only**: mechanics cannot register themselves.
+
+<Steps>
+  <Step title="Invite the mechanic in autarc Pro">
+    An administrator opens **Employees** in the sidebar, clicks **Create**, fills in the name and email address, and selects the **Mechanic (Field App)** role. Users with this role have access only to the Field App. See [Team](/uk/administration/team).
+  </Step>
+  <Step title="Install the app">
+    The mechanic installs **autarc Field** from the Apple App Store (iPhone/iPad) or Google Play (Android).
+  </Step>
+  <Step title="Sign in with a secure link">
+    In the app, the mechanic enters their email address and taps **Get secure link**. autarc emails them a sign-in link — opening it on the phone with the app installed signs them in. No password is needed.
+  </Step>
+</Steps>
+
+{/* screenshot: app=field route=/login name=uk-field-login alt="The autarc Field login screen with the email field, Get secure link button, and Try Demo Mode option" */}
+
+<Note>
+  The sign-in link only works for people who have been added with a field-worker role. If the link does not work, check that the person exists under **Employees** in autarc Pro with the **Mechanic (Field App)** role and that the email address matches.
+</Note>
+
+### Demo Mode
+
+Want to see the app before inviting your team? Tap **Try Demo Mode** on the login screen to explore the app with sample data — no sign-in required, and nothing is saved. A banner reminds you that you are in Demo Mode; leave it via **Exit Demo Mode** in the settings.
+
+## What You See After Signing In
+
+The app opens on the day view with your company's name and logo at the top. Two tabs at the bottom structure the app:
+
+- **Tasks** — the daily schedule with all projects and jobs. See [Daily Planning](/uk/field-app/daily-planning).
+- **Time** — working hours and absences. See [Daily Planning](/uk/field-app/daily-planning#the-time-tab).
+
+The header also shows a cloud icon indicating the sync status, a question-mark button for sending feedback (with an optional screenshot) directly to autarc, and a settings button. In the settings, each mechanic can set their language, profile details, appointment reminders, and their personal signature for signing documents.
+
+{/* screenshot: app=field route=/ name=uk-field-day-view alt="The Tasks day view showing a project card with address, weather, and quick links" */}
+
+## Explore the Field App
+
+<CardGroup cols={2}>
+  <Card title="Daily Planning" icon="calendar-days" href="/uk/field-app/daily-planning">
+    The day view, directions and driving times, appointment reminders, and the Time tab.
+  </Card>
+
+  <Card title="Documentation" icon="camera" href="/uk/field-app/documentation">
+    Capturing photos and documents on site, and viewing what the office shared.
+  </Card>
+
+  <Card title="Protocols" icon="file-signature" href="/uk/field-app/protocols">
+    Measurement, handover, commissioning, job reports, and signatures on the phone.
+  </Card>
+
+  <Card title="Offline Mode" icon="wifi-slash" href="/uk/field-app/offline-mode">
+    How the app works without a connection and syncs automatically afterwards.
+  </Card>
+</CardGroup>

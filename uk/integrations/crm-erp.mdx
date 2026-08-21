@@ -1,0 +1,72 @@
+---
+title: "autarc CRM and ERP Integrations: HubSpot, Pipedrive, Hero"
+sidebarTitle: "CRM & ERP"
+description: "Connect HubSpot, Pipedrive, Bitrix24, Hero, or Reonic to autarc — leads, customers, and project status flow between the systems automatically."
+---
+
+If your team manages sales in a CRM and does the planning in autarc, the CRM integrations spare you the copy-and-paste in between: a deal that reaches the right stage simply appears in autarc as a project with its customer attached, ready for planning.
+
+All CRM connections are set up under **Settings → General → Integrations** on the **Apps** tab. You need permission to manage your company's settings.
+
+{/* screenshot: app=pro route=/settings/general/integrations name=uk-crm-integration-tiles alt="CRM integration tiles for HubSpot, Pipedrive, Bitrix24, Hero, and Reonic" */}
+
+## HubSpot
+
+Automatically creates projects and customers in autarc when deals reach a specific stage in HubSpot.
+
+<Steps>
+  <Step title="Connect your HubSpot account">
+    Open the **Hubspot** tile and sign in with your HubSpot account.
+  </Step>
+  <Step title="Choose the pipeline and deal stage">
+    Once connected, select the **Pipeline** and **Deal Stage** that should create projects in autarc. These settings only appear after an active connection.
+  </Step>
+</Steps>
+
+When a deal reaches your configured stage, autarc creates a project with the lead's first name, last name, email, phone number, and address.
+
+<Warning>
+  A postcode is required on the HubSpot deal or contact (the deal is preferred) — without it, the sync for that deal may fail.
+</Warning>
+
+You can also turn on the reverse direction: the setting **Should autarc leads be automatically created in Hubspot?** creates a HubSpot record for every new autarc lead.
+
+## Pipedrive
+
+Works the same way as HubSpot: when a deal is moved to a deal stage you define, autarc creates a project and customer with the lead's first name, last name, email, phone number, and address. Connect the **Pipedrive** tile with your Pipedrive account, then pick the **Pipeline** and **Deal Stage**.
+
+<Tip>
+  Pipedrive has no built-in address field on contacts. If your team stores addresses in a custom field, select it under **Address custom field** so autarc reads the address from there.
+</Tip>
+
+## Bitrix24
+
+Sends data the other way: new enquiries and signed proposals flow from autarc into your Bitrix24 CRM.
+
+<Steps>
+  <Step title="Create an inbound webhook in Bitrix24">
+    In Bitrix24, go to **Developer resources → Other → Inbound webhook** and grant it CRM permissions.
+  </Step>
+  <Step title="Paste the webhook URL into autarc">
+    Open the **Bitrix24** tile, paste the URL into **Inbound webhook URL**, and click **Connect**.
+  </Step>
+  <Step title="Choose what each new enquiry creates">
+    Under **When a new inquiry is created**, choose whether autarc creates a lead, a deal, or nothing in Bitrix24. A contact is always created and linked, and signed proposals are synced in every case.
+  </Step>
+</Steps>
+
+## Hero
+
+Automatically syncs projects and customers from Hero into autarc. Open the **Hero** tile, paste in your Hero **API Key**, and set the **Start Date of Synchronization** — everything from that date onwards is brought across and kept up to date.
+
+## Reonic
+
+A one-way import for switching or working in parallel: your existing Reonic contacts become autarc customers, and your residential projects become autarc projects. Open the **Reonic** tile, add your **Reonic API key**, choose what to import, and click **Import now**.
+
+<Note>
+  This is a one-time import in one direction — changes you make in autarc are not sent back to Reonic. Large accounts can take a few minutes to import.
+</Note>
+
+## Using Another CRM?
+
+Tools without their own tile can usually be connected through [Zapier](/uk/integrations/productivity), which links autarc to 5,000\+ apps — for example, to create an autarc enquiry whenever a record is added in your CRM.

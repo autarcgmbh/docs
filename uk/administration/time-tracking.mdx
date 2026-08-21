@@ -1,0 +1,74 @@
+---
+title: "Time Tracking for Your Team in autarc"
+sidebarTitle: "Time Tracking"
+description: "Record working hours and absences in autarc — time entries per project or job, absence management, and summaries for your whole team."
+---
+
+Time Tracking lets your team record working hours and absences directly in autarc — in the office and on site. Managers get a live overview of tracked time against each person's target hours, approve or decline entries, and export timesheets for payroll.
+
+Open **Time Tracking** in the sidebar to get started.
+
+<Note>
+  If Time Tracking is not yet active for your company, the page shows an introduction instead — click **Activate Beta Version** to switch it on.
+</Note>
+
+## Views and Who Sees What
+
+The page offers a **Day view** (a list of entries grouped by day) and a **Week view** (a visual timeline per team member) — switch between them with the list and calendar icons.
+
+What you see depends on your role:
+
+- **Team members** see their own entries, plus a personal balance panel with their overtime, vacation days (entitled, used, pending, remaining), and absences for the year.
+- **Managers** — anyone whose role includes the **Manage Time Tracking** permission — see the whole team's entries and get a team sidebar showing every member's tracked time against their target, pending approvals, and vacation usage. Managers can record entries for any employee.
+
+{/* screenshot: app=pro route=/timetracking name=uk-time-tracking-week alt="The Time Tracking week view with the team sidebar and pending approvals" */}
+
+Use the filter bar to narrow entries by team member or date range, or search by employee name.
+
+## Recording Working Hours
+
+<Steps>
+  <Step title="Create an entry">
+    Click **Create** — or open the arrow next to it and choose **Working hours**.
+  </Step>
+  <Step title="Fill in the times">
+    Pick the **Date**, the **Start** and **End** time, and the **Break** in minutes. Managers also choose the **Employee**; everyone else records their own time.
+  </Step>
+  <Step title="Link the work (optional)">
+    Under **Reference**, connect the entry to a **Project** or a **Job**, so you can later see how much time each one took.
+  </Step>
+  <Step title="Save">
+    Click **Create Entry**.
+  </Step>
+</Steps>
+
+autarc validates entries as you save them: the end time must be after the start, the break can't exceed the work duration, entries can't overlap another entry for the same employee, entries outside the employee's configured working hours are flagged, and bank holidays are blocked.
+
+## Recording Absences
+
+Open the arrow next to **Create** and choose **Absence**. Pick the employee, the type — **Vacation** or **Sick leave** — and the date range; a single day can also be a half day (morning or afternoon). For vacation requests, autarc shows how many of the year's entitled vacation days are still left before you save.
+
+Absences also appear as blocked time on the [Jobs timeline](/uk/administration/scheduling), so nobody gets scheduled while they're away.
+
+## Approving Entries
+
+Entries that need review arrive with the status **Pending** — the hours your field workers track in the [Field App](/uk/field-app/overview), and absence requests from team members without the manage permission. Entries a manager records in the office are approved immediately.
+
+Managers review pending entries from the team sidebar's approvals list or directly in the views:
+
+- **Approve** confirms the entry (or use **Approve All** for a whole batch).
+- **Decline** asks for a reason, which the team member sees. They can correct the entry and **Resubmit** it.
+
+{/* screenshot: app=pro route=/timetracking name=uk-time-tracking-approvals alt="Pending time entries with approve and decline buttons" */}
+
+## Exports and Summaries
+
+For payroll and records, export from the Time Tracking page:
+
+- **Export PDF** — a timesheet for the selected employee and period, with daily start/end times, breaks, absences, totals, and overtime.
+- **Annual report (PDF)** — a per-employee annual balance: worked versus target hours, overtime, vacation entitlement, taken, and remaining days, sick days, and a monthly breakdown.
+- **Export CSV** — the raw entries as a spreadsheet; managers can also export the whole team at once.
+
+## Setting Up Working Hours and Vacation
+
+Target hours and vacation balances come from each employee's profile: set the weekly working hours and the annual vacation entitlement per team member in the [Employees area](/uk/administration/team). Company-wide time-tracking settings live under **Settings → General → Time tracking** and require the **Manage Time Tracking** permission.

@@ -1,0 +1,94 @@
+---
+title: "LiDAR Room Scanning and Floor Plans in autarc"
+sidebarTitle: "Room Scanning"
+description: "Capture rooms in minutes with a LiDAR scan on iPhone or iPad, refine them in the 3D room editor, and build floor plans that feed your heat loss calculation."
+---
+
+Instead of measuring every wall with a tape measure, you can capture a room's full geometry in minutes with a LiDAR scan. autarc turns the scan into an editable 3D model with accurate wall, window, door, and floor dimensions — the exact inputs the [heat loss calculation](/uk/heating/heat-loss-calculation) needs.
+
+## What You Need
+
+- **For scanning:** the autarc app on an iPhone or iPad with a LiDAR sensor (the Pro models). The scan options only appear on supported devices.
+- **For everything else:** any device. Reviewing scans in the 3D editor, editing floor plans, uploading floor plans, and entering rooms manually all work in the browser too.
+
+Room scanning is part of autarc's heating planning tools — included in plans that cover heating, and available on other plans by unlocking heating for an individual project.
+
+## Scanning Rooms
+
+<Steps>
+  <Step title="Open the room capture">
+    In your project, open the room-by-room heat loss calculation and go to the room survey. Tap **Add rooms manually or via LiDAR scan** — the **Capture rooms** dialog opens.
+  </Step>
+  <Step title="Choose floor and mode">
+    Select the floor the rooms belong to, then pick a mode: **Multi-Room-Scan** captures several rooms of a floor in one go and automatically builds a 2D plan of the storey, while **Single-Room-Scan** creates rooms one at a time — manually or via scan. You can switch between the two modes at any time.
+  </Step>
+  <Step title="Scan">
+    Tap **Start scan** and walk through the room, keeping the camera pointed at the walls. The app detects walls, windows, doors, floors, and open passages automatically. When you finish, the scan syncs to the project and each room appears in the room survey.
+  </Step>
+  <Step title="Take over detected emitters">
+    After a scan, autarc lists the emitters (radiators) it found and you select which ones to import into the room survey, complete with type and dimensions.
+  </Step>
+</Steps>
+
+{/* screenshot: app=pro route=/projects/:projectId/room-by-room-heatload/rooms name=uk-capture-rooms-dialog alt="The Capture rooms dialog with the Multi-Room-Scan and Single-Room-Scan modes" */}
+
+<Note>
+  AI emitter detection during scans is a paid add-on with a free trial. Without it, you add emitters to each room by hand on the room's **Heating** tab — including manufacturer and model lookup from the product database.
+</Note>
+
+## Reviewing a Room in the 3D Editor
+
+Open any room from the room survey. On desktop the page shows the room form on the left — the **Room** tab with wall, window, door, floor, and ceiling details plus their U-values, and the **Heating** tab with the room's emitters — and the interactive 3D model on the right. On mobile, the model lives in the **Model** tab. To capture a room again, use **Scan again** in the room header.
+
+Everything the scan detected can be refined:
+
+| Action | How |
+| --- | --- |
+| Inspect a surface | Click a wall, window, door, or floor to see its type and dimensions |
+| Resize | Drag the handles; hold Shift for free resizing without snapping |
+| Split a wall | Divide a wall into segments, e.g. when one part is an outer wall and another adjoins a heated room |
+| Add openings | Select a wall and use **Add window** or **Add door** |
+| Create a ceiling or roof | Select walls and use **Create ceiling from selection** |
+| Classify walls | Set what each wall adjoins (outside, unheated room, heated room, …) — this directly affects the heat loss |
+| Close gaps | The **Close gaps** button automatically extends walls that don't quite meet at corners, a common scan artefact |
+| Undo / redo / reset | Full undo and redo (Ctrl/Cmd \+ Z), or **Reset Room** to return to the original scan |
+
+Changes in the 3D editor update the room form automatically. If the form and the model ever disagree — for example after editing dimensions in the form — a hint appears so you can review which values are out of sync.
+
+{/* screenshot: app=pro route=/projects/:projectId/rooms/:roomId name=uk-room-3d-editor alt="The room page with the room form on the left and the 3D scan editor on the right" */}
+
+This is how scans feed the [heat loss calculation](/uk/heating/heat-loss-calculation): every surface's area, type, and adjoining space flows into the room-by-room calculation, where it is combined with the U-values you set centrally or per room.
+
+## Floor Plans per Storey
+
+The floor plan view combines all captured rooms of a storey into one 2D plan. From there you can:
+
+- Switch between storeys and add floors with the floor switcher
+- Click a room and jump to its detail page with **Go to room**
+- **Download** the plan, or use **Save in documents** to store it in the project's document library
+
+{/* screenshot: app=pro route=/projects/:projectId/floor-plan/:floorType name=uk-floor-plan-view alt="The floor plan view showing all scanned rooms of one storey" */}
+
+## Upload an Existing Floor Plan
+
+No site visit needed if a floor plan already exists: autarc can analyse it and create the rooms for you.
+
+<Steps>
+  <Step title="Upload">
+    In the room survey, choose **Upload floor plan** and select a PDF or image file.
+  </Step>
+  <Step title="Assign floors">
+    Select which pages to use and assign a floor to each page.
+  </Step>
+  <Step title="Review and import">
+    autarc detects the rooms on the plan. Review the result, adjust where needed, and import the rooms into the project.
+  </Step>
+</Steps>
+
+<Tip>
+  Your customer can also share their floor plan through the customer portal — it then appears as **Floor plan shared by customer**, ready to analyse with one click. See [Customer Portal](/uk/customer-portal/overview).
+</Tip>
+
+## Manual Room Entry
+
+Rooms can always be created without a scan, on any device: add a room, pick its floor, and enter the dimensions of its walls, windows, and doors in the room form. Manual rooms and scanned rooms live side by side in the same room survey and feed the same calculation — you can also start manually on site and add a scan to the room later.

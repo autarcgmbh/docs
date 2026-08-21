@@ -1,0 +1,64 @@
+---
+title: "Drone Photogrammetry for Accurate Roof Measurement"
+sidebarTitle: "Photogrammetry"
+description: "Turn GPS-tagged drone photos into a detailed 3D roof model with autarc's photogrammetry — plan on the real roof geometry without climbing on it."
+---
+
+Photogrammetry turns overlapping drone photos of a building into a textured 3D model. In autarc, that model becomes the planning background for your solar design: you draw roofs directly on the real geometry, and heights, slopes, dormers, and chimneys are part of the scene — so panel placement and [shading analysis](/solar/shading-analysis) reflect the building as it actually stands.
+
+## When to Use a 3D Model Instead of Map Imagery
+
+Satellite and orthophoto imagery is the fastest way to start planning, and for many straightforward roofs it is all you need. A 3D model is worth the drone flight when:
+
+- **The roof is complex** — multiple pitches, dormers, annexes, or obstacles that are hard to judge from a top-down image.
+- **You need reliable heights and slopes** — flat imagery cannot capture them; the 3D model can.
+- **The imagery is outdated or missing** — new builds and recent extensions often are not on map imagery yet.
+- **Shading matters** — chimneys, dormers, and nearby structures captured in the model cast realistic shadows in the sun simulation.
+
+<Note>
+  You need a drone (or drone photos from the customer's site) with GPS-tagged images. Creating 3D models is included in all plans, with a quota per plan.
+</Note>
+
+## Create a 3D Model from Drone Photos
+
+<Steps>
+  <Step title="Fly the roof">
+    Photograph the building from multiple angles and heights so every roof surface appears in several overlapping photos. Make sure the drone has a GPS signal before starting the flight — autarc needs the location data embedded in the images.
+  </Step>
+  <Step title="Choose the 3D model background">
+    Open the project's **Solar Planning**. In the background selection window (shown when a planning starts, or via the **Settings** tab → **Planning background** → **Change**), choose **Plan on a 3D Model**, then **Photogrammetry Service**.
+  </Step>
+  <Step title="Upload the drone images">
+    Upload the photos as .jpeg or .png files — individually or as a ZIP archive — up to 2 GB in total. At least 20 images must contain GPS coordinates; images without GPS are filtered out and reduce the model's reliability, so autarc warns you before continuing.
+  </Step>
+  <Step title="Wait about 15 minutes">
+    Processing starts automatically once the upload finishes and takes about 15 minutes. You can close the window and keep working — autarc notifies you when the 3D model is ready (or if processing failed, so you can upload again).
+  </Step>
+  <Step title="Plan on the model">
+    The finished model appears as the planning background. Draw your roof surfaces on it — automatically or by hand — and continue with [module layout](/solar/module-layout) as usual.
+  </Step>
+</Steps>
+
+{/* screenshot: app=pro route=/projects/:projectId/pv-planning/:planningId name=photogrammetry-3d-model alt="A photogrammetry 3D roof model loaded as the solar planning background" */}
+
+<Tip>
+  Fly the roof during the initial customer visit and upload the photos on site. The 3D model is typically ready by the time you are back at the office — no separate measurement appointment needed.
+</Tip>
+
+## Upload an Existing 3D Model Instead
+
+If you already produce 3D models with your own drone software, choose **Plan on a 3D Model** → **Upload own 3D Model** and upload the files directly: .glb or .gltf, or an .obj model together with its .mtl file and texture images (individually or as a ZIP archive). If the model appears on its side or upside down, use **Model orientation** in the **Settings** tab to rotate it.
+
+## Calibrate the Measurements
+
+Accurate dimensions are what make panel counts and spacing trustworthy. In the **Settings** tab, click **Measure**, draw a reference line along a distance you know (a ridge, an eave, a facade edge), and enter its real length and compass direction. All measurements in the planning are calibrated from that line.
+
+## Track Your Photogrammetry Jobs
+
+Every model request runs as a job with a status (**In Progress**, **Succeeded**, **Failed**). You can also start a model from the project's **Services** area via the **Photogrammetry-Service** card, and autarc's notifications tell you when a model succeeds or fails — including which planning and project it belongs to.
+
+## What Comes Next
+
+- [**Module Layout**](/solar/module-layout) — draw roofs on the model and place panels automatically or by hand.
+- [**Shading Analysis**](/solar/shading-analysis) — the sun simulation uses the model's real geometry for shadows.
+- [**System Simulation**](/solar/system-simulation) — yield and profitability based on the planned system.

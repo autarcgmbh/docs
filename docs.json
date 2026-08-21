@@ -1,0 +1,474 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "name": "autarc",
+  "theme": "almond",
+  "colors": {
+    "primary": "#5856D6",
+    "light": "#C3A2F6",
+    "dark": "#35097E"
+  },
+  "logo": {
+    "light": "/images/autarc-icon-1024.png",
+    "dark": "/images/autarc-icon-1024.png",
+    "href": "https://autarc.energy"
+  },
+  "favicon": {
+    "light": "/images/autarc.svg",
+    "dark": "/images/autarc.svg"
+  },
+  "navbar": {
+    "primary": {
+      "type": "button",
+      "label": "Book a Demo",
+      "href": "https://www.autarc.energy/demo-buchen"
+    }
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Product Guide",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "getting-started/account-setup",
+              "getting-started/navigation-overview"
+            ]
+          },
+          {
+            "group": "Administration & CRM",
+            "pages": [
+              "administration/overview",
+              "administration/project-management",
+              "administration/lead-management",
+              "administration/scheduling",
+              "administration/offer-tool"
+            ]
+          },
+          {
+            "group": "Heating Planning",
+            "pages": [
+              "heating/overview",
+              "heating/heat-loss-calculation",
+              "heating/heating-design",
+              "heating/hydraulic-balancing",
+              "heating/heat-pump-planning"
+            ]
+          },
+          {
+            "group": "Solar & PV Planning",
+            "pages": [
+              "solar/overview",
+              "solar/photogrammetry",
+              "solar/module-layout",
+              "solar/shading-analysis",
+              "solar/system-simulation"
+            ]
+          },
+          {
+            "group": "Ventilation & Cooling",
+            "pages": [
+              "hvac/cooling-load",
+              "hvac/ventilation-planning"
+            ]
+          },
+          {
+            "group": "Field App",
+            "pages": [
+              "field-app/overview",
+              "field-app/daily-planning",
+              "field-app/documentation",
+              "field-app/offline-mode"
+            ]
+          },
+          {
+            "group": "Customer Portal",
+            "pages": [
+              "customer-portal/overview",
+              "customer-portal/suitability-check",
+              "customer-portal/project-tracking",
+              "customer-portal/customization"
+            ]
+          },
+          {
+            "group": "Scotty AI Assistant",
+            "pages": [
+              "scotty/overview",
+              "scotty/ai-phone",
+              "scotty/whatsapp-integration",
+              "scotty/ai-workflows"
+            ]
+          },
+          {
+            "group": "Services",
+            "pages": [
+              "services/overview",
+              "services/grid-registration",
+              "services/subsidy-applications",
+              "services/energy-certificates"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Integrations & API",
+        "groups": [
+          {
+            "group": "Integrations",
+            "pages": [
+              "integrations/overview",
+              "integrations/crm-erp",
+              "integrations/accounting",
+              "integrations/productivity"
+            ]
+          },
+          {
+            "group": "API & MCP",
+            "pages": [
+              "api/overview",
+              "api/authentication",
+              "api/endpoints",
+              "api/mcp"
+            ]
+          },
+          {
+            "group": "iFrame & Embeds",
+            "pages": [
+              "embeds/iframe-check",
+              "embeds/customer-portal-embed"
+            ]
+          }
+        ]
+      }
+    ],
+    "products": [
+      {
+        "product": "Germany",
+        "icon": "flag",
+        "description": "Documentation for autarc in Germany",
+        "tabs": [
+          {
+            "tab": "Product Guide",
+            "groups": [
+              {
+                "group": "Getting Started",
+                "pages": [
+                  "introduction",
+                  "getting-started/account-setup",
+                  "getting-started/navigation-overview",
+                  "getting-started/offline-mode"
+                ]
+              },
+              {
+                "group": "Administration & CRM",
+                "pages": [
+                  "administration/overview",
+                  "administration/customers",
+                  "administration/project-management",
+                  "administration/lead-management",
+                  "administration/configurators",
+                  "administration/scheduling",
+                  "administration/tasks",
+                  "administration/time-tracking",
+                  "administration/team",
+                  "administration/products",
+                  "administration/documents",
+                  "administration/maintenance-contracts",
+                  "administration/wiki"
+                ]
+              },
+              {
+                "group": "Sales Documents",
+                "pages": [
+                  "administration/offer-tool",
+                  "administration/invoices",
+                  "administration/proposals"
+                ]
+              },
+              {
+                "group": "Heating Planning",
+                "pages": [
+                  "heating/overview",
+                  "heating/room-scanning",
+                  "heating/heat-pump-check",
+                  "heating/technical-feasibility-check",
+                  "heating/heat-loss-calculation",
+                  "heating/heating-design",
+                  "heating/emitter-sizing",
+                  "heating/hydraulic-balancing",
+                  "heating/heat-pump-planning"
+                ]
+              },
+              {
+                "group": "Solar & PV Planning",
+                "pages": [
+                  "solar/overview",
+                  "solar/photogrammetry",
+                  "solar/module-layout",
+                  "solar/shading-analysis",
+                  "solar/system-simulation",
+                  "solar/wallbox-planning",
+                  "solar/technical-documentation"
+                ]
+              },
+              {
+                "group": "Ventilation & Cooling",
+                "pages": [
+                  "hvac/cooling-load",
+                  "hvac/ventilation-planning"
+                ]
+              },
+              {
+                "group": "Installation & Handover",
+                "pages": [
+                  "installation/handover"
+                ]
+              },
+              {
+                "group": "Field App",
+                "pages": [
+                  "field-app/overview",
+                  "field-app/daily-planning",
+                  "field-app/documentation",
+                  "field-app/protocols",
+                  "field-app/offline-mode"
+                ]
+              },
+              {
+                "group": "Customer Portal",
+                "pages": [
+                  "customer-portal/overview",
+                  "customer-portal/suitability-check",
+                  "customer-portal/signing-documents",
+                  "customer-portal/project-tracking",
+                  "customer-portal/customization"
+                ]
+              },
+              {
+                "group": "Scotty AI Assistant",
+                "pages": [
+                  "scotty/overview",
+                  "scotty/ai-phone",
+                  "scotty/whatsapp-integration"
+                ]
+              },
+              {
+                "group": "Services",
+                "pages": [
+                  "services/overview",
+                  "services/subsidy-applications",
+                  "services/energy-certificates",
+                  "services/grid-registration",
+                  "services/disposal"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Integrations & API",
+            "groups": [
+              {
+                "group": "Integrations",
+                "pages": [
+                  "integrations/overview",
+                  "integrations/crm-erp",
+                  "integrations/accounting",
+                  "integrations/productivity"
+                ]
+              },
+              {
+                "group": "API & MCP",
+                "pages": [
+                  "api/overview",
+                  "api/authentication",
+                  "api/endpoints",
+                  "api/mcp"
+                ]
+              },
+              {
+                "group": "iFrame & Embeds",
+                "pages": [
+                  "embeds/iframe-check",
+                  "embeds/customer-portal-embed"
+                ]
+              }
+            ]
+          }
+        ],
+        "groups": [
+          {
+            "group": "RecoveryProbe",
+            "pages": [
+              "getting-started/navigation-overview"
+            ]
+          }
+        ]
+      },
+      {
+        "product": "United Kingdom",
+        "icon": "flag",
+        "description": "Documentation for autarc in the United Kingdom",
+        "tabs": [
+          {
+            "tab": "Product Guide",
+            "groups": [
+              {
+                "group": "Getting Started",
+                "pages": [
+                  "uk/introduction",
+                  "uk/getting-started/account-setup",
+                  "uk/getting-started/navigation-overview",
+                  "uk/getting-started/offline-mode"
+                ]
+              },
+              {
+                "group": "Administration & CRM",
+                "pages": [
+                  "uk/administration/overview",
+                  "uk/administration/customers",
+                  "uk/administration/project-management",
+                  "uk/administration/lead-management",
+                  "uk/administration/configurators",
+                  "uk/administration/scheduling",
+                  "uk/administration/tasks",
+                  "uk/administration/time-tracking",
+                  "uk/administration/team",
+                  "uk/administration/products",
+                  "uk/administration/documents",
+                  "uk/administration/maintenance-contracts",
+                  "uk/administration/wiki"
+                ]
+              },
+              {
+                "group": "Sales Documents",
+                "pages": [
+                  "uk/administration/offer-tool",
+                  "uk/administration/invoices",
+                  "uk/administration/proposals"
+                ]
+              },
+              {
+                "group": "Heating Planning",
+                "pages": [
+                  "uk/heating/overview",
+                  "uk/heating/room-scanning",
+                  "uk/heating/heat-loss-calculation",
+                  "uk/heating/heating-design",
+                  "uk/heating/emitter-sizing",
+                  "uk/heating/estimate"
+                ]
+              },
+              {
+                "group": "Solar & PV Planning",
+                "pages": [
+                  "uk/solar/overview",
+                  "uk/solar/photogrammetry",
+                  "uk/solar/module-layout",
+                  "uk/solar/shading-analysis",
+                  "uk/solar/system-simulation",
+                  "uk/solar/wallbox-planning",
+                  "uk/solar/technical-documentation"
+                ]
+              },
+              {
+                "group": "Air Conditioning",
+                "pages": [
+                  "uk/hvac/cooling-load"
+                ]
+              },
+              {
+                "group": "Installation & Handover",
+                "pages": [
+                  "uk/installation/handover"
+                ]
+              },
+              {
+                "group": "Field App",
+                "pages": [
+                  "uk/field-app/overview",
+                  "uk/field-app/daily-planning",
+                  "uk/field-app/documentation",
+                  "uk/field-app/protocols",
+                  "uk/field-app/offline-mode"
+                ]
+              },
+              {
+                "group": "Customer Portal",
+                "pages": [
+                  "uk/customer-portal/overview",
+                  "uk/customer-portal/suitability-check",
+                  "uk/customer-portal/signing-documents",
+                  "uk/customer-portal/project-tracking",
+                  "uk/customer-portal/customization"
+                ]
+              },
+              {
+                "group": "Scotty AI Assistant",
+                "pages": [
+                  "uk/scotty/overview",
+                  "uk/scotty/whatsapp-integration"
+                ]
+              },
+              {
+                "group": "MCS Compliance",
+                "pages": [
+                  "uk/services/mcs-audit"
+                ]
+              }
+            ]
+          },
+          {
+            "tab": "Integrations",
+            "groups": [
+              {
+                "group": "Integrations",
+                "pages": [
+                  "uk/integrations/overview",
+                  "uk/integrations/crm-erp",
+                  "uk/integrations/accounting",
+                  "uk/integrations/productivity"
+                ]
+              },
+              {
+                "group": "iFrame & Embeds",
+                "pages": [
+                  "uk/embeds/iframe-check",
+                  "uk/embeds/customer-portal-embed"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "product": "Italy",
+        "icon": "flag",
+        "description": "Documentazione di autarc per l'Italia",
+        "groups": [
+          {
+            "group": "Per iniziare",
+            "pages": [
+              "it/introduction"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "background": {
+    "color": {
+      "dark": "#30313D"
+    }
+  },
+  "fonts": {
+    "family": "Inter"
+  },
+  "redirects": [
+    {
+      "source": "/scotty/ai-workflows",
+      "destination": "/scotty/overview",
+      "permanent": true
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+---
+title: "Emitter Sizing for UK Heat Pump Systems"
+sidebarTitle: "Emitter Sizing"
+description: "Check radiators room by room at heat pump flow temperatures and plan replacements — emitter sizing for UK installations in autarc."
+---
+
+A heat pump runs at far lower flow temperatures than the boiler it replaces, so every emitter has to be checked: does this radiator still cover the room's heat loss at the design flow temperature? autarc's **Emitter sizing & hydraulic balancing** page answers that question for the whole property in one view — and turns the answers into a plan of what to keep, what to add, and what to replace.
+
+**Prerequisites:** a completed [MCS heat loss survey](/uk/heating/heat-loss-calculation) — the check needs the room-by-room heat loads and the emitters recorded in the room survey. If data is missing, the page links you straight back to the survey.
+
+To open it, go to the project's **Survey & Design** tab and open the **Emitter Sizing & Hydraulic Balancing** card in the **Heating** section.
+
+## Radiators by Heating Circuit
+
+The page groups the property's emitters by the **heating circuits** you defined in the heat loss survey. For each circuit you set the flow and return temperature, and the table below shows every emitter on the circuit with its output at those temperatures against the room's heat load — so undersized radiators stand out immediately.
+
+Not sure what temperature to run? Open the **Flow temperature suggestion**: autarc calculates the lowest flow temperature at which every room stays covered for the chosen spread — a cooler circuit runs the heat pump more efficiently — as well as the temperature the existing emitters would need. Apply a suggestion with one click, and compare figures for other common spreads.
+
+{/* screenshot: app=pro route=/projects/:projectId/uk/system-optimisation name=uk-emitter-sizing alt="The emitter sizing page with a heating circuit's radiators checked against their room heat loads at the design flow temperature" */}
+
+## Plan the Changes
+
+For each emitter you decide what happens to it:
+
+- **Keep** — the radiator covers the load at the design temperature.
+- **Replace** — pick a replacement from the radiator database; the original stays visible so the change is documented.
+- **Add** or **Remove** — plan new emitters or drop redundant ones; you can also duplicate an existing radiator as a starting point.
+
+Each water circuit shows an estimated **running cost per year**, so you can talk the customer through the trade-off between replacing radiators and running a slightly warmer circuit. Electric emitters are listed in their own section, since they don't take part in the wet system's balancing.
+
+## Hydraulic Balancing
+
+Below the emitter tables, the **Hydraulic Balancing** section calculates the valve settings for each circuit. Assign a valve model to each radiator — or set valves in bulk across the circuit — and autarc works out the presets from the flow rates. Warnings flag missing valve inputs so the balancing is complete before it goes in the report.
+
+## In the Report
+
+The proposed emitter changes and the hydraulic balancing are included in the [MCS Heat Loss Report](/uk/heating/heat-loss-calculation) — select the **Proposed emitter changes** section in the report dialogue. That's the documentation trail an auditor (and the customer) sees: what was there, what you changed, and why the system works at the design temperature.
+
+## Related Topics
+
+<CardGroup cols={2}>
+  <Card title="Heat Loss Calculation" icon="thermometer" href="/uk/heating/heat-loss-calculation">
+    Where the room heat loads and heating circuits come from.
+  </Card>
+
+  <Card title="Heating Design" icon="gear" href="/uk/heating/heating-design">
+    The proposed heat pump whose flow temperature the emitters are checked against.
+  </Card>
+
+  <Card title="Products" icon="box" href="/uk/administration/products">
+    Manage the radiators and valves you install.
+  </Card>
+
+  <Card title="Installation & Handover" icon="clipboard-check" href="/uk/installation/handover">
+    Where the finished design becomes paperwork.
+  </Card>
+</CardGroup>

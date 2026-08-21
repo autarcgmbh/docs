@@ -1,0 +1,80 @@
+---
+title: "Maintenance Contracts in autarc"
+sidebarTitle: "Maintenance"
+description: "Set up recurring maintenance agreements in autarc — contract templates, customer signature, reminders, and scheduling of the service visits."
+---
+
+Maintenance contracts turn one-off installations into recurring business. In autarc you create the agreement, generate a ready-to-sign contract document, send it to the customer for signature, and autarc schedules the upcoming service visits and reminds everyone involved — your team and the customer.
+
+Open **Maintenance** in the sidebar to see all contracts in a searchable table with the customer, title, status, price, next maintenance date, and owner.
+
+<Note>
+  Maintenance contracts may not yet be switched on for every company. If you don't see **Maintenance** in your sidebar, contact autarc support.
+</Note>
+
+{/* screenshot: app=pro route=/maintenance-contracts name=maintenance-contracts-list alt="The maintenance contracts table with statuses and next maintenance dates" */}
+
+## Creating a Contract
+
+Click **Create** on the Maintenance page — or start from the project itself: the pre-installation area of a project includes a maintenance contract step, which suggests the details from the project.
+
+Fill in the agreement:
+
+- **Title** and **Customer**, plus the **Service address** — one click copies the customer's address.
+- **Start Date** and an optional **Duration (years)**. Without a duration, the contract runs until cancelled.
+- **Recurrence** — how often maintenance is due, for example every 1 year for an annual service or every 6 months for biannual checks.
+- **Price** and **Notes** — the notes come pre-filled with a template of included services (inspection, cleaning, safety check, priority response, …) that you can adapt to your offer.
+- **Installed system** — select the system installed at the customer; its details are added to the contract.
+- **Owner** and **Responsible Team Member** — who owns the agreement and who performs the visits.
+- **Remind days before** — how much lead time your team gets before each due date.
+
+You can also attach documents such as service manuals or checklists to the contract.
+
+## Generating the Contract Document
+
+In the contract's document section, click **Generate** to create the contract as a PDF from your details (this can take a few minutes), or **Upload existing** if you already have a signed paper contract. Use **Preview** to check the result before sending.
+
+<Note>
+  Generating requires the responsible team member's signature on file — if it's missing, autarc prompts you to add one (or asks the responsible colleague to add theirs in their profile settings).
+</Note>
+
+## Sending It for Signature
+
+Click **Share** to email the contract to the customer as a PDF attachment. You can adjust the subject and message, add someone in Cc, and — with **Include Customer Portal link** — let the customer review and sign the contract online in the customer portal. Customers who aren't in the portal yet are invited automatically.
+
+Once the customer signs, the contract becomes **Active**.
+
+{/* screenshot: app=pro route=/maintenance-contracts name=maintenance-contract-share alt="Sharing a maintenance contract by email with a customer portal signing link" */}
+
+## Contract Statuses
+
+| Status | Meaning |
+| --- | --- |
+| **Draft** | Being prepared — fully editable |
+| **Awaiting signature** | Sent to the customer, not yet signed |
+| **Active** | In effect |
+| **Inactive** | Paused or deactivated |
+| **Expired** | The agreed duration has ended |
+
+Once a customer is involved — the contract is awaiting signature or active — the contract details are locked. You can still manage the appointments and reminders.
+
+## Appointments and Reminders
+
+autarc plans the upcoming maintenance visits from the recurrence schedule automatically and creates them as jobs, listed on the contract under **Scheduled appointments** — open one to assign a date and a team member on the [Jobs board](/administration/scheduling).
+
+Two kinds of reminders keep the schedule on track:
+
+- **Your team** is reminded the configured number of days before each maintenance date.
+- **The customer** can be reminded too — switch on **Send customer reminders** and choose SMS, e-mail, or both.
+
+## Related Pages
+
+<CardGroup cols={2}>
+  <Card title="Scheduling" href="/administration/scheduling">
+    Maintenance visits appear as jobs on your team's timeline.
+  </Card>
+
+  <Card title="Invoices" href="/administration/invoices">
+    Invoice completed maintenance visits from the job report.
+  </Card>
+</CardGroup>

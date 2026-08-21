@@ -1,0 +1,62 @@
+---
+title: "Share the Customer Portal Sign-in with Your Customers"
+sidebarTitle: "Portal Link"
+description: "Give customers their way into the autarc customer portal — project invitations, your branded sign-in link for your website, and portal links in emails."
+---
+
+The [customer portal](/uk/customer-portal/overview) is where your customers follow their project, upload photos, sign proposals, and book appointments. Customers do not register themselves — you invite them, and they sign in with their email address. This page shows the ways to get customers into the portal, and how to link the portal from your own website.
+
+## Invite a Customer from Their Project
+
+The invitation email is the main way into the portal.
+
+<Steps>
+  <Step title="Open the project">
+    Open the customer's project and find the **Customer Portal** card.
+  </Step>
+  <Step title="Send the invitation">
+    Click **Invite Customer**. You can edit the email's subject and message before sending — the default text invites the customer on behalf of your company. The customer needs an email address on file; add one first if it is missing.
+  </Step>
+  <Step title="The customer accepts">
+    The customer opens the link in the email and lands in their portal. On the project you can follow the status: **Customer Invited** turns into **Invitation Accepted** once they are in.
+  </Step>
+</Steps>
+
+{/* screenshot: app=pro route=/projects/:projectId name=uk-customer-portal-invite-card alt="The Customer Portal card on a project with the Invite Customer button" */}
+
+A few more controls on the same card:
+
+- **Resend invitation** — if the email did not arrive or the customer lost it.
+- **Copy invitation link** — share the customer's personal invitation yourself, for example in a chat message.
+- **View Portal** — see the portal exactly as this customer sees it.
+- **Revoke portal access** — cancels the invitation and signs the customer out immediately.
+
+<Note>
+  Invitations are also woven into other emails: when you share a proposal or a maintenance contract by email, you can tick **Include Customer Portal link** so the customer can view and sign the document online. See [Signing Documents](/uk/customer-portal/signing-documents).
+</Note>
+
+## Add the Portal Sign-in to Your Website
+
+Your portal has a branded sign-in page at:
+
+```text
+https://customer.autarc.energy/auth/<your-url-ending>
+```
+
+`<your-url-ending>` is your company's web address ending in autarc — the same one used for your configurator links, which you can see under **Settings → Products → Lead Acquisition**.
+
+Add this address as a "Customer login" link on your website so returning customers can always find their way back into the portal. Signing in is passwordless: the customer enters their email address and receives a sign-in link — no password to remember, and only invited customers can get in.
+
+The sign-in page and the portal carry your logo and brand colour when company branding is switched on — see [Customer Portal Customisation](/uk/customer-portal/customization).
+
+{/* screenshot: app=portal route=/auth/:companySlug name=uk-portal-branded-signin alt="The branded customer portal sign-in page with a company logo" */}
+
+## Can the Portal Be Embedded as an iFrame?
+
+No — the customer portal opens as its own page and cannot be placed inside your website as an iFrame. Because every customer sees their own private project data behind a sign-in, a link is the right way to share it.
+
+If what you want on your website is an embedded experience for **new** prospects, embed a [configurator](/uk/embeds/iframe-check) instead: it sits directly in your page, and every submission creates a lead in autarc.
+
+## What Customers Find Inside
+
+Once signed in, customers see the next steps you have enabled for them — configurators, photo uploads, document signing, appointment booking — and can follow their project's progress. See [Project Tracking](/uk/customer-portal/project-tracking) for the customer's view, and [Customer Portal Customisation](/uk/customer-portal/customization) for controlling what is shown.

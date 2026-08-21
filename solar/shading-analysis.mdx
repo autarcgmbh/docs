@@ -1,0 +1,51 @@
+---
+title: "PV Shading Analysis on the 3D Roof Model — autarc"
+sidebarTitle: "Shading Analysis"
+description: "Run a year-round shading simulation on your real 3D roof model in autarc — per-panel shading losses, sun path, and the impact of surrounding objects."
+---
+
+Shading is one of the leading causes of underperforming PV systems, and a shadow that looks harmless in July can sit on a string all winter. autarc simulates the sun's path over your planning across the whole year and shows you — panel by panel — where yield is lost and which object is responsible, so you can fix the layout before anything is installed.
+
+You need a planning with drawn roofs (and ideally placed panels) first — see [Module Layout](/solar/module-layout).
+
+## Run the Sun Simulation
+
+1. In the solar planning, open the **Settings** tab and switch on **Shading Simulation** (you can also toggle shading from the **Layers** menu).
+2. Choose what to look at: the **Yearly average**, a full **Yearly** cycle, or an **Hourly** view for a specific **Date** and **Time of day** — useful for showing a customer exactly what the roof looks like on a winter morning.
+3. Switch on the **Sun Path** to see the sun's trajectory over the building.
+
+Everything you modelled casts shadows: obstructions, chimneys, roof windows, trees, walls, and neighbouring roof surfaces — and on a [3D model](/solar/photogrammetry), the building's real geometry.
+
+{/* screenshot: app=pro route=/projects/:projectId/pv-planning/:planningId name=shading-simulation alt="The sun simulation showing shadows on the roof with the sun path visible" */}
+
+<Tip>
+  Your company can set every new planning to start with the shading simulation switched on — the shading results are then applied automatically when presentations are generated.
+</Tip>
+
+## Include the Surroundings
+
+Neighbouring buildings, terrain, and vegetation often shade more than anything on the roof itself. Switch on **3D Terrain** in the planning toolbar to bring the surroundings into the scene from a high-resolution elevation model. 3D Terrain is available with the Google Orthomap and DOP20 Orthomap backgrounds, where elevation data exists for the address; your company can also enable it by default for new plannings.
+
+You can additionally display the **Annual Sunshine** overlay — the average yearly solar energy per square metre across the site — as a quick visual indication of sunny and shaded areas. It is a display aid and is not yet part of the yield calculation.
+
+## Read the Results Panel by Panel
+
+With **Panel Shading** switched on, every module is coloured by how much of the year it spends in shade, and selecting a panel shows its individual **Shade loss**. The planning also shows the **Average shading** across the system.
+
+The **Shading objects** ranking is the fastest route to a better design: it lists the modelled objects by the yearly energy you would gain by removing each one — in kWh per year and as a percentage. Because objects can shade the same modules, each figure is the gain from removing that object on its own.
+
+Use the results to improve the design:
+
+- **Move or remove panels** in the [layout](/solar/module-layout) where losses concentrate, and watch the figures update.
+- **String with shading in mind** — group heavily shaded panels together rather than mixing them into otherwise sunny strings, since a shaded module drags down its whole string.
+- **Recommend module-level electronics** — where shade is unavoidable, the per-panel figures give you the evidence to quote DC optimizers or micro inverters.
+- **Talk to the customer about the tree** — a ranking entry showing a single tree costs hundreds of kilowatt-hours per year is a very persuasive picture.
+
+## From Analysis to Report and Simulation
+
+The shading results flow into the rest of the workflow automatically:
+
+- The [system simulation](/solar/system-simulation) uses the shaded yield, so the savings and payback you present already account for shading.
+- Click **View analysis** in the shading settings to open the **Shade Report** — a customer-ready document with the system's shading losses per array, monthly sun availability, sunpath diagrams including the horizon, and the shading-object breakdown. It is part of the planning's [technical documentation](/solar/technical-documentation) and can be downloaded as a PDF.
+
+{/* screenshot: app=pro route=/projects/:projectId/technical-documentation/:planningId/shade-report name=shade-report alt="The shade report with per-array shading losses and the sunpath diagram" */}

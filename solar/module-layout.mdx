@@ -1,0 +1,74 @@
+---
+title: "PV Module Layout and String Planning on 3D Roof Models"
+sidebarTitle: "Module Layout"
+description: "Place PV modules automatically or manually on your 3D roof model in autarc — handles complex roof shapes, dormers, and obstacles with precision."
+---
+
+The layout you draw in the solar planning determines everything downstream: the system size, the string configuration, the shading result, and the numbers in your proposal. autarc lets you fill roofs automatically for speed and place panels by hand where the geometry demands it — on the same roof, in the same design.
+
+You need a planning background first — map imagery, your own image, or a [3D model](/solar/photogrammetry).
+
+## Draw the Roof Surfaces
+
+<Steps>
+  <Step title="Add a roof">
+    Click **Add**, then choose **Roof (auto-detect)** and click on a visible roof surface — autarc detects its outline. For manual control, choose **Roof** and trace the edges yourself (freeform, rectangular, or circle). Hold Shift while drawing to disable line snapping.
+  </Step>
+  <Step title="Set the roof properties">
+    Select the roof to set its **Slope**, **Compass direction**, **Roof material**, and base and top heights. These feed the yield calculation and the shading simulation, so enter them accurately when planning on 2D imagery — on a 3D model they come from the geometry.
+  </Step>
+  <Step title="Go beyond the roof if needed">
+    Panels are not limited to roofs: you can also draw **Fences** and **Carports**, and turn a roof edge into a facade to place panels on a **Wall**.
+  </Step>
+</Steps>
+
+{/* screenshot: app=pro route=/projects/:projectId/pv-planning/:planningId name=module-layout-roof-drawing alt="Drawing a roof outline on the planning background with the Add menu open" */}
+
+## Add Obstructions, Windows, and Trees
+
+Anything that blocks panels — or casts a shadow — belongs in the plan:
+
+- **Obstruction** — pick a shape (**Freeform**, **Rectangular**, **Circle**, **Conical**, or **Spherical**) and draw it on the roof. Set its size, height, and **Setback** (the clearance panels must keep). A chimney is simply a rectangular obstruction with a height; antennas and satellite dishes can stand on a pole. You can switch a placed obstruction between shapes without losing its measurements, and categorise it (skylight, smoke vent, roof exit, rooftop plant).
+- **Window** — roof windows are excluded from panel placement with their clearance zone.
+- **Tree** — choose a spherical or conical crown and set stem and crown dimensions; trees matter mainly for the [shading analysis](/solar/shading-analysis).
+
+Automatic panel filling avoids all of these zones on its own.
+
+<Note>
+  Where national rules apply, autarc enforces them in the layout automatically — for example minimum roof-edge setbacks in MCS-compliant plannings (UK), or the fire-safety lanes and edge clearances required for buildings under fire-prevention control in Italy.
+</Note>
+
+## Place the Solar Panels
+
+1. Click **Add** → **Solar Panel** and pick a panel from your catalogue. If your catalogue is empty, you can copy panels from autarc's product database — see [Products](/administration/products).
+2. Choose **Fill Automatically** to fill the roof (respecting setbacks and exclusion zones) or **Place Manually** to click panels into position one by one. Both can be combined on the same roof.
+3. Fine-tune the panel group: tilt mode (**Flush**, **Single-tilt**, or **Dual-tilt** for flat roofs), **Panel tilt**, **Row spacing** and **Column spacing**, ridge and valley spacing, the number of rows and columns, and the layout orientation. Default panel spacing for new plannings lives in the planning **Settings**.
+
+The summary shows the running totals — nominal power, panel count, and estimated production — as you work. Use **Undo**/**Redo** (Ctrl\+Z / Ctrl\+Shift\+Z) freely; the keyboard shortcut list is in the help menu.
+
+## Plan Inverters and Strings
+
+<Steps>
+  <Step title="Add an inverter">
+    Click **Add** → **Inverter** and choose a product. autarc shows its DC inputs, MPP trackers, and the resulting **DC/AC-ratio** so you can size the system correctly. Prefer module-level electronics? Choose **Micro Inverter** or **DC Optimizer** instead and click (or drag across) panels to assign them.
+  </Step>
+  <Step title="Create the strings">
+    Use **Auto-create strings** to let autarc string the panels for you, or draw strings yourself: click a panel to start a string and drag across panels to add them, then attach the string to an inverter MPP tracker.
+  </Step>
+  <Step title="Check the electrical limits">
+    autarc validates each string against the inverter's voltage window at your minimum and maximum ambient temperatures — telling you exactly how many panels to add or remove — and warns when a tracker's current would exceed the inverter's rating. Set realistic min/max temperatures for your region in the inverter settings.
+  </Step>
+</Steps>
+
+Not sure which inverter fits? The inverter comparison ranks the inverters in your catalogue by fit — flagging voltage and current conflicts and estimating clipping — and can apply the best choice including its strings in one step.
+
+{/* screenshot: app=pro route=/projects/:projectId/pv-planning/:planningId name=string-planning alt="Strings drawn across panels with the inverter's string checks visible" */}
+
+## Add Storage and Mounting
+
+- **Battery** — click **Add** → **Storage** and choose a battery product; it appears in the system summary and can be simulated (and compared against alternatives) in the [system simulation](/solar/system-simulation).
+- **Mounting system** — assign a mounting system product to the design so it is part of the system and its costs.
+
+## Next Step
+
+Run the [shading analysis](/solar/shading-analysis) to see how dormers, chimneys, trees, and the surroundings affect your layout — then adjust the placement before you simulate and quote.

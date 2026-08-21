@@ -1,0 +1,92 @@
+---
+title: "Working Offline in autarc: What Syncs and When"
+sidebarTitle: "Offline Mode"
+description: "autarc keeps working without an internet connection — learn what data is available offline, what queues for sync, and how changes upload when you reconnect."
+---
+
+autarc Pro is built for field work without a connection. Basements, boiler rooms, and rural sites often have no signal — the app keeps working there and syncs everything once you are back online.
+
+## Before You Go Offline
+
+Two rules are worth planning around:
+
+<Steps>
+  <Step title="Sign in while online">
+    The first sign-in on a device needs a connection. After that, you stay signed in.
+  </Step>
+  <Step title="Open each project once while online">
+    Opening a project loads its data onto your device. It then stays available offline for the rest of the session — you can keep several projects loaded and switch between them. Open the projects you need before you leave, for example the morning before a scanning appointment at a customer's home.
+  </Step>
+</Steps>
+
+<Warning>
+  Restarting the app while offline clears the loaded projects until you reconnect. Changes you already made are safe — they survive a restart and upload later — but avoid restarting offline if you still need to work on a project.
+</Warning>
+
+## The Sync Badge
+
+The sync badge in the top bar always shows the current state: **offline**, **syncing**, or **in sync**. Changes made offline queue on your device and upload automatically when the connection returns — even if you closed the app in between. Scan and photo uploads also resume on their own; you never need to repeat a scan.
+
+{/* screenshot: app=pro route=/projects/:projectId name=sync-badge-offline alt="The sync badge in the top bar showing the offline state" */}
+
+## What Works Offline
+
+Within the projects you loaded while online, you can keep working normally:
+
+- Editing project data and project forms
+- Room-by-room heat load calculation
+- LiDAR room scans and floor scans — stored on the device and uploaded later
+- Photos and file attachments
+- Generating and viewing PDF reports
+- Radiator and valve product lookup from the cached product catalogue
+- Creating customers and projects — the customer or project number is assigned once you are back online
+
+## What Needs a Connection
+
+Features that talk to a server stay unavailable offline, including:
+
+- Scotty and voice input
+- Creating an offer, and converting offers into order confirmations
+- Finalising an invoice that does not have a number yet
+- PV and heat pump simulations, including heat pump model selection
+- Uploading or analysing a floor plan (drawing rooms and scanning them works offline)
+- Downloading documents from the Documents page
+- Lead and customer CSV bulk uploads, and outbound lead emails
+- Switching companies
+- Help Centre articles and support chat
+
+The list is not exhaustive — the app tells you when an action is unavailable rather than failing silently.
+
+## Common Situations
+
+<Accordion title="Preparing for a site visit without signal">
+  While still online, open every project you will work on that day. Their data loads onto your device and stays available for the session. Then work as usual on site — scans, photos, forms, and heat load calculations all keep working.
+</Accordion>
+
+<Accordion title="Losing the connection mid-task">
+  Just keep going. The sync badge switches to **offline** and your changes queue up. When the connection returns, the badge shows **syncing** and then **in sync** — nothing to do on your side.
+</Accordion>
+
+<Accordion title="Working in more than one browser tab">
+  Only one tab can save changes while offline. Any other open tab turns read-only, and anything typed there is not kept — keep your work in a single tab until you are back online.
+</Accordion>
+
+<Accordion title="A project opens incomplete or not at all">
+  A project you have never opened online is unavailable offline, or opens with a notice that only part of its data is there. Reconnect once and open it to load it fully.
+</Accordion>
+
+<Tip>
+  Installers using the autarc Field app have their own offline workflow — see [Field App offline mode](/field-app/offline-mode).
+</Tip>
+
+## Related Pages
+
+<CardGroup cols={2}>
+  <Card title="Room Scanning" icon="cube" href="/heating/room-scanning">
+    Capture LiDAR scans on site without a connection
+  </Card>
+
+  <Card title="Project Management" icon="folder-open" href="/administration/project-management">
+    Open the projects you need before going offline
+  </Card>
+</CardGroup>

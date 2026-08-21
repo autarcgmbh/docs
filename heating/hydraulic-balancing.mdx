@@ -1,0 +1,57 @@
+---
+title: "Procedure B Hydraulic Balancing for Heat Pumps | autarc"
+sidebarTitle: "Hydraulic Balancing"
+description: "Automatically calculate flow rates and valve pre-settings for any heating system using Procedure B — with valve libraries from leading manufacturers and the VdZ confirmation form."
+---
+
+Hydraulic balancing ensures every radiator and underfloor heating loop receives exactly the flow rate its room needs — no more, no less. Without it, rooms near the heat source overheat while distant rooms stay cold and the heat pump runs inefficiently. autarc calculates the flow rates and valve setting values automatically using procedure B, and generates the VdZ confirmation form that German funding applications require.
+
+You need a completed [heat loss calculation](/heating/heat-loss-calculation) — procedure B derives everything from the room-by-room heat loads. Open **Projects**, select the project, go to **Survey & Design** and open **Emitter Sizing & Hydraulic Balancing**; the **Hydraulic Balancing** section sits below the heating surface tables.
+
+## When is Hydraulic Balancing Required?
+
+- **KfW subsidy 458 and BAFA funding (Germany)** require a documented hydraulic balance to procedure B, confirmed on the VdZ form.
+- Any renovation that changes the flow conditions — a new heat pump, replaced emitters, added circuits — benefits from rebalancing.
+
+<Accordion title="Procedure A vs. procedure B">
+  Procedure A estimates valve settings with simplified assumptions. Procedure B derives them from the calculated room-by-room heat load and the valve characteristics — it is more precise and is the method German funding programmes expect. autarc implements procedure B, which is why the room-based heat load calculation is a prerequisite.
+</Accordion>
+
+## Step-by-step Workflow
+
+<Steps>
+  <Step title="Record the valves">
+    Tell autarc which thermostatic valve sits on each heating surface. Set a default valve once in the **Components** step of the heat load wizard — it pre-fills every emitter — and adjust individual emitters where they differ. The built-in valve database covers models from manufacturers including IMI Heimeier, Danfoss, Oventrop, Resideo, Cosmo, Taconova and Kermi, plus manifold valves for underfloor heating and valve emitters.
+
+    For each valve, choose manufacturer, model and dimension. Enter the distance from the valve to the boiler and the pipe material — both are needed to calculate a setting value, and autarc reminds you where they are missing.
+  </Step>
+  <Step title="Review flow rates and setting values">
+    autarc calculates the required flow rate for every emitter from its room's heat load and the flow/return temperatures you set per heating circuit in [emitter sizing](/heating/emitter-sizing), then derives the exact pre-setting value for each valve. The table shows room and floor, heat load, heating surface, flow rate, valve and **Setting Value**, plus the total volume flow of the system at the selected temperatures.
+
+    {/* screenshot: app=pro route=/projects/:projectId/system-optimisation name=hydraulic-balancing-table alt="The hydraulic balancing table with flow rates and valve setting values per emitter" */}
+  </Step>
+  <Step title="Replace valves that cannot be balanced">
+    autarc flags valves that cannot achieve the required setting — for example when the calculated flow coefficient exceeds the valve's maximum, or when no setting value can be calculated for the model at all. Replace a valve directly from the table, or replace many at once with the bulk action (distances to the boiler still need to be set per valve). Replaced valves are marked so you keep track of what changes on site.
+  </Step>
+  <Step title="Generate and sign the VdZ form">
+    The VdZ form is the standard confirmation of a completed hydraulic balance and must be uploaded as proof for KfW and BAFA funding. Generate it from the project's subsidy section: autarc fills it from your balancing data, asks for the few remaining system values (such as the distance to the farthest emitter), and files the form under the project's **Documents** after a short generation time.
+
+    The form then needs two signatures — the heating engineer's and the customer's. Sign it in the pre-installation checklist or on site in the Field App, where the customer signs on the device; see [protocols and signatures](/field-app/protocols). The project shows the signature status until both are complete.
+  </Step>
+</Steps>
+
+<Tip>
+  Received a VdZ form from an external planner? Upload it to the built-in VdZ form checker in the project's subsidy section — autarc checks it for funding-eligibility issues before you submit it.
+</Tip>
+
+## Reports and Documentation
+
+- The **planning report** combines heat load, heating surface design and hydraulic balancing in one document.
+- The heat load report can include a **preliminary hydraulic balancing** at a standard temperature spread of 15, 10, 7 or 5 K — useful early in the project, before the final flow temperatures are fixed.
+- The **VdZ form** is the funding-relevant confirmation, signed by engineer and customer.
+
+## Benefits
+
+- **No manual calculation:** enter the data once — every flow rate and valve setting value updates automatically when you change a temperature.
+- **Consistent with the rest of the planning:** the same heat loads and heating circuits drive [emitter sizing](/heating/emitter-sizing), [heating design](/heating/heating-design) and the balancing — nothing is re-entered.
+- **Works on site:** the calculation runs offline too, so you can check and set valves in the plant room without reception — see [offline mode](/getting-started/offline-mode).

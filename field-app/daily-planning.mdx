@@ -1,0 +1,88 @@
+---
+title: "Daily Schedule and Job Assignment in the autarc Field App"
+sidebarTitle: "Daily Planning"
+description: "Field technicians see their daily installation schedule in the autarc Field App — with job details, addresses, driving times, and appointment reminders."
+---
+
+When a mechanic opens the Field App, the **Tasks** tab already shows their day: every installation and job the office has planned, in chronological order, with times, addresses, and everything needed to get going — no phone calls and no printed worksheets.
+
+## Where the Schedule Comes From
+
+The office plans the day in autarc Pro; the Field App simply shows the result:
+
+- **Installations** appear once the office has prepared the project in autarc Pro — dates set, mechanics assigned, and the prepared data shared with the team. A multi-day installation appears on every day of its date range.
+- **Jobs** — maintenance visits, repairs, consultations, emergencies, and so on — appear when they are scheduled to the mechanic on the [Jobs board](/administration/scheduling).
+
+Schedule changes made in the office sync to the phone automatically.
+
+<Note>
+  If a mechanic's day view stays empty, the project has usually not been prepared and shared from autarc Pro yet — check the project's dates, the assigned team, and the scheduled jobs.
+</Note>
+
+## The Day View
+
+{/* screenshot: app=field route=/ name=field-daily-timeline alt="The Tasks day view with a timeline of jobs, driving time between stops, and the current-time indicator" */}
+
+- **Browse days** with the arrows next to the date or by swiping left and right. When you are viewing another day, a floating **Today** button brings you straight back.
+- **Timeline** — on days with jobs, entries are laid out on a timeline with their start times, and a line marks the current time so you always see where you are in the day.
+- **Driving time** — between two consecutive jobs, the app shows the estimated driving time to the next stop.
+- **Weather** — each card shows the current temperature and conditions at that site's location, highlighted when it is near or below freezing.
+- **Next appointment** — on a day with no entries, a **Go to next project** button jumps ahead to the next day that has something planned.
+
+### Project and Job Cards
+
+An installation card shows the project name, its date span, product badges (heat pump, solar), and the installation status. Tapping the card opens the full project — see [Documentation](/field-app/documentation) for what is inside. Each card also offers:
+
+- **The address** — one tap opens **Directions** in Apple Maps or Google Maps, no typing or copying.
+- **Quick Links** — shortcuts straight to the sections mechanics need most, such as **Materials** and **Protocols**.
+
+A job card shows the job title, its time range, and a badge for the job type (Consultation, Maintenance, Repair, Emergency, Complaint, or Other), plus the address with the same one-tap directions. Once the job's report has been finalised and signed, the card carries a **Completed** badge. Inside, the job shows its description, schedule, contact person, assigned team members, documents, and the [job report](/field-app/protocols#job-reports).
+
+Mechanics can also set the installation status of a project (**In Progress**, **Completed**) directly from the project view, so the office sees at a glance how far the work has come.
+
+## Appointment Reminders
+
+The app can remind a mechanic before each appointment with a push notification. Everyone controls this for themselves: open the settings via the gear icon, and under **Notifications** set **Appointment reminder** to **Off** or to 5, 10, 15, 30, or 60 minutes before the appointment.
+
+<Tip>
+  Review tomorrow's projects at the end of each working day, while there is still time to check documents and flag questions to the office.
+</Tip>
+
+## The Time Tab
+
+The **Time** tab records **Working hours** and absences in a monthly calendar. Each day shows the recorded hours against that day's target, and bank holidays are marked automatically.
+
+{/* screenshot: app=field route=/time-tracking name=field-time-tab alt="The Time tab showing the monthly working-hours calendar with recorded and target hours" */}
+
+<Steps>
+  <Step title="Create an entry">
+    Tap the **\+** button (or tap an empty day) to open **Create time entry**.
+  </Step>
+  <Step title="Choose the type">
+    Pick **Working hours** for time worked, or **Absence** for **Vacation** or **Sick leave** (full day or half day, morning or afternoon).
+  </Step>
+  <Step title="Fill in the details">
+    For working hours, set the date, **Start** and **End** times, and an optional **Break (Min)**. Link the entry to a **Project** or a **Job**, so the time lands on the right work.
+  </Step>
+  <Step title="Save">
+    The entry syncs to the Time Tracking module in autarc Pro, where the office reviews it. Approved entries show an **Approved** badge in the app.
+  </Step>
+</Steps>
+
+The app checks entries as you create them: overlapping entries are rejected, and time cannot be booked on bank holidays. The daily target hours come from the working hours an administrator sets for each team member in autarc Pro. For how the office manages and approves the team's hours, see [Time Tracking](/administration/time-tracking).
+
+## Related Topics
+
+<CardGroup cols={3}>
+  <Card title="Field App Overview" icon="mobile-screen" href="/field-app/overview">
+    What the Field App is, who uses it, and how mechanics get access.
+  </Card>
+
+  <Card title="Documentation" icon="camera" href="/field-app/documentation">
+    Capturing photos and documents, and viewing what the office shared.
+  </Card>
+
+  <Card title="Offline Mode" icon="wifi-slash" href="/field-app/offline-mode">
+    How the schedule stays available when there is no signal on site.
+  </Card>
+</CardGroup>

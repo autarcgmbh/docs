@@ -1,0 +1,77 @@
+---
+title: "Customer Presentations in autarc"
+sidebarTitle: "Presentations"
+description: "Turn planning and simulation results into a branded slide presentation for your customer — preview, export as PDF, and share via the customer portal."
+---
+
+Presentations are slide-based, branded documents that sell your planned energy system to the customer — savings, ecological impact, and the components you've planned, all generated automatically from your project's simulation data.
+
+<Note>
+  Don't confuse **Presentations** with the sidebar item **Proposals**: Proposals are the formal, itemised offers described on the [Offer Tool page](/uk/administration/offer-tool). Presentations are the visual slide decks — you'll find them as a tab on the Proposals page.
+</Note>
+
+## Prerequisites
+
+- Access to autarc's solar planning (part of the solar plan).
+- A project with a completed [solar planning and simulation](/solar/system-simulation) — the presentation pulls its numbers from there.
+
+## Create a Presentation
+
+Open the project's solar planning, run or open a simulation, and click **Create presentation**. The presentation is generated from the simulation's components, prices, and savings figures. Behind **Open presentation** you'll get back to it later.
+
+You can create several presentations per project — for example one per simulation scenario — and switch the linked simulation from the menu in the editor's top bar.
+
+## Find Your Presentations
+
+Click **Proposals** in the sidebar, then the **Presentations** tab, for the company-wide list — searchable and filterable by customer and project, with columns for total price, system components (solar, battery, heat pump), and energy output. Inside a project, the **Proposals** tab lists that project's presentations.
+
+{/* screenshot: app=pro route=/offers/proposals name=uk-presentations-list alt="The Presentations list showing system components and total price per presentation" */}
+
+## The Slides
+
+Each presentation is built from slide sections you can switch on or off:
+
+- **General** — **Cover page**, **System summary**, **Ecological impact** (avoided CO₂, planted-tree equivalents), **About us**, and **Contact**.
+- **Simulation** — **Energy consumption**, **Energy flow**, **Economic savings** (investment, break-even, return), and **Monthly savings**.
+- **Solar** — **Solar system overview**, **Planning details**, **Solar panels**, and **Inverter**.
+- **Battery** — the planned battery storage.
+- **Heating** — the planned **Heat pump**.
+- **E-Mobility** — **Wallbox** and **Electric Vehicle**, where e-mobility is part of the simulation.
+
+Component slides show the product's key specifications automatically from your product data.
+
+## Customise a Presentation
+
+Open a presentation to edit it — changes save automatically:
+
+- **Rename it** and check the linked customer, project, and contact person in the sidebar.
+- **Toggle slides** on or off under **Sections** in the sidebar.
+- **Edit slide images** — click **Edit** on a slide to upload your own photo, pick one of the project's solar photos, or take a new one; on the cover page you can also change the title text.
+- **Pricing summary** — the sidebar shows the component prices, discount, net total, and total including VAT, taken from the linked simulation.
+
+The **About us** slide is filled from your company content in **Settings → Branding**, and the default slide selection for new presentations is set under **Settings → Presentation**.
+
+{/* screenshot: app=pro route=/proposals/:proposalId name=uk-presentation-editor alt="The presentation editor with the slide area and the sections sidebar" */}
+
+## Share and Download
+
+- **Download** in the footer exports the presentation as a PDF — **Download in another language** if the customer prefers one.
+- **Share** sends the PDF by e-mail to the customer, with an editable subject and message. Shared presentations also appear in the customer's portal under **Presentations**, next to their offers and project status — see [Customer Portal](/uk/customer-portal/overview).
+
+## Comments
+
+Use the comments icon in the top bar to discuss a presentation with your team — for example a review before it goes out. Comments are internal and never visible to the customer.
+
+## Delete a Presentation
+
+In the Presentations list, open the three-dot menu on the row and select **Delete**, then confirm. This can't be undone.
+
+<CardGroup cols={2}>
+  <Card title="System Simulation" icon="chart-line" href="/solar/system-simulation">
+    The simulation data that feeds every presentation.
+  </Card>
+
+  <Card title="Offer Tool" icon="file-signature" href="/uk/administration/offer-tool">
+    Follow up the presentation with a formal, itemised offer.
+  </Card>
+</CardGroup>

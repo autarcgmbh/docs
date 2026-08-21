@@ -1,0 +1,66 @@
+---
+title: "The Heat Pump Check: Suitability in Minutes"
+sidebarTitle: "Heat Pump Check"
+description: "Run a five-minute heat pump suitability check in autarc — building and consumption data in, a customer-ready report with savings estimate out."
+---
+
+The Heat Pump Check answers the first question of every heat pump project: is this building suitable at all? You fill in one form about the building, the current heating system, and other energy sources — it takes only a few minutes — and autarc calculates the heat load, the annual energy demand, and the savings potential. The result is a customer-ready PDF report you can download or send by email, perfect for qualifying a lead before the first site visit.
+
+To start it, open **Projects** in the sidebar, select a project, go to the **Survey & Design** tab, and open **Heat Pump Check**.
+
+<Note>
+  The Heat Pump Check is available in Germany, Austria, and Switzerland, and in an Italian version adapted to Italy's climate zones and fuel units. It is not available in the UK.
+</Note>
+
+## Filling in the Check
+
+The form has three sections. Every field saves automatically, so you can leave and come back without losing anything.
+
+<Tabs>
+  <Tab title="Building">
+    The basics that determine the building's heat demand: **Postcode** (used to look up the local climate data), **Building type**, **Building age** (pick a range, or enter the exact year if known), **Monument protected**, **Residents**, **Floors**, **Heated living area (in m²)**, **Window glazing**, and whether facade or roof insulation was retrofitted.
+  </Tab>
+  <Tab title="Heating system">
+    The current system: **Old heating system type** (gas, oil, pellets, district heating, …) and its construction year, how drinking water is heated, **Room heating type** (underfloor heating, radiators, or both), **Pipe system type**, and optionally the maximum flow temperature and the year of the last hydraulic balancing. The key input is the **average energy consumption of the last 3 years** — the unit follows the fuel automatically: kWh for gas and district heating, litres for oil, kg for pellets.
+  </Tab>
+  <Tab title="Other energy sources">
+    Anything that covers part of today's heat demand: a **solar thermal system** (what it supplies and its collector area) and a **fireplace** (wood type and amount burnt per year). autarc adds their contribution to the building's energy balance so the heat load isn't underestimated.
+  </Tab>
+</Tabs>
+
+Once all required fields are complete, click **Create Report**. The check is marked as completed and the report becomes available on the Survey & Design page.
+
+{/* screenshot: app=pro route=/projects/:projectId/heatpump-check name=heat-pump-check-form alt="The Heat Pump Check form with the Building, Heating system, and Other energy sources sections" */}
+
+## What the Result Contains
+
+The report is written to be handed to your customer. It combines:
+
+- **Our preliminary calculations** — the estimated heat load in kW, the average heat load per square metre, and the annual energy consumption derived from the entered data.
+- **Saving potential** — yearly heating energy costs, energy consumption, and CO₂ emissions today compared with a heat pump, plus a second scenario combining a heat pump with a solar system.
+- **Suitability assessment** — a traffic-light evaluation of the building: heating system, underfloor heating vs. radiators, pipe system, drinking water circulation, and the building shell (insulation and glazing). Warnings flag points that need attention — for example, a radiator-only system that may need higher flow temperatures, or monument protection that can restrict installation options. A subsidies section rounds off the report.
+
+{/* screenshot: app=pro route=/projects/:projectId/heatpump-check name=heat-pump-check-report alt="The Heat Pump Check report with calculation results and the traffic-light suitability assessment" */}
+
+<Tip>
+  If the calculated heat load comes out negative, the annual consumption and the number of residents are not realistically related — the hot water share then outweighs the heating energy. Double-check both values.
+</Tip>
+
+## Downloading and Sharing the Report
+
+- **Download** — click **Download** on the report. Before the PDF is generated you choose exactly which parts to include: **Result of the check**, **Input data**, **Our calculation**, **Saving potential**, and **Building requirements**. You can also set the report title and language.
+- **Send by email** — use the share option to email the PDF directly to your customer. Their email address is pre-filled from the project, and you can add a Cc address and edit the subject and message before sending.
+
+## After the Check
+
+A positive quick check is the cue for the next steps in the [heating planning journey](/heating/overview):
+
+<CardGroup cols={2}>
+  <Card title="Technical Feasibility Check" icon="clipboard-check" href="/heating/technical-feasibility-check">
+    Verify the installation on site — boiler room, placement, and electrics.
+  </Card>
+
+  <Card title="Heat Loss Calculation" icon="thermometer" href="/heating/heat-loss-calculation">
+    Replace the estimate with a precise room-by-room heat load per DIN/TS 12831.
+  </Card>
+</CardGroup>

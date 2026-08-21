@@ -1,0 +1,70 @@
+---
+title: "Heat Pump Planning in autarc: From LiDAR to Final Report"
+sidebarTitle: "Heat Pump Planning"
+description: "Plan a complete heat pump installation in autarc — from LiDAR building survey through heat load, heating surface checks, sizing, and hydraulic balancing."
+---
+
+Planning a heat pump traditionally means juggling a tape measure, several calculation tools and often an external consultant. In autarc, the whole journey — from the first customer conversation to the funding-ready report — runs in one project, and every step reuses the data of the one before. This page walks through a realistic project from start to finish; each step links to the detailed guide.
+
+All planning tools live on the project's **Survey & Design** tab. They work offline too, so the entire on-site part runs without mobile reception — see [offline mode](/getting-started/offline-mode).
+
+## The Complete Workflow
+
+<Steps>
+  <Step title="Qualify the enquiry with the Heat Pump Check">
+    A customer asks whether their house is suitable. Before anyone drives out, run the [Heat Pump Check](/heating/heat-pump-check): a rough assessment of the building's heat pump suitability from a handful of inputs, with a shareable result. Unsuitable or not-yet-ready buildings are filtered out early; promising ones become a project.
+  </Step>
+  <Step title="Survey the site: feasibility check and room scan">
+    On site, two things happen in one visit:
+
+    - The [technical feasibility check](/heating/technical-feasibility-check) records the installation prerequisites — heating room, electrics, the planned outdoor unit location — and lets you place the heat pump at the installation site in augmented reality to spot clearance problems and show the customer what it will look like.
+    - [Room scanning](/heating/room-scanning) captures the building's geometry with the iPhone or iPad LiDAR sensor, floor by floor. The scan becomes the room data for everything that follows — no tape measure, no re-typing. Where scanning is not possible, rooms can be entered manually instead.
+  </Step>
+  <Step title="Calculate the heat load (DIN EN 12831)">
+    Back in the office — or still on site — complete the [heat loss calculation](/heating/heat-loss-calculation): building data, U-values, and the scanned rooms reviewed and completed. autarc calculates every room's heat load to DIN EN 12831 and creates the compliant report, which doubles as funding documentation (KfW subsidy 458 / BAFA in Germany).
+  </Step>
+  <Step title="Verify the emitters">
+    Before choosing a heat pump, check that the heat gets into the rooms: [emitter sizing](/heating/emitter-sizing) compares every radiator and underfloor loop against its room's heat load at the flow temperature you are aiming for, and suggests replacements where an emitter falls short. The outcome is the lowest flow temperature the building can run at — the single biggest lever for the heat pump's efficiency.
+  </Step>
+  <Step title="Design the system (VDI 4645)">
+    With the verified heat load and flow temperature, complete the [heating design](/heating/heating-design): select the heat pump from your product list, set the bivalence point, size the buffer and hot water tanks, and check the sound assessment against the TA Lärm limits (Germany). The performance diagram shows how the chosen unit behaves across the whole temperature range, and the report documents the design to VDI 4645.
+  </Step>
+  <Step title="Balance the system (procedure B)">
+    [Hydraulic balancing](/heating/hydraulic-balancing) turns the room heat loads into flow rates and exact valve setting values, flags valves that need replacing, and generates the VdZ confirmation form. Engineer and customer sign it digitally — on site via the Field App if you like (see [protocols and signatures](/field-app/protocols)) — and the form is filed with the project's documents as funding proof.
+  </Step>
+  <Step title="Close the loop: proposal and subsidy">
+    The planning results feed straight into the commercial side: create the customer's quote with the [offer tool](/administration/offer-tool), and hand the funding paperwork to the [subsidy service](/services/subsidy-applications) (Germany), which builds on the heat load report and the signed VdZ form you already produced.
+  </Step>
+</Steps>
+
+{/* screenshot: app=pro route=/projects/:projectId name=heat-pump-planning-survey-design alt="A project's Survey & Design tab showing the planning tools from check to balancing" */}
+
+## Why the Connected Workflow Matters
+
+Every handoff between separate tools costs time and invites transcription errors. In autarc, the scan feeds the heat load, the heat load feeds the emitter check and the design, and the design feeds the balancing — change a value once and everything downstream recalculates. Just as important: the norm-compliant chain (DIN EN 12831 heat load, VDI 4645 design, procedure B balancing) is exactly what German funding programmes require, so the documentation exists as a by-product of the planning rather than as extra paperwork.
+
+<Note>
+  Cooling in scope too? The same room data also drives the [cooling load calculation](/hvac/cooling-load) for air-conditioning projects.
+</Note>
+
+## Module Quick Links
+
+<CardGroup cols={2}>
+  <Card title="Heat Loss Calculation" icon="thermometer" href="/heating/heat-loss-calculation">
+    Room-by-room heat load to DIN EN 12831, from scan or manual entry.
+  </Card>
+
+  <Card title="Heating Design" icon="gear" href="/heating/heating-design">
+    Heat pump selection, bivalence point, tanks and sound assessment to VDI 4645.
+  </Card>
+
+  <Card title="Emitter Sizing" icon="temperature-half" href="/heating/emitter-sizing">
+    Check every room's heating surfaces at heat-pump flow temperatures.
+  </Card>
+
+  <Card title="Hydraulic Balancing" icon="sliders" href="/heating/hydraulic-balancing">
+    Procedure B flow rates, valve settings and the signed VdZ form.
+  </Card>
+</CardGroup>
+
+For how the heating modules fit into the wider product, see the [heating planning overview](/heating/overview).

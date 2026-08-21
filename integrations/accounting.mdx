@@ -1,0 +1,61 @@
+---
+title: "Accounting Integrations: LexOffice and Financing with Cloover"
+sidebarTitle: "Accounting"
+description: "Send proposals to LexOffice as draft quotations and offer Cloover financing on your proposals — accounting and financing connections in autarc."
+---
+
+Every proposal you win eventually needs to reach your bookkeeping, and many customers ask how they can spread the cost of a new heating or solar system. Two integrations cover this: **LexOffice** for your accounting, and **Cloover** for customer financing.
+
+Both are set up under **Settings → General → Integrations** on the **Apps** tab. You need permission to manage your company's settings.
+
+## LexOffice
+
+The LexOffice integration transfers proposals from autarc to LexOffice as draft quotations — including the customer data and all line items — so you never re-type a proposal into your accounting software.
+
+<Note>
+  LexOffice is available for companies in Germany. Companies in other countries do not see this tile.
+</Note>
+
+### Setting up LexOffice
+
+<Steps>
+  <Step title="Generate an API key in LexOffice">
+    In your LexOffice account, create a new API key. This key lets autarc create draft quotations on your behalf.
+  </Step>
+  <Step title="Connect in autarc">
+    Go to **Settings → General → Integrations**, open the **LexOffice** tile, paste the key into the **API Key** field, and click **Save**.
+  </Step>
+</Steps>
+
+### Transferring a proposal
+
+Once connected, open a proposal in autarc and choose **Share with LexOffice**. The proposal is created in LexOffice as a draft quotation with the customer and line items attached, and is marked as **Shared with LexOffice** in autarc.
+
+{/* screenshot: app=pro route=/projects/:projectId/offers/:offerId name=lexoffice-share-proposal alt="A proposal in autarc with the Share with LexOffice action" */}
+
+<Warning>
+  Changes are not synchronised automatically. If you edit a proposal in autarc after transferring it, share it with LexOffice again to create an updated draft.
+</Warning>
+
+## Cloover
+
+With Cloover connected, you can offer your customers flexible monthly financing for heat pump, solar, and battery systems — the financing appears as a payment option on your proposals.
+
+### Setting up Cloover
+
+<Steps>
+  <Step title="Register with Cloover">
+    You need an active Cloover account. If you do not have one yet, register with Cloover first — the tile in autarc links to their sign-up.
+  </Step>
+  <Step title="Connect with your Cloover email address">
+    Open the **Cloover** tile, enter the **User Email** you registered with Cloover, and click **Save**.
+  </Step>
+</Steps>
+
+<Warning>
+  Use exactly the email address you registered with Cloover. If Cloover does not recognise the address as an active account, the connection is rejected — disconnect and reconnect with the registered address.
+</Warning>
+
+## Other Accounting Tools
+
+There are no further accounting tiles at the moment. If your accounting software supports [Zapier](/integrations/productivity), you can often bridge the gap there — for example, by pulling customer or proposal data out of autarc into another system automatically.

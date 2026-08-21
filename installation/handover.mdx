@@ -1,0 +1,88 @@
+---
+title: "Installation, Commissioning and Handover in autarc"
+sidebarTitle: "Handover"
+description: "Complete an installation professionally — post site survey, commissioning protocol, and the signed customer handover, all documented in autarc."
+---
+
+The **Installation** tab of a project tracks everything that happens once your team is on site: what was actually installed compared to the proposal, the technical commissioning of the heat pump, and the formal, signed handover to the customer. Your field workers record the data and collect signatures in the Field App; you review the results here on the web.
+
+<Note>
+  Work reaches your field workers through [jobs](/administration/scheduling) — schedule the installation for the team members who will carry it out, and they see the project with all its details in the [Field App](/field-app/overview). The protocols themselves are completed on site — see [protocols in the Field App](/field-app/protocols).
+</Note>
+
+## The Installation Tab
+
+Open the project and select the **Installation** tab. The work is organised into tabs, each with a status badge — **Not Started**, **In Progress**, or **Completed** — so you see at a glance what is still open:
+
+| Tab | What it tracks |
+| --- | --- |
+| **Measurement** | The post site survey — planned vs. effective quantities |
+| **Commissioning** | The heat pump commissioning protocol |
+| **Handover** | The signed customer handover |
+| **VdZ Form** | The hydraulic balancing confirmation (Germany) |
+
+**Commissioning** and **VdZ Form** are heating-specific and are not shown on solar-only projects.
+
+{/* screenshot: app=pro route=/projects/:projectId/installation name=installation-tab-overview alt="The Installation tab with the Measurement, Commissioning, Handover, and VdZ Form tabs and their status badges" */}
+
+## Post Site Survey
+
+The post site survey compares what was planned against what was actually installed. Field workers work through the items of the accepted proposal on site; for each position you see the planned and the effective quantity side by side, plus any notes they added. Once the survey is completed, the tab shows who completed it and when.
+
+Use it to catch deviations early — extra material, changed quantities, or positions that could not be installed as planned — before they become disputes at invoicing time.
+
+## Commissioning Protocol
+
+The commissioning protocol is the technical sign-off of the heat pump installation, filled out by the field worker during commissioning. It records:
+
+- **Parties** — plant operator and installer details
+- **Device data** — heat pump type, commissioning date, identification, manufacturer, and factory numbers
+- **Heat source and operating mode** — air, water, or ground; monovalent or bivalent
+- **Heat distribution system** — system type with flow and return design temperatures
+- **Hydraulic test** — leak test, expansion vessel size and pressures, system pressure, buffer tank, VDI 2035 compliance
+- **Electrical connection** — fuse ratings and sensor checks
+- **Measured values** — source and heat pump temperatures after ten minutes of operation
+- **Functional tests and completion** — function test result, compliance confirmations, confirmation that the customer was instructed
+- **Signature** — location, date, and the technician's signature
+
+As an administrator, you are notified as soon as a field worker completes the commissioning protocol.
+
+## Customer Handover
+
+The customer handover documents the formal transfer of the installation to the customer. It covers the customer and company details, the contract start and handover dates, a description of the construction measure, any **Defects** found together with further complaints, and the signatures of both the client and your company — captured on site in the Field App.
+
+<Tip>
+  Recording defects honestly in the handover protects both sides: the customer knows what remains open, and you have a signed record of the state the installation was handed over in.
+</Tip>
+
+## VdZ Form
+
+For heat pump projects in Germany, the **VdZ Form** tab shows the status of the hydraulic balancing confirmation — generated as part of [hydraulic balancing](/heating/hydraulic-balancing) — from generated through customer-signed, with a download once it is available.
+
+## Documents and Sharing
+
+Generated files such as the VdZ form are stored with the project's [documents](/administration/documents), alongside everything else that belongs to the project. From there you can share documents with your customer — see [signing and sharing documents in the customer portal](/customer-portal/signing-documents).
+
+<Note>
+  Companies in the United Kingdom see a different Installation tab with a dedicated handover workflow (MCS certification, DNO approval, and the handover pack), which is documented separately.
+</Note>
+
+## Related Topics
+
+<CardGroup cols={2}>
+  <Card title="Field App Protocols" icon="clipboard-check" href="/field-app/protocols">
+    How field workers complete and sign the protocols on site.
+  </Card>
+
+  <Card title="Scheduling" icon="calendar" href="/administration/scheduling">
+    Plan jobs and installation periods for your field team.
+  </Card>
+
+  <Card title="Documents" icon="folder-open" href="/administration/documents">
+    All project files, generated and uploaded, in one place.
+  </Card>
+
+  <Card title="Proposals" icon="file-signature" href="/administration/offer-tool">
+    The accepted proposal is the baseline the post site survey measures against.
+  </Card>
+</CardGroup>

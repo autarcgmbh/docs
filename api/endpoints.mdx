@@ -1,0 +1,164 @@
+---
+title: "autarc REST API Endpoints: Resources and Data Guide"
+sidebarTitle: "Endpoints"
+description: "Explore the autarc REST API resources — projects, customers, leads, quotes, planning data — and learn how to read and write data from external systems."
+---
+
+The autarc REST API is organised around familiar resources — the same data objects you work with inside the autarc platform every day. All requests go to a single base URL, all request and response bodies use JSON, and all text is UTF-8 encoded. This page introduces the main resource groups, illustrative example requests and responses, and explains how to handle errors and pagination.
+
+<Warning>
+  The endpoint paths, base URL, field names, and JSON structures shown on this page are **illustrative examples** that demonstrate the API's design patterns — they are not a confirmed public specification. To obtain the actual API reference, base URL, and OpenAPI documentation for your account, contact the autarc integration team or request access via **Settings → Integrations → API Keys** in your account.
+</Warning>
+
+## Base URL
+
+All API requests use a single base URL provided when your API access is activated. The examples on this page use the following illustrative base URL to show the request format:
+
+```
+https://api.autarc.energy/v1
+```
+
+Replace this with the actual base URL provided to your account. Append the resource path to form a complete endpoint — for example:
+
+```
+https://api.autarc.energy/v1/projects
+```
+
+## Resource groups
+
+The autarc API covers the core data objects you work with every day. The resource groups below illustrate the types of data accessible via the API — exact resource names and supported operations are confirmed in the API documentation provided to your account.
+
+<CardGroup cols={2}>
+  <Card title="/projects" icon="folder-open" href="/api/overview">
+    Create, read, and update installation projects. Each project links to a customer and contains planning data, status, and timeline information.
+  </Card>
+  <Card title="/customers" icon="user" href="/api/overview">
+    Access and manage customer records — contact details, address data, and links to related projects and quotes.
+  </Card>
+  <Card title="/leads" icon="funnel" href="/api/overview">
+    Read and update lead pipeline data. Leads are automatically created when customers submit a check via the embedded iFrame.
+  </Card>
+  <Card title="/quotes" icon="file-invoice" href="/api/overview">
+    Retrieve quote documents, line items, and status. Use this resource to sync quotes with your accounting or ERP system.
+  </Card>
+  <Card title="/planning" icon="drafting-compass" href="/api/overview">
+    Access heating and PV planning results — heat loss calculations, module layouts, system simulations, and hydraulic balancing data.
+  </Card>
+</CardGroup>
+
+## Request format
+
+- **Method**: `GET`, `POST`, `PUT`, `PATCH`, or `DELETE` depending on the operation
+- **Headers**: Always include `Authorization: Bearer YOUR_API_KEY` and `Content-Type: application/json`
+- **Body**: For write operations (`POST`, `PUT`, `PATCH`), send a JSON object in the request body
+
+## Example: List projects
+
+The following examples are illustrative — they demonstrate the request and response pattern you can expect from the API. Field names and response structures in your account's API may differ; refer to the API documentation provided to you for the confirmed specification.
+
+```bash
+GET /v1/projects
+Authorization: Bearer YOUR_API_KEY
+```
+
+**Example response:**
+
+```json
+{
+  "data": [
+    {
+      "id": "proj_abc123",
+      "name": "Müller Heat Pump Installation",
+      "status": "planning",
+      "customer_id": "cust_xyz789",
+      "created_at": "2024-03-15T09:00:00Z"
+    },
+    {
+      "id": "proj_def456",
+      "name": "Schmidt PV System",
+      "status": "completed",
+      "customer_id": "cust_uvw321",
+      "created_at": "2024-02-10T14:30:00Z"
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "per_page": 20,
+    "total": 45
+  }
+}
+```
+
+## Pagination
+
+List endpoints return paginated results. Use the `page` and `per_page` query parameters to navigate through large result sets:
+
+```bash
+GET /v1/projects?page=2&per_page=20
+Authorization: Bearer YOUR_API_KEY
+```
+
+The response always includes a `pagination` object with the current page, items per page, and the total count of records matching your query.
+
+## Example: Create a lead
+
+The example below illustrates how a write operation might look. Actual field names, required fields, and response structure are defined in your account's API documentation.
+
+```bash
+POST /v1/leads
+Authorization: Bearer YOUR_API_KEY
+Content-Type: application/json
+
+{
+  "first_name": "Anna",
+  "last_name": "Weber",
+  "email": "anna.weber@example.com",
+  "phone": "+49 89 12345678",
+  "interest": "heat_pump",
+  "source": "website_check"
+}
+```
+
+**Example response:**
+
+```json
+{
+  "data": {
+    "id": "lead_ghi789",
+    "first_name": "Anna",
+    "last_name": "Weber",
+    "email": "anna.weber@example.com",
+    "status": "new",
+    "created_at": "2024-03-20T11:00:00Z"
+  }
+}
+```
+
+## Error codes
+
+The API uses standard HTTP status codes to indicate the result of a request:
+
+| Code | Meaning | What to do |
+|---|---|---|
+| `400` | Bad Request | Check your request body for missing or invalid fields. The response body includes a message describing the issue. |
+| `401` | Unauthorized | Your API key is missing or invalid. See [Authentication](/api/authentication). |
+| `403` | Forbidden | Your key doesn't have permission for this operation. Check the key's scope. |
+| `404` | Not Found | The requested resource does not exist. Verify the resource ID. |
+| `429` | Too Many Requests | You have exceeded the rate limit. Wait before retrying. |
+| `500` | Server Error | An unexpected error occurred on autarc's side. Retry after a short delay, and contact support if the issue persists. |
+
+## Rate limiting
+
+The API enforces rate limits to ensure reliable performance for all users. If you receive a `429` response, pause your requests and retry after the interval indicated in the `Retry-After` response header.
+
+<Note>
+  Contact the autarc team to discuss rate limit details for your account and use case. High-volume integrations may be eligible for elevated limits.
+</Note>
+
+## Full API documentation
+
+The examples on this page illustrate the structure and patterns of the API. The complete list of fields, query parameters, and write operations for each resource is available as an OpenAPI specification.
+
+<Note>
+  Contact autarc support to request the full OpenAPI specification or a Postman collection for your account. The integration team can also help you model your specific use case and advise on the best approach.
+</Note>

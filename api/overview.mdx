@@ -1,0 +1,64 @@
+---
+title: "autarc Developer API: REST and MCP Integration Guide"
+sidebarTitle: "Overview"
+description: "Connect custom workflows, external systems, and AI tools to autarc via the REST API or Model Context Protocol (MCP) — with GDPR-compliant data exchange."
+---
+
+The autarc API gives you programmatic access to everything inside your autarc account — project records, customer data, planning results, quotes, and more. Whether you want to build a custom dashboard, automate repetitive workflows, sync data with a third-party system, or connect an AI agent to your pipeline, the API is the foundation that makes it possible.
+
+## What you can build
+
+Using the autarc API, you can connect autarc to virtually any system in your workflow. Common use cases include:
+
+- **Custom dashboards** — pull live project and lead data into your own reporting tools
+- **Automated workflows** — trigger actions in autarc (or react to autarc events) from external systems
+- **Third-party system sync** — keep your CRM, ERP, or accounting software in step with autarc data
+- **AI integrations** — give AI assistants and agents direct access to your autarc projects and planning data via the Model Context Protocol (MCP)
+
+## Two ways to integrate
+
+autarc supports two integration paths depending on how you plan to use the data:
+
+<CardGroup cols={2}>
+  <Card title="REST API" icon="code" href="/api/authentication">
+    The traditional path. Send HTTP requests to read and write autarc data from any programming language, automation platform, or backend service. Best for dashboards, sync pipelines, and custom tooling.
+  </Card>
+  <Card title="Model Context Protocol (MCP)" icon="robot" href="/api/mcp">
+    The AI-native path. Connect large language models and AI agents directly to autarc data using the MCP standard. Best for AI assistants, agentic workflows, and LLM-powered applications.
+  </Card>
+</CardGroup>
+
+## Getting API access
+
+API access is available for autarc accounts on eligible plans. To get started, contact the autarc team or check **Settings → Integrations → API Keys** in your account. The autarc integration team will help you get set up and answer any questions about scopes, rate limits, or use-case fit.
+
+<Note>
+  All data exchanged via the autarc API is processed in compliance with GDPR. Your data is never shared with third parties, and all API traffic is encrypted in transit.
+</Note>
+
+## Pre-built integrations vs. custom API
+
+If you want to connect a popular tool like HubSpot, Salesforce, Zapier, or Lexoffice, you may not need to write any code at all. autarc maintains a growing library of pre-built integrations that connect in a few clicks.
+
+The REST API and MCP are the right choice when you need something more custom — a bespoke workflow, a proprietary internal system, or an AI application built specifically for your team.
+
+<Card title="Browse pre-built integrations" icon="plug" href="/integrations/overview">
+  See all available connectors — CRM, ERP, accounting, productivity, and more.
+</Card>
+
+## Explore the API
+
+<CardGroup cols={2}>
+  <Card title="Authentication" icon="key" href="/api/authentication">
+    Learn how to generate an API key and pass it in your requests.
+  </Card>
+  <Card title="Endpoints" icon="database" href="/api/endpoints">
+    Explore the available API resources — projects, customers, leads, quotes, and planning data.
+  </Card>
+  <Card title="MCP Integration" icon="robot" href="/api/mcp">
+    Connect AI models and agents to autarc using the Model Context Protocol.
+  </Card>
+  <Card title="Integrations Overview" icon="plug" href="/integrations/overview">
+    Browse pre-built connectors for popular business tools.
+  </Card>
+</CardGroup>

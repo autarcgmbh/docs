@@ -1,0 +1,113 @@
+---
+title: "Offers: Create and Send Professional Proposals in autarc"
+sidebarTitle: "Offers"
+description: "Create professional heating and PV proposals in autarc — line items from your catalogue, cover pages, e-signature via the customer portal, and invoice conversion."
+---
+
+Create professional, itemised offers for your customers — with your own products and prices, a branded cover page, and a live PDF preview that updates as you type. Once a customer accepts, you can turn the offer into an invoice or an order confirmation with a couple of clicks.
+
+<Note>
+  In the app, offers are called **Proposals** — that's the item you'll see in the sidebar. Not to be confused with **Presentations**, the slide-based customer presentations described on the [Presentations page](/administration/proposals).
+</Note>
+
+## Where to Find Your Offers
+
+- Click **Proposals** in the sidebar for the company-wide list. Tabs at the top switch between **Proposals**, **Order Confirmations**, and **Presentations**.
+- Inside a project, open the **Proposals** tab to see only that project's offers.
+
+The list shows number, sums, customer, project, status, creator, and creation date, and you can filter, search, and export (CSV or a ZIP of PDFs).
+
+{/* screenshot: app=pro route=/offers name=offers-list alt="The Proposals list with status column and filters" */}
+
+## Create an Offer
+
+You need to be online to create an offer, and document numbering must be configured once in Settings (see below).
+
+<Steps>
+  <Step title="Start a new offer">
+    Click **Create** on the Proposals list and select the customer and project. The offer opens in the editor: the form on the left, a live PDF preview on the right. Changes save automatically.
+  </Step>
+  <Step title="Apply a template (optional)">
+    A banner at the top offers your saved proposal templates. Applying one fills in line items, texts, payment options, and layout — you choose whether it replaces or keeps any existing positions. If a default template is set, new offers start from it automatically.
+  </Step>
+  <Step title="Add line items">
+    Add a **Product** from your [product catalogue](/administration/products), a **Custom Item**, or structure the offer with **Headline**, **Free Text**, and **Subtotal** rows. Each item has a quantity, unit, tax rate, price, and margin.
+  </Step>
+  <Step title="Review as the customer will see it">
+    Toggle customer mode to hide margins and buying prices, and use **Download Preview** for a PDF draft at any time.
+  </Step>
+</Steps>
+
+<Tip>
+  You can also create an offer straight from your planning results — for example the **Create proposal** button in a solar planning's simulation carries the planned system into a new offer.
+</Tip>
+
+## Prices, Discounts and Subsidies
+
+- **Discounts** — add a discount to a single item or to the whole offer, as a percentage or a fixed amount. You can also fix a target total and let autarc calculate the discount.
+- **Optional items** — **Mark as optional** shows an item without adding it to the total.
+- **Labour cost share (Germany)** — **Mark as labor costs (§35a)** flags items whose labour share is tax-deductible for the customer; the PDF then shows the included labour costs per §35a EStG.
+- **Subsidies** — add a subsidy such as the **KfW grant 458 – heating subsidy** (Germany) or your own custom subsidies. Values can be taken automatically from the project's completed subsidy check, and the PDF shows the amount due minus subsidy.
+
+## Design and Content
+
+Beyond the items table, each offer has sections for:
+
+- **Cover page** — the standard design, one of six predefined cover pages, or your own upload; with options for the title, dynamic project/contact info, and your logo position.
+- **Personalisation** — cover letter, concluding remarks, and confirmation remarks, plus toggles to hide prices, product descriptions, or images.
+- **Payment options** — the payment methods you offer, such as bank transfer, loan, lease, or contracting (configured in Settings, where available for your company).
+- **Next steps page** — tell the customer what happens after acceptance, step by step.
+- **Product pages** — extra pages showcasing individual products with descriptions and specifications.
+- **Attachment** — terms and conditions, cancellation policy, or other documents (PDF, PNG, JPEG, WebP).
+- **Signature** — add signature fields for your company and the end customer.
+- **Valid for** — the offer's validity period.
+
+{/* screenshot: app=pro route=/offers/:offerId name=offer-editor alt="The offer editor with the form on the left and live PDF preview on the right" */}
+
+## Share an Offer
+
+1. Open the offer and click **Share proposal**.
+2. Review the e-mail subject and message, and add Cc/Bcc recipients if needed.
+3. Turn on **Include Customer Portal link** so the customer can view and [sign the offer online](/customer-portal/signing-documents).
+4. Optionally create a follow-up task so nobody forgets to chase the offer.
+5. Click **Send**.
+
+Once sent or downloaded, the offer is locked and its status changes to **Pending**.
+
+## Offer Statuses
+
+| Status | Meaning |
+| --- | --- |
+| In Progress | The offer is being drafted and can still be edited |
+| Pending | Sent to the customer, locked for editing |
+| Accepted | The customer accepted — offers signed online show **Signed via Customer Portal** |
+| Rejected | The customer declined |
+| Canceled | The offer was rescinded |
+
+When you set an offer to Accepted, autarc offers to update the project's deal value and to create an invoice right away.
+
+## After Acceptance
+
+- **Convert to an invoice** — from the three-dot menu, choose **Convert to Invoice** for the full amount or **Convert to Partial Invoice** to bill a percentage upfront. See [Invoices](/administration/invoices).
+- **Order confirmations** — choose **Convert to order confirmation** to create a formal order confirmation with the offer's items. It appears under the **Order Confirmations** tab, has its own numbering, and can be shared with the customer like an offer. You can also convert several accepted offers at once.
+
+## Manage Offers
+
+From the three-dot menu on any offer you can **Duplicate**, **Rescind** (the offer becomes Canceled and its number is retired — use **Activate** to bring it back), or **Delete**. An offer that invoices are based on can't be deleted until those invoices are removed.
+
+If your company has enabled the Sales Assistant, an extra tab on the Proposals page analyses a competitor's offer PDF with AI and rates how competitive your own offer is.
+
+## Templates, Numbering and Defaults
+
+- **Settings → Proposal Templates** — create reusable templates with pre-configured items, texts, payment options, and layout. Set one as the default; new templates can copy the default or start blank. Creating templates requires the **Create Proposal Templates** permission.
+- **Settings → Proposals & Invoices** — the default cover page, automatic contact-person assignment, and product data refresh (keeps template prices in sync with your catalogue). The **Numbering** tab sets prefix, suffix, and next number for proposals, invoices, and credit notes, and **Payment Methods** manages the payment options offered on your documents.
+
+<CardGroup cols={2}>
+  <Card title="Invoices" icon="file-invoice" href="/administration/invoices">
+    Turn accepted offers into invoices, partial invoices, and final invoices.
+  </Card>
+
+  <Card title="Presentations" icon="presentation-screen" href="/administration/proposals">
+    Slide-based customer presentations generated from your planning data.
+  </Card>
+</CardGroup>

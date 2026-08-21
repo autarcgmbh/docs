@@ -1,0 +1,76 @@
+---
+title: "Offline Work and Data Sync in the autarc Field App"
+sidebarTitle: "Offline Mode"
+description: "The autarc Field App works without an internet connection — project data and documentation are stored locally and sync automatically when you reconnect."
+---
+
+Installation sites rarely have perfect signal — basements, plant rooms, rural properties, and buildings under construction often have none at all. The Field App is built offline-first: your projects live in a database on the phone itself, so the app keeps working exactly the same when the connection drops, and everything you do syncs back automatically once you are online again.
+
+## How It Works
+
+Whenever the phone has a connection, the app keeps its local copy of your data up to date in the background — your schedule, projects, shared materials and documents, protocols, and time entries. On site, the app reads and writes that local copy. There is no offline switch and nothing to activate: losing signal in the basement changes nothing about how you work.
+
+When the connection returns — driving off, reaching WiFi, coming back upstairs — the app syncs automatically:
+
+<Steps>
+  <Step title="Work as normal, offline">
+    Check your schedule, open projects, fill in and sign protocols, take photos, record time entries. Everything is saved on the phone.
+  </Step>
+  <Step title="Connection returns">
+    The app detects it and starts syncing in the background — no button to press.
+  </Step>
+  <Step title="Your work reaches the office">
+    Queued photos and documents upload, and signed protocols, notes, status changes, and time entries appear in the project in autarc Pro.
+  </Step>
+  <Step title="The office's changes reach you">
+    Anything that changed while you were offline — schedule updates, new documents, new projects — downloads to the phone.
+  </Step>
+</Steps>
+
+## The Sync Indicator
+
+The cloud icon in the header at the top of the app always tells you where you stand:
+
+- **Offline** — a crossed-out cloud with the note that you are offline. Keep working; everything is being saved on the phone.
+- **In sync** — a cloud with a tick means the device is up to date with the autarc cloud.
+
+{/* screenshot: app=field route=/ name=field-sync-indicator alt="The app header with the cloud sync indicator next to the feedback and settings buttons" */}
+
+## What Works Offline
+
+- **Your schedule** — the day view with all synced projects and jobs.
+- **Project data** — customer, addresses, team, materials, tools, contacts, instructions, and notes.
+- **Protocols** — measurement records, handover and commissioning protocols, and job reports can be filled in and signed with no connection.
+- **Photos and documents** — take photos and add files as usual; they are stored on the phone and upload automatically later.
+- **Time entries** — record working hours and absences.
+
+## What Needs a Connection
+
+- **Signing in** — requesting and opening the sign-in link requires a connection, so sign in before heading out.
+- **Files that are not on the phone yet** — a document or PDF that has not been downloaded to the phone cannot be opened offline; the app tells you when that is the case.
+- **New data from the office** — projects, schedule changes, and files shared after your last sync arrive only once you reconnect.
+- **Directions, driving times, and weather** — live services on the day view need a connection.
+
+<Tip>
+  Heading somewhere with known dead spots? Open the project — and the documents you will need — while you still have signal, at the office, at home, or on the way. That guarantees the latest version of everything is on the phone before you go underground.
+</Tip>
+
+<Note>
+  Photos and documents captured offline are uploaded automatically as soon as the phone is back online — keep the app installed and signed in until the sync indicator shows the device is up to date, and nothing gets lost.
+</Note>
+
+## Related Topics
+
+<CardGroup cols={3}>
+  <Card title="Field App Overview" icon="mobile-screen" href="/field-app/overview">
+    What the Field App is and how it connects to the office.
+  </Card>
+
+  <Card title="Daily Planning" icon="calendar-days" href="/field-app/daily-planning">
+    The day view, directions, reminders, and the Time tab.
+  </Card>
+
+  <Card title="Documentation" icon="camera" href="/field-app/documentation">
+    Capturing photos and documents that sync back to the office.
+  </Card>
+</CardGroup>

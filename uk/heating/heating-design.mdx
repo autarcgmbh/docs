@@ -1,0 +1,63 @@
+---
+title: "Heat Pump System Design for UK Installations in autarc"
+sidebarTitle: "Heating Design"
+description: "Design the heat pump system for a UK project in autarc — site survey, proposed heat pump and cylinder, MCS 020 sound assessment, and the performance estimate."
+---
+
+Once the [MCS heat loss survey](/uk/heating/heat-loss-calculation) tells you what the building needs, the design stage records what you propose to install: the site conditions, the heat pump and cylinder, the sound assessment, and a customer-facing performance estimate. All of it lives on the project's **Survey & Design** tab, in the **Heating** section.
+
+**Prerequisites:** a completed or in-progress heat loss survey gives the design its target figures, and heating planning access on your plan.
+
+## Site Survey
+
+Open the **Site Survey** card to record the property as you find it. The survey walks through:
+
+- **Site details** — access and property conditions for the installation
+- **Heating systems** — the existing heating installation
+- **Electrics** — the electrical supply and consumer unit
+- **Summary** — a review of everything captured
+
+The site survey establishes the constraints your design has to respect, and its completion is tracked on the project's **Overview** tab alongside the other planning steps.
+
+## Heat Pump Details
+
+The **Heat Pump Details** card is where the proposed system takes shape. You record:
+
+- **Proposed Heat Pump** — pick the unit from your [product catalogue](/uk/administration/products), or create a new product on the spot. Products from the MCS product directory carry an **MCS certified** mark — relevant later, because the BUS voucher application requires an MCS-certified installed product. autarc reads the unit's declared heating capacity at the design conditions (your design flow temperature and the design outdoor temperature for the postcode) from the manufacturer's performance data, so you can see immediately whether the unit covers the calculated heat loss.
+- **Proposed Location** — where the outdoor unit will sit.
+- **Cylinder Location** — where the hot water cylinder goes.
+
+{/* screenshot: app=pro route=/projects/:projectId/system-details/heat-pump name=uk-heat-pump-details alt="The Heat Pump Details page with the proposed heat pump, location, and sound assessment sections" */}
+
+### Sound Assessment
+
+A sound assessment is part of the heat pump details. autarc supports both MCS methodologies — the current **MCS 020a (Issue 1.0)** method and the older **MCS 020 (Issue 1.3)** method — and calculates the receptor level from the unit's sound power level and the assessment position. You can add several assessments for different positions, and the results appear in the [MCS Heat Loss Report](/uk/heating/heat-loss-calculation) and the [handover pack](/uk/installation/handover).
+
+<Note>
+  The sound assessment needs a selected heat pump with a sound power level in its product data — add the value to the product if the assessment won't complete.
+</Note>
+
+## Performance Estimate
+
+The **Performance Estimate** card produces the customer-facing summary of what the proposed system will do. It has two parts:
+
+<Steps>
+  <Step title="Proposed system">
+    The heat pump type, what the system provides (heating, hot water, or both), the emitter types, the proposed design flow temperature, whether it's a hybrid system, and the volume of the proposed cylinder.
+  </Step>
+  <Step title="Property details">
+    The property's energy figures — space heating demand, hot water energy, and the share of each to be supplied by the heat pump — pre-filled from a valid EPC where available, plus the postcode prefix and total floorspace.
+  </Step>
+</Steps>
+
+From these, autarc generates a performance estimate PDF for the customer: the property's energy requirements, its heat loss in watts per square metre with a plain-English efficiency scale, the proposed system, and the performance section with the calculated **Seasonal Performance Factor** and a high and low estimate of the annual energy consumption. You can download it or share it by email, and it can be included in the handover pack.
+
+## See It on Site
+
+The **Heat Pump Simulation Location** card lets you place any available manufacturer's unit at the planned installation site in augmented reality using the iOS app, and photograph how it will look — a useful artefact for the customer conversation and the project file.
+
+## Where the Design Shows Up
+
+- The project's **Overview** tab summarises the **Proposed heat pump** — sound power, refrigerant, and dimensions — next to the heat loss results and EPC scores.
+- The design flow temperature drives [emitter sizing](/uk/heating/emitter-sizing): every radiator is checked at the temperature the heat pump will actually run at.
+- The heat pump, sound assessment, and performance estimate all feed the [BUS voucher application and handover pack](/uk/installation/handover).

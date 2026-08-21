@@ -1,0 +1,82 @@
+---
+title: "AI Voice Agent: Automated Call Handling 24/7"
+sidebarTitle: "AI Phone"
+description: "autarc's AI Voice Agent answers every inbound call, identifies the request type, books appointments, and logs structured data to your CRM — 24/7."
+---
+
+The AI Voice Agent is an AI-powered phone assistant that answers calls on behalf of your company. It greets callers, answers questions from the knowledge you give it, collects structured information, and can automatically create leads in your pipeline — including for calls that come in while your team is on site, in a meeting, or off for the weekend.
+
+<Note>
+  The AI Voice Agent is available for the German market. Opening the **Voice Agent** area requires the **Access Voice Agent** permission; creating agents additionally requires the **Create Voice Agents** permission.
+</Note>
+
+You find it under **Voice Agent** in the sidebar. The page has three main tabs: **Conversations** (all call logs with recordings and transcripts), **Agents** (create and configure your voice agents), and **Phone Numbers** (the numbers your agents answer on). German companies also see a **Data Privacy** tab with template text for your privacy policy.
+
+{/* screenshot: app=pro route=/voice name=voice-agent-conversations alt="The Voice Agent area showing the Conversations tab with call metrics and the call list" */}
+
+## Setting Up Your First Agent
+
+<Steps>
+  <Step title="Create the agent">
+    In the **Agents** tab, click **Create**, give the agent a name, and choose whether to start **With Presets** (recommended features pre-configured) or **Without Presets**. Starting with presets gives you sensible defaults for tone, characteristics, and tools.
+  </Step>
+  <Step title="Shape its personality">
+    In the agent's **Overview** tab, set the language, voice, tone, and conversation speed, describe the agent's goal and your business context, and add guardrails for what it may not discuss. By default the agent's behaviour is generated from these settings — you can refine it with additional instructions.
+  </Step>
+  <Step title="Add knowledge">
+    In the **Knowledge** tab, add sources the agent can answer from: website addresses (**URL**), documents (**File Upload** — PDF, DOCX, or TXT), or **Plain Text**. This is how the agent learns your services, prices, and typical lead times.
+  </Step>
+  <Step title="Assign a phone number">
+    In the **Phone Numbers** tab, request a number and assign it to your agent. A Berlin number (starting 030) is available within seconds and is intended for forwarding from your own registered phone number.
+  </Step>
+  <Step title="Forward your business number">
+    In your phone provider or router settings, set up call forwarding to the agent's autarc number. Callers keep dialling your familiar business number — the agent answers.
+  </Step>
+  <Step title="Test it">
+    Call your business number from another phone. The agent should answer, and the call — with recording and transcript — appears in the **Conversations** tab.
+  </Step>
+</Steps>
+
+<Tip>
+  The **Setup Guide** in the Voice Agent area walks you through these same steps inside the app.
+</Tip>
+
+## Configuring What the Agent Does
+
+Each agent's configuration is organised into tabs:
+
+| Tab | What you configure there |
+| --- | --- |
+| **Overview** | Name, language, gender, voice, goal, tone, characteristics, speed, environment, and guardrails |
+| **Skills** | Capabilities such as customer recognition, email summaries, and data collection |
+| **Conversation** | The greeting message and your conversation categories (e.g. "New customer inquiry", "Support request") |
+| **Tools** | Built-in tools (end call, detect language, transfer to a person or number) and custom tools (SMS after the call, appointment booking via Cal.com, automatic task, note, and lead creation) |
+| **Knowledge** | The sources the agent answers questions from |
+| **Post-call** | What happens after a call ends: send an SMS, send an email summary, create a lead automatically |
+| **Preview** | Test the agent's responses before going live |
+
+## Turning Calls into Leads
+
+Conversation categories are the key to automation. Define categories in the **Conversation** tab, then, in **Post-call**, choose which categories should automatically create a lead. When a call matches — say, a new customer asking about a heat pump — a lead appears in your [lead pipeline](/administration/lead-management) with the information the agent collected, ready for your team to follow up.
+
+<Note>
+  Create your conversation categories first — automatic lead creation is configured per category.
+</Note>
+
+## Reviewing Conversations
+
+The **Conversations** tab lists every call with the agent, phone number, date, duration, status, category, and caller details. Open a conversation to read the full transcript and listen to the recording, assign it to a team member, or update its status. Metrics at the top summarise total calls, average and total duration, average conversation turns per call, and the cost for the current billing period — call time is billed by usage.
+
+{/* screenshot: app=pro route=/voice/:agentId name=voice-agent-configuration alt="An agent's configuration with the Overview, Skills, Conversation, Tools, Knowledge, Post-call, and Preview tabs" */}
+
+## Related Pages
+
+<CardGroup cols={2}>
+  <Card title="Scotty overview" icon="robot" href="/scotty/overview">
+    The AI Voice Agent is part of autarc's Scotty AI family — see everything the assistant can do.
+  </Card>
+
+  <Card title="Lead management" icon="filter" href="/administration/lead-management">
+    Where automatically created leads land, and how to work your pipeline.
+  </Card>
+</CardGroup>

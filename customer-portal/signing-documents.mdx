@@ -1,0 +1,61 @@
+---
+title: "Digital Signatures in the Customer Portal"
+sidebarTitle: "Signing Documents"
+description: "Customers review and sign offers and contracts directly in the portal — a legally robust electronic signature flow with signed PDFs for both sides."
+---
+
+Instead of printing, scanning, and chasing paperwork, your customers sign directly in the portal: they read the actual PDF, draw their signature, and confirm — and the signed document appears on your project in autarc moments later. Both proposals and maintenance contracts can be signed this way.
+
+You need a customer who has been [invited to the portal](/customer-portal/overview), and a proposal or maintenance contract shared with them. Shared proposals appear in the portal's **Proposals** tab, maintenance contracts in the **Maintenance Contracts** tab.
+
+## How a Customer Signs a Proposal
+
+<Steps>
+  <Step title="Open the Proposal">
+    In the **Proposals** tab the customer sees each proposal with its status and validity date. Opening one shows the full PDF right there in the portal — with a **Download PDF** option — so what they sign is exactly what they read.
+  </Step>
+  <Step title="Accept and Sign">
+    Clicking **Accept Proposal** opens the signature dialog. The customer draws their signature with a finger or mouse (with a **Clear** button to start over).
+  </Step>
+  <Step title="Confirm">
+    Above the confirm button, the customer sees the legal wording and the three statements they are confirming: that they have read and understood the document in full, that they agree to its contents in a legally binding manner, and that they are the person authorised to sign. Clicking **Confirm and Sign** completes the signature.
+  </Step>
+</Steps>
+
+{/* screenshot: app=portal route=/offers/:offerId name=portal-sign-proposal alt="The proposal signature dialog in the customer portal with signature pad and legal confirmations" */}
+
+If the customer doesn't want to accept, **Reject Proposal** asks for an optional reason and marks the proposal as rejected — so you learn about the decision and the "why" right away instead of after weeks of silence.
+
+## What You Get Back
+
+The moment a customer signs:
+
+- **The proposal status changes** in autarc — the proposal is marked as accepted, and in the portal it shows as **Signed** with the signing date.
+- **The PDF is stamped** with the customer's signature, the date, and an audit note. This stamped PDF becomes the single binding document: your team in autarc and the customer in the portal both see the identical file from then on.
+- **Your team is notified** in autarc and by email, so nothing sits unnoticed. Rejections trigger a notification too, including the customer's reason.
+
+## Maintenance Contracts
+
+Maintenance contracts work the same way: the customer opens the contract in the **Maintenance Contracts** tab, reviews the PDF, and clicks **Accept and sign**. The signature dialog and confirmations are identical, and the contract's status moves from **Awaiting signature** to **Signed**. See [maintenance contracts](/administration/maintenance-contracts) for how to set contracts up in autarc.
+
+## The Legal Nature of the Signature
+
+The portal signature is designed to meet the requirements of an **advanced electronic signature** under the eIDAS Regulation (EU) No 910/2014. The legal wording shown to the customer adapts to the project's country — for example, customers on German projects see a reference to § 126a of the German Civil Code (BGB), while Italian projects cite the Italian Digital Administration Code (CAD).
+
+As proof of the signature, autarc stores a timestamp and an integrity hash alongside the signed document, so later tampering with the signature can be detected.
+
+<Note>
+  Whether an advanced electronic signature is sufficient for a specific contract type is a legal question that can vary by country and contract. If in doubt, check with your legal advisor.
+</Note>
+
+## Related Pages
+
+<CardGroup cols={2}>
+  <Card title="Proposal Tool" icon="file-invoice" href="/administration/offer-tool">
+    Create the proposals your customers sign in the portal.
+  </Card>
+
+  <Card title="Project Tracking" icon="list-check" href="/customer-portal/project-tracking">
+    Everything else the portal shows your customers.
+  </Card>
+</CardGroup>

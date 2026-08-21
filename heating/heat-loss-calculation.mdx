@@ -1,0 +1,83 @@
+---
+title: "Heat Loss Calculation using DIN EN 12831 in autarc"
+sidebarTitle: "Heat Loss"
+description: "Calculate building heat load in autarc using LiDAR scanning or manual input, generate DIN EN 12831-compliant reports for KfW and BAFA funding applications."
+---
+
+Before you can size a heat pump correctly, you need to know how much heat every room in the building requires on the coldest design day. autarc's room-by-room heat load calculation determines those figures following DIN EN 12831 and generates a compliant report at the end — the document German funding bodies such as KfW (subsidy 458) and BAFA expect with an application.
+
+You need an existing project. Open **Projects** in the sidebar, select the project, go to the **Survey & Design** tab and open **Room-by-Room Data**. The calculation is a four-step wizard: **Building data** → **Components** → **Room Survey** → **Summary**.
+
+{/* screenshot: app=pro route=/projects/:projectId/room-by-room-heatload/building name=heatload-building-data alt="Step 1 of the heat load wizard collecting postcode, building type and construction age" */}
+
+## Step-by-step Workflow
+
+<Steps>
+  <Step title="Enter the building data">
+    Provide the general facts about the building and its current heating system:
+
+    - **Postcode** — autarc derives the design outdoor temperature (norm outside temperature) for the location automatically.
+    - **Building type and construction age class** — the age class sets sensible default U-values for the whole building envelope. If you enter the exact year of construction, autarc also pre-fills it later in the subsidy application.
+    - **Residents and hot water system** — used for the domestic hot water demand.
+    - **Existing heating system and average consumption** — the old system type, its construction year, and the average energy consumption of the last three years.
+
+    Optional toggles record a solar thermal system (type and collector area) and a fireplace (wood type and annual amount burnt). A **Professional inputs** toggle unlocks advanced parameters: the thermal bridge surcharge (0.10 W/m²K by default, with DIN 4108 options for well-detailed buildings), hot water consumption per person, and a manual override for the norm outside temperature.
+  </Step>
+  <Step title="Set the central components">
+    The **Components** step defines the U-values once for the whole building — every room inherits them, and individual rooms can override them later. For each envelope component (outer wall, floor, ceiling, roof, sloped roof, inner wall) you choose one of three methods:
+
+    <Tabs>
+      <Tab title="Standard values">
+        The U-value is taken automatically from the construction age class you selected in step 1. The fastest option when no documentation is available.
+      </Tab>
+      <Tab title="Direct input">
+        Type in a known U-value in W/m²K — for example from an energy performance certificate or construction documents.
+      </Tab>
+      <Tab title="U-value calculator">
+        Build the component layer by layer: pick each material from the built-in database and enter its thickness, and autarc computes the resulting U-value. This gives the most accurate result when you know the wall construction.
+      </Tab>
+    </Tabs>
+
+    Windows use a predefined method (glazing type plus frame material) or direct input; exterior doors are set by door material. This step is also where you create **heating circuits** (e.g. a radiator circuit and an underfloor heating circuit) and select the thermostatic valves already installed — both are reused later for [emitter sizing](/heating/emitter-sizing) and [hydraulic balancing](/heating/hydraulic-balancing).
+  </Step>
+  <Step title="Survey the rooms">
+    In **Room Survey** you add every heated room, grouped by floor. Click **Floor** and **Room** to build the structure, or capture rooms with a LiDAR scan on an iPhone or iPad — a **Multi-Room-Scan** covers a whole floor in one walk-through, a **Single-Room-Scan** captures one room at a time. Scanned rooms arrive with their geometry filled in; see [room scanning](/heating/room-scanning) for how capture works.
+
+    Each room needs a name, floor, target temperature, area, height, what lies above and below it, and its room type; window area, door area and outer wall length refine the result. Special toggles handle the tricky cases:
+
+    - **Sloped roof** — enter slope length, height and knee wall to subtract the roof volume correctly, including dormers and roof windows.
+    - **Inner wall to unheated room** — adds the heat loss towards a stairwell or storage room.
+    - **Custom ventilation** — override the default air exchange rate of 0.5 changes per hour.
+    - **Custom heat load** — use an externally calculated value for the room instead.
+
+    Rooms can also override the central U-values, record a different construction year, or add retrofitted insulation thicknesses. A green checkmark shows when a room is complete. In multi-family buildings you can group rooms into housing units.
+
+    {/* screenshot: app=pro route=/projects/:projectId/room-by-room-heatload/rooms name=heatload-room-survey alt="The room survey with rooms grouped by floor and completion checkmarks" */}
+  </Step>
+  <Step title="Check the summary and create the report">
+    The **Summary** step validates everything: building data, components and every room. Incomplete items appear with a red marker and a link straight to the field that needs attention. autarc also compares the calculated heat load against the building's past consumption and flags a large deviation, with typical reasons to check.
+
+    Confirm the checklist and click **Create report**. autarc runs the DIN EN 12831 calculation for every room and the building as a whole and generates the report.
+  </Step>
+</Steps>
+
+## How the Calculation Works
+
+For every room, autarc adds two components:
+
+- **Transmission heat loss** — heat escaping through each surface: net area × temperature difference × correction factor × (U-value \+ thermal bridge surcharge). Ground-contact floors and surfaces towards unheated spaces use reduced correction factors.
+- **Ventilation heat loss** — the energy needed to heat incoming fresh air, from the room volume, the air exchange rate and the temperature difference.
+
+Rooms marked unheated (temperature 0 °C or below) contribute no heat load. The building heat load is the sum of all rooms and is the input for [heating design](/heating/heating-design).
+
+<Note>
+  A room-by-room heat load calculation to DIN EN 12831 is required documentation for the KfW subsidy 458 and BAFA funding in Germany. The report autarc creates serves as this proof — no extra formatting needed.
+</Note>
+
+## Tips
+
+- Accurate postcode and construction age matter most — they drive the design outdoor temperature and all default U-values.
+- Use the U-value calculator where you know the wall build-up; it gives the most precise result.
+- For sloped roofs, the knee wall height plus slope height must exceed the room height, or validation fails.
+
+Once the report exists, continue with [heating design](/heating/heating-design) to size the heat pump, then [emitter sizing](/heating/emitter-sizing) and [hydraulic balancing](/heating/hydraulic-balancing) — all of them reuse this data automatically.

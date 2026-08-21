@@ -1,0 +1,118 @@
+---
+title: "Model Context Protocol (MCP) Integration with autarc"
+sidebarTitle: "MCP"
+description: "Connect AI models and agents to autarc via the Model Context Protocol — give your AI tools real-time access to project, customer, and planning data."
+---
+
+autarc supports the Model Context Protocol (MCP), an open standard that lets AI models and agents connect to external data sources and tools through a consistent, structured interface. If you are building AI-powered workflows — or using AI assistants that support MCP — you can give them direct, real-time access to your autarc data without writing custom API glue code.
+
+<Info>
+  **What is the Model Context Protocol?** MCP is an open standard, originally developed by Anthropic, that defines how AI models communicate with external data sources and tools. Instead of hard-coding integrations for every AI system, MCP provides a universal "plug" that any compatible AI can use to query data, invoke actions, and receive structured results. Think of it as a USB-C port for AI integrations — one interface that works across many different models and platforms.
+</Info>
+
+## Why autarc supports MCP
+
+As AI assistants become a normal part of business workflows, the ability to give them access to live business data — not just static knowledge — becomes essential. With the autarc MCP integration, your AI tools can:
+
+- Look up the current status of any project
+- Retrieve customer contact details and history
+- Fetch heating or PV planning results on demand
+- Create or update leads and project records
+- Answer questions about your pipeline using real-time data
+
+This means an AI assistant can move from answering general questions to actually helping you run your business — because it has access to the data that matters.
+
+## Use cases
+
+<CardGroup cols={2}>
+  <Card title="AI assistants with live data" icon="comments" href="/api/overview">
+    Connect Claude, GPT-4, or other MCP-compatible LLMs to your autarc account. Ask questions like "What's the status of the Müller project?" and get accurate, live answers.
+  </Card>
+  <Card title="Agentic workflows" icon="robot" href="/api/overview">
+    Build AI agents that act autonomously — creating leads from inbound enquiries, updating project statuses, or triggering planning calculations without human input.
+  </Card>
+  <Card title="AI orchestration platforms" icon="diagram-project" href="/api/overview">
+    Integrate autarc as a tool within AI orchestration frameworks like LangChain, AutoGen, or CrewAI. Your agents gain access to autarc's full data model as a first-class capability.
+  </Card>
+  <Card title="Internal AI tools" icon="wrench" href="/api/authentication">
+    Build bespoke internal tools where your team can query autarc data in natural language — without needing to log in and navigate the platform manually.
+  </Card>
+</CardGroup>
+
+## How to connect via MCP
+
+<Steps>
+  <Step title="Request MCP access">
+    MCP integration is available on eligible autarc plans. Contact the autarc team or reach out via your account settings to enable MCP for your account. You will receive your MCP server URL and credentials.
+  </Step>
+  <Step title="Configure your AI tool">
+    Add autarc as an MCP server in your AI tool or orchestration platform. Use your MCP server URL and authenticate with your autarc API key (or OAuth credentials — the same credentials you use for the REST API).
+  </Step>
+  <Step title="Explore available tools">
+    Once connected, your AI model can discover and invoke the available autarc MCP tools. These include actions such as querying projects, fetching customer data, retrieving planning results, and creating or updating records.
+  </Step>
+  <Step title="Start building">
+    Write prompts or agent instructions that leverage the autarc tools. Your AI can now reason over live autarc data as part of any conversation or automated workflow.
+  </Step>
+</Steps>
+
+## Available MCP tools
+
+The autarc MCP server exposes a set of structured tools your AI can call. Each tool accepts defined parameters and returns structured JSON data. The table below shows **illustrative examples** of the types of tools available — the exact tool names, parameters, and capabilities for your account are provided when MCP access is activated. Contact the autarc team to receive the full tool manifest for your configuration.
+
+| Example tool | What it does |
+|---|---|
+| `get_project` | Retrieve full details for a specific project by ID |
+| `list_projects` | List projects with optional filters (status, date range, customer) |
+| `get_customer` | Fetch a customer record including contact information |
+| `list_leads` | Return leads in your pipeline, optionally filtered by status |
+| `get_planning_result` | Retrieve heating or PV planning data for a project |
+| `create_lead` | Add a new lead to your autarc pipeline |
+| `update_project` | Modify project fields such as status or assigned team member |
+
+## Example MCP tool call
+
+The following is an illustrative example of what a structured MCP tool invocation looks like. Actual tool names and parameter schemas are confirmed in the tool manifest provided with your MCP access.
+
+```json
+{
+  "tool": "get_project",
+  "parameters": {
+    "project_id": "proj_abc123"
+  }
+}
+```
+
+The autarc MCP server responds with the project data in structured JSON, which the AI model can then use to answer a question, take a follow-up action, or pass to another tool in a chain.
+
+```json
+{
+  "result": {
+    "id": "proj_abc123",
+    "name": "Müller Heat Pump Installation",
+    "status": "planning",
+    "customer": {
+      "name": "Klaus Müller",
+      "email": "k.mueller@example.com"
+    },
+    "planned_system": "heat_pump",
+    "created_at": "2024-03-15T09:00:00Z"
+  }
+}
+```
+
+## Authentication and security
+
+MCP connections use the same authentication credentials as the REST API — your autarc API key or OAuth token. All MCP traffic is encrypted in transit.
+
+Your AI models can only access your own account's data. There is no cross-account data exposure. All data processing through the MCP integration complies with GDPR.
+
+<Warning>
+  Treat your MCP credentials with the same care as your API keys. Store them as environment variables or in a secrets manager, never in source code or prompts.
+</Warning>
+
+## Enable MCP for your account
+
+<Note>
+  MCP integration is not enabled by default. Contact the autarc team to activate MCP for your account and receive your server URL and setup guide. The integration team is available to help you get connected and advise on the best architecture for your use case.
+</Note>

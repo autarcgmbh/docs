@@ -1,0 +1,64 @@
+---
+title: "Heat Pump System Design Following VDI 4645 in autarc"
+sidebarTitle: "Heating Design"
+description: "Design heat pump systems in autarc following VDI 4645 — intelligent model selection, bivalence point optimisation, and buffer storage and DHW planning."
+---
+
+Choosing the right heat pump model is only half the job — the system around it has to be dimensioned correctly too. autarc's **Heating Planning** takes the calculated heat load and guides you through heat pump selection, bivalence point, buffer tank and domestic hot water sizing, following VDI 4645. The result is a system report that documents the complete design.
+
+You need a building heat load. The most precise source is a completed [heat loss calculation](/heating/heat-loss-calculation); alternatively you can enter the load directly or derive it from past consumption.
+
+Open **Projects**, select the project, go to the **Survey & Design** tab and open **Heating Planning**. The page has two views: **Input** (the design parameters, organised in collapsible sections) and **Diagram** (the interactive performance preview). On large screens both sit side by side; on smaller screens you switch with tabs.
+
+{/* screenshot: app=pro route=/projects/:projectId/heating-planning name=heating-planning-input-diagram alt="Heating Planning with the input sections on the left and the performance diagram on the right" */}
+
+## Step-by-step Workflow
+
+<Steps>
+  <Step title="Set the building type and heat load">
+    Under **Building Type**, choose between a single-family / two-family house (simplified calculation, suitable up to 10 residents) and a multi-family house, where you enter the number of residential units and autarc switches to the detailed calculation method.
+
+    Under **Technical Parameters**, pick how the building heat load is determined:
+
+    - **Direct Input** — enter the heating load in kW if it is already known.
+    - **Consumption-based** — calculate it from past energy consumption data.
+    - **Room-based** — use the room-by-room heat load calculation; the most precise method and required for hydraulic balancing (procedure B).
+
+    The same section holds the heating limit temperature, the **Bivalence Point (for VDI 4645)**, the system flow and return temperatures, and the outside design temperature.
+  </Step>
+  <Step title="Configure operation and select the heat pump">
+    **Operation and Heat Pump Dimensioning** covers the utility blocking hours and the minimum compressor running time — both affect the required capacity.
+
+    Under **Heat Pump Details**, select the heat pump model. The list comes from your [products](/administration/products): add your own heat pumps or copy models from the autarc product **Database**. autarc checks whether the selected model has complete performance data for the chosen flow temperature and warns you if data is missing.
+  </Step>
+  <Step title="Size the hot water and buffer tanks">
+    The **Hot Water Tank** section calculates the domestic hot water demand. Choose the simplified calculation, the detailed one, or mark hot water as provided by another system. The detailed method works with **tap profiles** per residential unit, circulation losses, storage temperatures and mixing losses. autarc shows the calculated storage size and a recommended size.
+
+    The **Buffer Tank** section derives the minimum buffer volume from the heat pump's performance and your parameters — either from the minimum compressor runtime or from the defrosting demand (defrosting output, duration and COP). It also shows the minimum connection and storage diameters.
+  </Step>
+  <Step title="Review the performance diagram">
+    The **Diagram** view plots the heat pump's performance curves against the building's heat demand across outside temperatures. It shows the calculated operating points, the bivalence point, the required output of the auxiliary heater (heating rod / second heat generator) and the output share between heat pump and auxiliary heater. The **Dimensioning Table** summarises the standard dimensioning to VDI 4645 — including the capacity the heat pump must deliver at the chosen bivalence point, which you should verify against manufacturer data.
+
+    {/* screenshot: app=pro route=/projects/:projectId/heating-planning name=heating-planning-performance-diagram alt="Performance diagram showing heat pump curves, bivalence point and auxiliary heater share" */}
+  </Step>
+  <Step title="Check the sound assessment">
+    The **Noise Calculation** section shows the overall assessment from the **Sound Calculator** — a separate tool on the **Survey & Design** tab that checks the planned heat pump's assessment levels against the TA Lärm limits (Germany). You enter the installation location and type, the distance to the nearest neighbouring window, shielding and any mitigation measures; autarc calculates the day and night assessment levels and shows whether the limits are met. The sound power levels come from the selected heat pump product, so keep them filled in on the product.
+  </Step>
+  <Step title="Download the report">
+    Click **Download Report** to generate the heating planning report as a PDF. It documents the detailed design according to VDI 4645, the calculation results, the performance diagram and the VDI 4650 coverage share table — ready to hand over or attach to a funding application.
+  </Step>
+</Steps>
+
+## Why Correct Sizing Matters
+
+<Warning>
+  An incorrectly sized heat pump is expensive to fix after installation. Oversized units short-cycle and wear the compressor prematurely; undersized units cannot reach the target room temperatures at the design outdoor temperature. Working from the calculated heat load and the VDI 4645 dimensioning protects against both.
+</Warning>
+
+The design chain in autarc keeps every step consistent: the [heat loss calculation](/heating/heat-loss-calculation) establishes the real room-by-room demand, [emitter sizing](/heating/emitter-sizing) verifies the heating surfaces can deliver it at heat-pump flow temperatures, and the heating design matches the heat pump and tanks to that verified load. All data flows between the modules automatically — you never re-enter figures.
+
+## Tips
+
+- If the outside design temperature cannot be determined from the postcode, autarc shows a warning and you can enter it manually.
+- A lower system flow temperature makes the heat pump run more efficiently — check in [emitter sizing](/heating/emitter-sizing) whether the existing emitters allow it before committing to a value.
+- Use the comment icon in the top bar to discuss the design with your team directly on the page.

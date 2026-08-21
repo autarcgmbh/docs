@@ -1,0 +1,62 @@
+---
+title: "Technical Feasibility Check for Heat Pump Installations"
+sidebarTitle: "Feasibility Check"
+description: "Assess on site whether a heat pump installation is feasible — a guided wizard covering the existing heating, placement, and electrics, with photo documentation."
+---
+
+The Technical Feasibility Check is your structured companion for the on-site visit. Walking through the building step by step, you document conditions, capture photos, and record measurements across six areas — building, heating system, boiler room, heat pump placement, electrics, and a final verdict. Everything is saved automatically as you go, and at the end autarc generates a feasibility report you can share.
+
+To start it, open **Projects** in the sidebar, select a project, go to the **Survey & Design** tab, and open **Tech. Feasibility Check**. The only strictly required field is the postcode — everything else is optional, so you decide how thorough each visit needs to be.
+
+## The Six Steps
+
+<Steps>
+  <Step title="Start — the building">
+    Record the building basics: type, age, insulation, glazing, number of residents and floors, plus the current energy suppliers and prices. If the customer is interested in more than a heat pump, note additional systems (storage, solar, smart home, solar thermal) with buy-or-rent preference and desired installation date. Photograph any existing building plans here — they make the later room-by-room heat loss calculation much faster back at the office.
+  </Step>
+  <Step title="Heating">
+    Document the existing system: heating type and age, hot water setup, underfloor heating and radiator counts, bathroom fixtures, plus oil tank, solar thermal, and fireplace details where present. Instead of typing the system data, use **Read from nameplate photo**: photograph the old boiler's nameplate and autarc fills in the heating type, construction year, and model details for you — only empty fields are filled, and every value stays editable.
+  </Step>
+  <Step title="Boiler Room">
+    Capture the room where the indoor unit will go. You can add the boiler room as a proper room — it synchronises with the project's room-by-room building data, and on a LiDAR-capable iPhone or iPad you can [scan it](/heating/room-scanning) like any other room. Then measure the passages leading to it: how narrow is the narrowest point, how deep is the deepest passage? These few centimetres decide whether the new indoor unit can be carried in at all.
+  </Step>
+  <Step title="Heat Pump">
+    Plan the outdoor unit placement: distance to the boiler room, level difference, whether the pipe breakthrough runs above or below ground, the outer wall material, underground utilities, bedroom boundaries, and the distance to neighbouring buildings. Pin the planned position on an interactive map. With the autarc app on a supported device you can also place the manufacturer's actual unit at the installation site in augmented reality and photograph the result — customers love seeing what it will look like.
+  </Step>
+  <Step title="Electric">
+    Assess the electrical infrastructure: an existing PV system (modules, output, storage), the meter cabinet manufacturer, whether an earthing rail is present, what needs to be done with the distribution, and the distances from the meter cabinet to the indoor unit and to the house connection box.
+  </Step>
+  <Step title="Conclusion">
+    Record the verdict — **Feasible** or **Not feasible** — and select the auditor who performed the check. All notes from every step are consolidated here and stay editable, so you can review everything in one place before generating the report.
+  </Step>
+</Steps>
+
+{/* screenshot: app=pro route=/projects/:projectId/technical-feasibility-check/start name=feasibility-check-start alt="The first step of the Technical Feasibility Check with building data fields" */}
+
+## Photos and Individual Questions
+
+Every step offers photo slots for exactly what matters there — radiators, thermostatic valves, and the outdoor sensor on the Heating step; the nameplate, narrowest passage, drain pipe, and flue gas system in the Boiler Room; indoor and outdoor installation sites; the open meter cabinet and house connection box. Photos are stored with the project, organised by category, and appear in the report.
+
+If your company routinely asks questions the form doesn't cover, add them as individual questions — up to three per section. Once created, they automatically appear in every future feasibility check across all your projects.
+
+## The Feasibility Report
+
+From the **Conclusion** step, open **Technical Feasibility Check Report**. Before downloading, choose which sections to include — heating, boiler room, passages, heat pump, and electrics are all selected by default — then click **Download Check** to generate the PDF. The report opens with the verdict and the auditor, followed by the documented data and photos.
+
+{/* screenshot: app=pro route=/projects/:projectId/technical-feasibility-check/conclusion name=feasibility-check-conclusion alt="The Conclusion step with the feasibility assessment and the consolidated notes" */}
+
+You can also involve the customer directly: on the **Start** step, use **Share now** next to "Feasibility check shared with customer?" to send them an invitation email (the address comes from the project details).
+
+## After the Check
+
+A feasible verdict clears the way for the detailed planning:
+
+<CardGroup cols={2}>
+  <Card title="Room Scanning" icon="cube" href="/heating/room-scanning">
+    Capture the building's rooms while you're still on site.
+  </Card>
+
+  <Card title="Heat Loss Calculation" icon="thermometer" href="/heating/heat-loss-calculation">
+    Turn the collected building data into a room-by-room heat load.
+  </Card>
+</CardGroup>

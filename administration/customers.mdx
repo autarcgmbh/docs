@@ -1,0 +1,95 @@
+---
+title: "Manage Your Customer Database in autarc"
+sidebarTitle: "Customers"
+description: "Create and manage customer records in autarc — private and business customers, CSV import, and a detail page linking projects, offers, and invoices."
+---
+
+Customers are the people and companies you work for. Every project is linked to a customer, so the customer database is the foundation for your projects, proposals, and invoices. You can create customers one by one, import them in bulk, and see everything related to a customer on a single detail page.
+
+Open the database by clicking **Customers** in the sidebar.
+
+## The Customer List
+
+The list shows all your customers in a searchable, sortable table with columns for **Name**, **Address**, **Email**, **Projects** (number of linked projects), **Customer ID**, and **Date** (when the record was created). Business customers show their company name alongside the contact person.
+
+{/* screenshot: app=pro route=/customers name=customers-list alt="The customer list with search, filters, and the Create and Upload buttons" */}
+
+Narrow the list down with the filters above the table:
+
+- **Source** — how the customer record was created
+- **Created By** — which team member added the customer
+- **Type** — **Company** or **Individual**
+
+Use the search field to find customers by name or contact details.
+
+## Create a Customer
+
+<Steps>
+  <Step title="Start a new record">
+    Click **Create** in the top-right corner of the customer list.
+  </Step>
+  <Step title="Enter the contact details">
+    Fill in the **Customer** section: **Title**, **First name**, **Last name**, **Address**, and optionally **E-Mail**, **Phone number**, and **Availability** (when the customer is best reached).
+  </Step>
+  <Step title="Add additional information">
+    Under **Additional Information** you can set a separate **Invoice E-Mail**, adjust the auto-generated **Customer ID**, note **Where did you hear about us?**, and add a free-text **Description**. You can also add your own **custom fields** — for example a wholesale customer number.
+  </Step>
+  <Step title="Mark business customers">
+    Turn on **Customer is a company** to record the **Company name**, **VAT ID**, and **Website**. The record then appears as a business customer.
+  </Step>
+  <Step title="Save">
+    Click **Create**. The customer is immediately available when creating projects, proposals, and invoices.
+  </Step>
+</Steps>
+
+## Import Customers in Bulk
+
+Moving from another system? Import your existing customer base in one go:
+
+1. Click **Upload** in the top-right corner of the customer list.
+2. Click **Download Sample Template** and choose **CSV** or **Excel** to get a file with the expected columns.
+3. Fill in your data and drop the file into the upload dialog.
+4. Review the validation summary — rows with errors are skipped automatically.
+5. Click **Upload Customers**.
+
+The template contains these columns; **First Name**, **Last Name**, and **Phone** are required, everything else is optional:
+
+| Column | Required |
+| --- | --- |
+| First Name, Last Name, Phone | Yes |
+| Email, Additional Phone Number | No |
+| Address, Postal Code, City, Country, Country Code | No |
+| Company Name, VAT ID | No |
+
+After the import, a results dialog shows how many rows were created. If some rows failed, download the error CSV, fix the highlighted rows, and re-upload just those.
+
+<Warning>
+  The import does not check for existing customers — every row becomes a new record. Clean up duplicates in your file before uploading.
+</Warning>
+
+## The Customer Detail Page
+
+Click any customer to open their detail page — a complete view of the relationship:
+
+{/* screenshot: app=pro route=/customers/:customerId name=customer-detail alt="A customer detail page showing customer details, linked projects, and comments" */}
+
+| Section | What you see |
+| --- | --- |
+| **Customer Details** | All contact data, address on a map, company information, and custom fields. Click **Edit** to change anything. |
+| **Projects** | Every project linked to this customer, with its current pipeline stage. Click **Create** here to start a new project that is already linked to the customer. |
+| **Customer Portal** | How engaged the customer is in your [customer portal](/customer-portal/overview) — last login, number of logins, and time spent. |
+| **Images** | Photos collected across the customer's projects. |
+| **Maintenance** | The customer's [maintenance contracts](/administration/maintenance-contracts). |
+| **Comments** | Notes and discussion about the customer. Use **@** to mention a colleague and notify them, and use **Log a call** to record phone calls. |
+
+The header offers a **Project** button to create a new project for this customer, and an actions menu with **Create project**, **Create invoice**, **Create job**, **Archive**, and **Delete**.
+
+<Warning>
+  Deleting a customer is permanent and cannot be undone. If you just want a customer out of the way, archive them instead.
+</Warning>
+
+## Related Features
+
+- [Projects](/administration/project-management) — every project is linked to a customer
+- [Lead Management](/administration/lead-management) — leads become customers and projects when an appointment is booked
+- [Invoices](/administration/invoices) — invoices use the customer's billing details and invoice e-mail

@@ -1,0 +1,59 @@
+---
+title: "Your Product Catalogue in autarc"
+sidebarTitle: "Products"
+description: "Manage the products you sell and install — heat pumps, PV modules, radiators, and accessories — with packages and the autarc product database."
+---
+
+The product catalogue holds everything you sell and install. Products become line items in [proposals](/administration/offer-tool) and [invoices](/administration/invoices), and technical products such as heat pumps and solar panels feed their specifications straight into [heating](/heating/overview) and [solar planning](/solar/overview) — so a well-maintained catalogue pays off across the whole app.
+
+Open it via **Products** in the sidebar. You will find three tabs: **My Products** (your own catalogue), **Packages** (bundles of products sold together), and **Database** (autarc's public product database to copy from). Creating and editing products requires the permission to add products.
+
+{/* screenshot: app=pro route=/products name=products-my-products-tab alt="The My Products tab showing the company's product catalogue" */}
+
+## Creating Products
+
+### By hand
+
+<Steps>
+  <Step title="Start a new product">
+    Click **Create** in the top-right corner and select the **Product Category** — from heat pumps, solar panels, inverters, batteries, and wallboxes to emitters, buffer tanks, ventilation devices, mounting material, services, and more.
+  </Step>
+  <Step title="Fill in the basics">
+    Every product has a name, unit, net price, and tax rate; manufacturer, article number, margin, a product image, and a description are optional.
+  </Step>
+  <Step title="Add the technical data">
+    The form adapts to the category. A heat pump, for example, asks for heat source, heating capacity, COP values, refrigerant, and sound power level; a solar panel asks for nominal power and efficiency. These values are what the planning tools calculate with, so the more complete, the better.
+  </Step>
+</Steps>
+
+### From a datasheet, with AI
+
+Instead of typing specifications, let autarc read the manufacturer's datasheet: click the arrow next to **Create** and choose **Create from Datasheet**. Upload the PDF, choose the product category, and autarc extracts the product data for you — review each extracted product and save it to your catalogue.
+
+{/* screenshot: app=pro route=/products name=create-from-datasheet alt="The Create from Datasheet dialog with an uploaded PDF and extracted product data" */}
+
+### In bulk, or from the database
+
+- **Import via CSV** (in the same dropdown) brings a whole price list into your catalogue at once.
+- The **Database** tab gives you autarc's public product database: search by name or manufacturer, open a product, and save a copy into your own catalogue with the specifications pre-filled — adjust the price and margin and you are done. A completeness indicator shows how many data fields are filled for each product.
+
+## Product Packages
+
+Packages bundle several catalogue products into one sellable unit — for example a heat pump with its buffer tank, accessories, and the installation service.
+
+Click the arrow next to **Create** and choose **Create Package**, then add products as **subpositions** with quantities. The package price is calculated from the subpositions, or you can set a **Custom price** for the bundle. Two settings control what the customer sees on the proposal PDF: **Show subpositions in proposal PDF** and **Show prices of subpositions in proposal PDF** — so you can sell a clean single line or a fully itemised bundle.
+
+## Showing Products to Customers
+
+Two features bring your catalogue in front of customers:
+
+- **Suggested heat pumps:** enable **Include in suggested products** on a heat pump and it is suggested to customers in your online configurators and in the customer portal whenever it matches the calculated heating load.
+- **AR Visualization:** upload a `.usdz` 3D model to a product and your team can place it in augmented reality on an iPhone or iPad — useful for showing a customer how a heat pump will look on site. Get the file from the manufacturer, or scan the product yourself; then use **Preview in AR** to check it. Available for supported product categories.
+
+## Keeping the Catalogue Tidy
+
+Each product's three-dot menu lets you **edit**, **duplicate** (handy for model variants), **archive**, or **delete** it. Prefer archiving over deleting: an archived product stays intact in existing proposals but no longer appears when adding new line items, and you can activate it again at any time. Deleting is permanent.
+
+<Tip>
+  Use the filters above the list — manufacturer, category, status, creator, and free-text search — to keep your view manageable as the catalogue grows.
+</Tip>

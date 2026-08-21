@@ -1,0 +1,84 @@
+---
+title: "Decentralised Ventilation Planning in autarc"
+sidebarTitle: "Ventilation"
+description: "Plan decentralised ventilation room by room in autarc — DIN 1946-6 airflow levels, device roles, and a ventilation report from your existing building data."
+---
+
+With autarc you plan decentralised residential ventilation room by room: individual units mounted in the outer walls instead of a central unit with duct runs. The result is a **Decentralized Ventilation Report** — a DIN 1946-6 ventilation concept with per-room airflows, a device list with prices, and a compliance statement you can hand to your customer.
+
+<Note>
+  Decentralised ventilation planning is currently available for companies in Germany. You need rooms in the project first — captured with a [LiDAR room scan](/heating/room-scanning) or drawn in the floor plan — and ventilation devices in your [product catalogue](/administration/products) to get a concrete device selection and cost estimate.
+</Note>
+
+## What autarc Plans
+
+The planner works with three device roles:
+
+- **Pendulum units** — paired supply/extract units with heat recovery. They run in pairs: while one pushes stale air out and stores its heat, the other draws fresh air in, then they reverse.
+- **Extract devices** — continuous extract units for wet rooms such as bathrooms and WCs.
+- **Supply devices** — passive fresh-air inlets.
+
+Matching accessories — controllers, humidity sensors, and outdoor hoods — are added to the device list automatically.
+
+## Step-by-step Workflow
+
+Open your project, go to the **Survey & Design** tab, and start **Decentralized Ventilation** in the **Ventilation** section. Planning a typical dwelling takes about five minutes.
+
+<Steps>
+  <Step title="Confirm the building data">
+    Enter the number of residents, the heated living area, and the number of floors, and state whether the envelope has been modernised — a tighter envelope means less natural infiltration, so more mechanical ventilation is needed. An open-plan kitchen can be flagged too: it joins the living area and gets no separate extract device.
+  </Step>
+  <Step title="Choose the ventilation level">
+    Compare the two DIN 1946-6 levels side by side and pick one:
+
+    - **Nominal ventilation** — the full design airflow with heat recovery.
+    - **Moisture protection** — the minimum airflow to keep the building free of mould.
+
+    Each card shows the required airflow and the infiltration credit for your building, and you select the pendulum unit variant and extract device model here (or leave the extract choice on automatic).
+  </Step>
+  <Step title="Categorise the rooms">
+    Drag each room into one of three columns:
+
+    - **Supply** — fresh-air rooms: living rooms, bedrooms, offices.
+    - **Exhaust** — moisture or odour rooms: bathrooms, WCs, kitchens.
+    - **Transfer** — hallways and storage, which need no device of their own.
+
+    {/* screenshot: app=pro route=/projects/:projectId/decentralized-ventilation name=ventilation-room-categorisation alt="Rooms dragged into the Supply, Exhaust, and Transfer columns with the per-room airflow table below" */}
+
+    Below the columns, the **Airflow per room** table shows the required and effective airflow and the assigned device for every room — with an override field where you want to set an airflow yourself.
+  </Step>
+  <Step title="Review the summary">
+    The summary shows the calculation at a glance: the required airflow for the chosen level, the infiltration credit, the resulting pendulum airflow, and the extract airflow (the sum of the DIN minimums for the wet rooms). It also shows:
+
+    - **Heat-recovery coverage** — how much of the living area is served by heat-recovering units, rated from optimal to insufficient.
+    - **Devices** — the device and accessory count with an estimated cost from your catalogue prices.
+    - **DIN 1946-6** — a compliance check with concrete suggestions, for example moving a bathroom into the pendulum zone, or planning around an odd number of pendulum units so the system stays pressure-neutral.
+  </Step>
+  <Step title="Create the report">
+    Once the design is complete, view and download the **Decentralized Ventilation Report**. It documents the building and system inputs, the calculation values, the per-room airflows, a material list with quantities and prices, and the DIN 1946-6 compliance statement. Like other planning reports, you can also download and share it from the **Survey & Design** tab.
+  </Step>
+</Steps>
+
+## Multi-family Buildings
+
+In buildings with several dwellings, the ventilation concept is planned per housing unit. Use the switcher at the top of the planner to move between units — each keeps its own resident count, room categorisation, and device selection — and create the units themselves from the project's room data if they don't exist yet.
+
+## Related Topics
+
+<CardGroup cols={2}>
+  <Card title="Room Scanning" icon="cube" href="/heating/room-scanning">
+    Capture the rooms your ventilation concept is built on.
+  </Card>
+
+  <Card title="Heat Loss Calculation" icon="fire" href="/heating/heat-loss-calculation">
+    Heating planning from the same floor plan and building data.
+  </Card>
+
+  <Card title="Products" icon="box" href="/administration/products">
+    Maintain the ventilation devices the planner can select.
+  </Card>
+
+  <Card title="AC Planning" icon="snowflake" href="/hvac/cooling-load">
+    Plan cooling loads and split-AC systems in the same project.
+  </Card>
+</CardGroup>

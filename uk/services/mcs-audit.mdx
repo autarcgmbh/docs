@@ -1,0 +1,74 @@
+---
+title: "MCS Audit and Compliance in autarc"
+sidebarTitle: "MCS Audit"
+description: "Stay audit-ready — track MCS compliance, internal reviews, and non-conformities, with your MCS registration and insurance details in one place."
+---
+
+MCS certification isn't a one-off achievement — it's an ongoing set of policies, records, and reviews your certification body checks through document reviews and site inspections. autarc's **MCS Audit** workspace keeps that evidence in one place, so an audit becomes a walk-through rather than a scramble.
+
+Open it from the sidebar: **MCS Audit**. The workspace is organised into tabs:
+
+| Tab | What it holds |
+| --- | --- |
+| **MCS company checklist** | Your company-level compliance requirements, step by step |
+| **Policies & procedures** | The policy documents an MCS-certified installer needs |
+| **Non-conformities** | Issues raised internally or by auditors |
+| **Feedback & complaints** | Feedback received from customers |
+| **Internal reviews** | Your periodic reviews of installations, documents, and processes |
+| **Tools & equipment** | Your tools with their calibration and service records |
+
+Each project also has its own **Audit** tab with the job-level view of the same records.
+
+{/* screenshot: app=pro route=/mcs-audit name=uk-mcs-audit-workspace alt="The MCS Audit workspace with the company checklist and its compliance tabs" */}
+
+## The MCS Company Checklist
+
+The checklist walks you through company-level compliance: completing your company registration, registering with MCS (your certification body and consumer code membership — RECC or HIES membership is required before MCS certification can be granted), uploading company insurance, configuring job paperwork such as risk assessments and method statements, tracking technical competency (staff training records, your Nominated Technical Person, subcontractor qualifications), storing tool and equipment records, uploading policies, and maintaining your non-conformity and feedback registers. Each item deep-links to the tab or settings page where it's completed, and the checklist tracks what's done.
+
+<Note>
+  The checklist covers company-level requirements. Some documents still need to be added per job — the [handover workflow](/uk/installation/handover) covers those.
+</Note>
+
+## Policies & Procedures
+
+For each policy an MCS installer needs — health & safety, continuous improvement, vulnerable customers, supplier selection and purchasing, internal reviews, corrective and preventive action, equipment maintenance and calibration, staff training, the quality system manual, design/installation/handover, customer arrangements, document control, and subcontractor procedures — you choose the document source: use the **autarc default** document, **upload your own**, or **link to a document** you keep elsewhere. Additional company documents can be added below the standard set.
+
+## Non-Conformities
+
+Record a non-conformity whenever an installation doesn't meet MCS requirements — whether you found it yourself or an auditor did. Each entry has a severity and a status, with filters across the register and an activity trail for notes. Overdue items are flagged; how many days a minor or major non-conformity may stay open before it counts as overdue is configured under **Settings → Product → Audit**.
+
+The **AI overview** button generates a summary of the common issues in your register and who they relate to — a quick way to spot patterns before your certification body does.
+
+## Internal Reviews
+
+The **Internal reviews** tab documents your periodic self-checks. Click **Record an internal review** and capture the review type (scheduled quarterly review, random installation audit, document review, process audit, follow-up review, or pre-certification check), the reviewer, the scope, the jobs sampled, the findings, any related non-conformities, recommendations, supporting photos or documents, and who signed it off. The list of past reviews is your evidence of a working quality system.
+
+## Registration, Insurance and Paperwork in Settings
+
+The company details behind the compliance records live under **Settings → Company** (requires the Manage Company permission):
+
+- **MCS Registration** — your MCS certification body (drawn from the UK government's register of authorised Competent Person Schemes), registration number, and MCS certified technologies, plus your consumer code scheme, membership number, and scheme certificate. These details appear on your job paperwork automatically.
+- **Insurance** — your insurance-backed guarantee provider, proof of public liability insurance (RECC requires a minimum cover of £2 million), employers' liability (with a sole-trader option), and any other policies. Each document carries an expiry date and shows as **Valid**, **Expiring soon**, or **Expired**.
+- **Job paperwork** — where the paperwork included with each job is configured.
+
+{/* screenshot: app=pro route=/settings/company/mcs-registration name=uk-mcs-registration-settings alt="The MCS Registration settings page with certification body, registration number, and consumer code" */}
+
+## Related Topics
+
+<CardGroup cols={2}>
+  <Card title="Installation & Handover" icon="clipboard-check" href="/uk/installation/handover">
+    The per-job paperwork: DNO, BUS voucher, building control, MCS certificate, and the pack.
+  </Card>
+
+  <Card title="Heat Loss Calculation" icon="thermometer" href="/uk/heating/heat-loss-calculation">
+    The MCS heat loss survey behind every compliant installation.
+  </Card>
+
+  <Card title="Team & Roles" icon="users" href="/uk/administration/team">
+    Manage who holds the permissions behind the settings pages.
+  </Card>
+
+  <Card title="Documents" icon="folder-open" href="/uk/administration/documents">
+    Where each project's files — including audit evidence — live.
+  </Card>
+</CardGroup>

@@ -1,0 +1,65 @@
+---
+title: "PV Yield Simulation and Financial Analysis in autarc"
+sidebarTitle: "System Simulation"
+description: "Simulate annual PV yield, self-consumption ratio, payback period, and ROI in autarc — including battery storage and wallbox integration on one screen."
+---
+
+Once the panels are placed, autarc turns the design into numbers a customer can act on. The system simulation models a full year of energy flows — what the roof produces, what the household consumes, what the battery stores, and what the grid supplies — and derives the financial picture: savings, breakeven, and return on investment.
+
+You need a solar planning with placed panels first — see [Module Layout](/solar/module-layout).
+
+## Start a Simulation
+
+Click **Simulate System** in the solar planning. The yield is calculated from your layout — orientation, tilt, panel products, and the [shading results](/solar/shading-analysis) — using irradiance and climate data for the project address (PVGIS). You can create several simulations per project to compare scenarios, and rename or delete them from the actions menu.
+
+{/* screenshot: app=pro route=/projects/:projectId/pv-planning/:planningId name=uk-system-simulation alt="The system simulation with the energy flow chart and system summary" */}
+
+## Build the Consumption Picture
+
+The simulation is only as good as the demand side, so switch on and configure what the household actually uses:
+
+- **Household** — the yearly electricity usage. If no consumption data exists yet, autarc uses standard values and tells you so; add real data in the project overview, where you can also enter monthly values or upload a CSV/Excel load profile.
+- **Heat pump** — include a planned heat pump from the project's [heating design](/uk/heating/heating-design). Its electricity consumption is derived from the heat loss and the seasonal performance factor (SPF), and it can replace the current heating system in the comparison.
+- **Wallbox / EV** — include electric-vehicle charging from the project's [wallbox planning](/uk/solar/wallbox-planning).
+- **Air conditioning** — enter the annual consumption, or apply the estimate derived from the project's AC planning.
+- **Current heating system** — the existing fossil or electric heating, used for the cost comparison.
+- **Custom consumers and producers** — add anything else (a pool pump, an existing PV system) with an annual total. Sketch its hourly profile by hand or import hourly or 15-minute data from a CSV or Excel file.
+
+Already-installed PV? Use **Simulate existing system** to add it, either from a planning or configured by numbers.
+
+## Batteries, Prices, and Financial Settings
+
+- **Battery storage** — the battery from your planning is simulated with its capacity, showing the gain in self-consumption and autarky. Not sure which battery to quote? Open **Find the best battery**: it ranks the batteries in your catalogue by breakeven and autarky (using catalogue prices) and highlights the best overall pick.
+- **Electricity prices** — set the household price per kWh, the **Feed-in tariff** for exported energy (for UK customers, typically their Smart Export Guarantee rate), and the assumed yearly energy cost increase. A discount rate and recurring costs (for example maintenance) can be included, and grants can be added to the investment side.
+- **System price** — price the investment from the system design's product prices, as a total lump sum, per component, or from a linked proposal, with an optional margin.
+
+<Note>
+  Values such as the electricity price are applied globally: changing them here updates all relevant areas of the project.
+</Note>
+
+## Read the Results
+
+The headline figures answer the customer's real questions:
+
+| Figure | What it tells the customer |
+| --- | --- |
+| **Solar yield (yearly)** | What the system produces per year |
+| **Self-consumption** | How much of the production is used on site |
+| **Autarky level** | How much of the demand the system covers |
+| **Breakeven** | When the system has paid for itself |
+| **Return on investment** | The financial return, aggregated over 20 years |
+| **Total savings** | What the customer keeps compared with today |
+
+The **Charts** bring the story to life: the **Energy flow** (as a flow, bar, Sankey, or table view), the **Profitability** curve with a year-by-year cashflow table, the **Cost comparison** between the current and the new system, and the **Ecological impact** — avoided CO₂, avoided car kilometres, and the equivalent in planted trees.
+
+{/* screenshot: app=pro route=/projects/:projectId/pv-planning/:planningId name=uk-simulation-charts alt="The simulation charts showing profitability and cost comparison" */}
+
+## Turn the Results into Documents
+
+From the simulation and the planning's actions menu:
+
+- **Create presentation** — builds a slide-based customer presentation from the planning and simulation, ready to present or send — see [Presentations](/uk/administration/proposals).
+- **Create proposal** — creates the priced sales document with positions and prices from the planned system — see [Offer Tool](/uk/administration/offer-tool).
+- **Share to customer portal** — shares the current planning image with the customer in their [portal](/uk/customer-portal/overview).
+
+Because the presentation and proposal are generated from the same planning, a change to the design flows through — no re-typing of system sizes or prices.

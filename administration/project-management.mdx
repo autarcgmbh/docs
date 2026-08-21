@@ -1,0 +1,105 @@
+---
+title: "Managing Projects and Customer Records with autarc CRM"
+sidebarTitle: "Projects"
+description: "Create and manage projects in autarc — link customer data, planning documents, quotes, and team assignments in one central project file."
+---
+
+Every job in autarc lives as a project — one connected workspace that holds the customer, the technical planning, proposals, invoices, documents, and the full activity history. Open **Projects** in the sidebar to see them all.
+
+## Create a Project
+
+There are three ways a project comes to life:
+
+- **From scratch** — click **Create** on the projects page.
+- **From a customer** — open the [customer's detail page](/administration/customers) and click **Project**; the new project is linked to that customer automatically.
+- **From a lead** — when a [lead](/administration/lead-management) reaches the **Booked in** stage, autarc creates the project for you and links it to the lead.
+
+When creating from scratch:
+
+<Steps>
+  <Step title="Choose or create the customer">
+    Search for an existing customer or create a new one directly in the dialog.
+  </Step>
+  <Step title="Fill in the project details">
+    Enter the **Project name**, pick the **Stage**, and add the project **Address** — click **Use Customer address** to copy it over. Optionally assign a **Responsible team member**.
+  </Step>
+  <Step title="Open more options if needed">
+    Under **More options** you can set your own **Project ID** and a **Planned installation date**.
+  </Step>
+  <Step title="Save">
+    Click **Create**. The project appears in your pipeline straight away.
+  </Step>
+</Steps>
+
+<Note>
+  If your company serves both residential and commercial customers, the **Create** button lets you choose between **Create Residential Project** and **Create Commercial Project**, and you can filter the list by **Project type**.
+</Note>
+
+## Table and Board Views
+
+The projects page offers two views, switched with the **Table** and **Kanban** buttons in the toolbar:
+
+- **Table** — a sortable list with columns for **Name**, **Customer**, **Number**, **Stage**, **Status**, **Owner**, **Updated**, **Source**, and **Technologies**.
+- **Kanban** — a board where projects are cards grouped by pipeline stage. Drag a card to move a project to a different stage.
+
+{/* screenshot: app=pro route=/projects name=projects-kanban alt="The projects Kanban board with cards grouped by pipeline stage" */}
+
+Filter by **Stage**, **Customer**, **Status**, **Source**, **Tags**, and **Owner**, or use the search field to find a project by name.
+
+## Pipeline Stages
+
+Stages represent the steps of your workflow — new companies start with **Start**, **In progress**, and **Finished**, and you can shape the pipeline to match your process:
+
+1. Go to **Settings → General → Pipeline** (or click **Edit stages** on the board). You need the **Manage Company** permission.
+2. On the **Projects** tab, create stages with a **Name**, a **Description**, and a colour.
+3. Drag stages to reorder them.
+
+Deleting a stage moves its projects to the first stage. To change a single project's stage, drag its card on the board, click the stage badge inside the project, or use the row's actions menu and choose **Move to Stage**.
+
+<Tip>
+  Colour-code the board by technology too: under **Settings → Company → Project Colors** you can give heat pump, solar, and combined projects distinct card colours — and add custom types of your own.
+</Tip>
+
+**Tags** give you a second, free-form dimension: create them centrally under **Settings → General → Tags**, add them on the project's Overview tab, and filter both views by tag.
+
+## Inside a Project
+
+A project is organised into tabs:
+
+| Tab | What it holds |
+| --- | --- |
+| **Overview** | Project and customer details, location map, tags, activity, and comments |
+| **Onsite** | Data collected during the site visit |
+| **Proposals** | Quotes created with the [Offer Tool](/administration/offer-tool) |
+| **Invoices** | [Invoices](/administration/invoices) for this project |
+| **Survey & Design** | Technical planning — [heat loss, heating design](/heating/overview), [solar](/solar/overview), and more |
+| **Pre-Installation** | Preparation: jobs, materials, and appointments |
+| **Installation** | Progress tracking during the installation |
+| **Services** | Booked [services](/services/overview) such as subsidy applications |
+| **Documents** | Uploaded and generated files for the project |
+
+Which tabs you see depends on your plan and configuration — use **Actions → Customise tabs** to hide tabs your team doesn't need.
+
+{/* screenshot: app=pro route=/projects/:projectId name=project-overview alt="A project's Overview tab with project details, customer details, and activity" */}
+
+On the **Overview** tab, **Edit project details** lets you change the name, **Status** (**In progress**, **Completed**, or **Archived**), **Deal amount**, address, and **Responsible employee** — the project's owner. Below the details you'll find:
+
+- **Activity** — a timeline of everything that happened, including every stage change.
+- **Comments** — discuss the project with your team. Mention colleagues with **@** to notify them, or use **Log a call** to record a phone call.
+
+Scotty, autarc's AI assistant, can also score projects on the board and generate a short summary of what has happened so far and the suggested next step.
+
+## Duplicate, Archive, and More
+
+The project's **Actions** menu (and the row menu in the list) offers:
+
+- **Duplicate project** — copies the project and customer details, room data and emitters, energy usage, room photos and documents, and solar plannings with their simulations and presentations.
+- **Archive** — removes the project from the active pipeline without deleting it. Filter the list by status **Archived** to find it again.
+- **Reassign** — link the project to a different customer.
+- **Delete** — permanently removes the project after confirmation.
+
+## Related Features
+
+- [Customers](/administration/customers) — every project belongs to a customer
+- [Lead Management](/administration/lead-management) — where projects start life as enquiries
+- [Scheduling](/administration/scheduling) — plan the jobs that get the project installed

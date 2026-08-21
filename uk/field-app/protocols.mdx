@@ -1,0 +1,78 @@
+---
+title: "Protocols and Signatures in the autarc Field App"
+sidebarTitle: "Protocols"
+description: "Sign the paperwork on site — measurement records, commissioning and handover protocols, job reports, and maintenance contracts in the Field App."
+---
+
+The paperwork that used to be a clipboard and a scanner lives in the Field App: every project has a **Protocols** tab listing its signable documents, each with its own status, and everything signed on the phone lands in the project in autarc Pro immediately.
+
+## Before You Start: Your Personal Signature
+
+Each mechanic draws their signature once, in the app settings under **Personal Signature**, and the app reuses it when signing documents — it prefills the company signature on the handover protocol and the technician signature on the commissioning protocol. You can redraw it at any time.
+
+{/* screenshot: app=field route=/profile name=uk-field-personal-signature alt="The Personal Signature section in the settings with a drawn signature" */}
+
+## The Protocols Tab
+
+Open a project and switch to **Protocols**. Each document shows whether it is **Not started** or **Completed**, so it is always clear what still needs a signature before leaving the site. What appears depends on the project: the commissioning protocol is not shown on solar-only projects, and the maintenance contract only appears once the office has prepared it.
+
+{/* screenshot: app=field route=/project/:projectId/protocols name=uk-field-protocols-list alt="The Protocols list of a project with per-document status" */}
+
+### Post Site Survey (Measurement)
+
+The measurement record compares what was quoted with what was actually installed. Each position from the accepted proposal is listed with its **Planned** quantity; the mechanic enters the **Effective** amount and an optional comment, and can add **Additional position** entries for work that was not in the proposal. Tap **Finalize** to have the customer sign on the screen — once signed and submitted, the survey is locked, and the office sees the planned-versus-actual figures in the project's Installation area in autarc Pro, ready for invoicing.
+
+### Handover Protocol
+
+The handover protocol documents the formal handover of the installation to the customer — see [Installation & Handover](/uk/installation/handover) for the office side. It covers:
+
+- **Parties** — client and company details.
+- **Project Data** and the handover itself — contract start date, handover date, and a description of the construction measure.
+- **Defects** — record any defects found (**Add Defect**) and further complaints, so open points are documented rather than disputed later.
+- **Signatures** — location, date, and two signatures on the screen: **Client signs here** and **Company signs here** (the company side is prefilled from your personal signature).
+
+Tap **Finish Handover** to complete it. The app asks you to confirm, because a completed handover cannot be undone.
+
+### Commissioning Protocol
+
+The commissioning protocol is the technical sign-off of a heat pump installation. It records the system operator and installer, the device data (type, ident, manufacturer and factory numbers), heat source and operating mode, the heat distribution system with design flow and return temperatures, the hydraulic check (leak test, expansion vessel, system pressure, buffer tank, water treatment), the electrical connection, the measured values after ten minutes of operation, and the function tests — finished with the technician's signature and **Finish Commissioning**.
+
+<Tip>
+  Complete the commissioning protocol while you are still at the unit: the measured values have to be read off during operation, and anything that fails a check can be fixed on the spot.
+</Tip>
+
+### Maintenance Contract
+
+If a maintenance contract has been created for the project in autarc Pro, it shows up in the protocols list so the customer can sign it on site — a natural moment, right after a successful handover. Once signed, tapping the entry opens the signed contract PDF. See [Maintenance Contracts](/uk/administration/maintenance-contracts).
+
+## Job Reports
+
+Standalone jobs — maintenance visits, repairs, consultations — have their own report under the job's **Protocols** tab:
+
+<Steps>
+  <Step title="Record the work">
+    Add positions with **Add Position**: a title, description, quantity, and unit (minutes, hours, km, pieces, or flat rate). On consultation jobs there is also a notes field for what was discussed and agreed.
+  </Step>
+  <Step title="Attach evidence">
+    Add photos or documents under **Attachments** — taken with the camera or uploaded from the phone.
+  </Step>
+  <Step title="Finalise and sign">
+    Tap **Finalize Report** and hand the phone to the customer to sign. The report is then locked, shows its signing date, and the job carries a **Completed** badge in the day view.
+  </Step>
+</Steps>
+
+## Related Topics
+
+<CardGroup cols={3}>
+  <Card title="Documentation" icon="camera" href="/uk/field-app/documentation">
+    Photos, shared materials and documents, and project notes.
+  </Card>
+
+  <Card title="Installation & Handover" icon="clipboard-check" href="/uk/installation/handover">
+    How the office prepares and tracks installation and handover in autarc Pro.
+  </Card>
+
+  <Card title="Offline Mode" icon="wifi-slash" href="/uk/field-app/offline-mode">
+    Protocols can be filled in and signed without a connection.
+  </Card>
+</CardGroup>

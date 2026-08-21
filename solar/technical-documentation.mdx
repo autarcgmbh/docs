@@ -1,0 +1,50 @@
+---
+title: "Technical Documentation for Your PV Planning"
+sidebarTitle: "Technical Docs"
+description: "Generate the technical document set for a PV installation — circuit diagram, string plan, panel layout, and CAD export — straight from your planning."
+---
+
+Once the solar design stands, the installation team, the grid operator, and the customer's file all need drawings. autarc generates the technical document set directly from the planning, so the documents always describe the system you actually designed — and update when the design changes.
+
+You need a project with a solar planning first — see [Module Layout](/solar/module-layout).
+
+## Where to Find It
+
+Open **Projects** in the sidebar, select the project, and click **Technical Documentation**. The documents belong to one solar planning — if the project has several designs, you work on the documents of the selected one. Switch freely between the documents; there is no fixed order.
+
+{/* screenshot: app=pro route=/projects/:projectId/technical-documentation/:planningId/circuit-diagram name=technical-documentation alt="The technical documentation area with the circuit diagram open and the document picker visible" */}
+
+<Note>
+  Which documents you see depends on your company's country. Companies in France currently get the circuit diagram and the shade report.
+</Note>
+
+## Circuit Diagram
+
+The circuit diagram is a drawing surface for the electrical layout of the installation. Click **Solar import** to bring the panels, inverters, and batteries in from the solar plan, then complete the picture from the palette — protection devices, meters, isolators, the grid connection, consumers such as heat pumps and wallboxes, and more, grouped by category. Use the connect mode to wire elements together, double-click to rename, and label freely.
+
+- **Templates** — save a finished diagram as a template and reuse it on the next project with a similar setup.
+- **Download PDF** — export the diagram, including its legend, for the project file.
+- For companies in the UK, the diagram includes the G99-specific elements needed for grid-connection paperwork.
+
+## String Plan
+
+The string plan documents the stringing you created in the planning: which panels belong to which string, per roof, in the string colours from the design. Add text notes where the installer needs them and click **Download PDF**. The planning needs panels and strings first — see [string planning](/solar/module-layout).
+
+## Panel Layout Plan
+
+The panel layout plan shows the panel positions on each roof — for a single roof or all roofs together — and lets you add measurements and notes before downloading the PDF. It is the drawing the team on the roof works from.
+
+{/* screenshot: app=pro route=/projects/:projectId/technical-documentation/:planningId/panel-layout name=panel-layout-plan alt="The panel layout plan showing panel positions with measurements" */}
+
+## CAD Export
+
+The CAD view turns the planning geometry into a technical drawing you can hand to engineers and architects: click **Download DXF** to export it in the DXF format that CAD applications read.
+
+## Shade Report
+
+The shade report is the customer-facing summary of the [shading analysis](/solar/shading-analysis): installed capacity, yearly production, and specific yield; shading losses per array; sun availability month by month; the losses attributable to each shading object; sunpath diagrams including the horizon; and site views with the panel-shading and irradiance overlays. Download it as a PDF to document why the layout is what it is.
+
+## Good to Know
+
+- Every document is generated from the planning — if a document looks empty, open the planning and add what is missing (panels for the string plan and panel layout, geometry for the CAD export).
+- The downloads are standard PDF and DXF files, so they attach cleanly to emails, the project's [documents](/administration/documents), and grid-operator applications.

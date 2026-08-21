@@ -1,0 +1,65 @@
+---
+title: "MCS Heat Load Calculation in autarc"
+sidebarTitle: "Heat Loss"
+description: "Calculate room-by-room heat loss to MCS methodology in autarc — EPC lookup, U-values, and the heat report your compliance pack needs."
+---
+
+The MCS heat loss survey is the heart of a UK heat pump project in autarc: a guided, four-step calculation that produces a room-by-room heat loss figure and the **MCS Heat Loss Report**. The calculation is performed in compliance with BS EN 12831 (UK National Annex) and the standards laid out in the Microgeneration Certification Scheme.
+
+**Prerequisites:** a project with the property's address (including postcode), and heating planning access on your plan — projects can also be unlocked individually.
+
+To start, open the project, go to the **Survey & Design** tab, and open the **MCS Heat Loss Survey** card in the **Heating** section. A progress bar guides you through the four steps.
+
+## Start From the EPC
+
+autarc looks up the property's EPC automatically using its UPRN (Unique Property Reference Number). If no UPRN is set on the project yet, use the **Find UPRN By Postcode** dialogue to pick the property from the list for its postcode — or attach the EPC manually using the certificate link from GOV.UK.
+
+Once the EPC is found, autarc shows the data it identified — building details and the features in the property with their ratings. Click **Populate project with matched data** to pre-fill the survey with the matched values. Everything stays editable; the EPC is a starting point, not a constraint.
+
+{/* screenshot: app=pro route=/projects/:projectId/mcs-heatload/building name=uk-mcs-building-data alt="The Building Data step of the MCS heat loss survey with EPC data available to populate" */}
+
+## The Four Steps
+
+<Steps>
+  <Step title="Building Data">
+    The building and heating basics: building type and age, number of residents, location exposure, and soil type. For airtightness you can record a blower-door test result, or describe the draught-proofing (share of draught-proofed windows, whether the main door has a draught lobby). Advanced settings let you adjust the thermal bridging allowances.
+  </Step>
+  <Step title="Components">
+    Set the central U-values used across the building — outer walls, roof, floors, windows, and doors. For each element you can pick a predefined material, fall back on the building age class, enter a U-value directly, or build it up from the layer structure. Where the EPC recorded a material, autarc uses it when you haven't set your own. This step is also where you define the **heating circuits** — the radiator, underfloor, and electric circuits that emitters are assigned to later.
+  </Step>
+  <Step title="Room Survey">
+    Add the rooms floor by floor — scan them with the LiDAR sensor of an iPhone or iPad (see [room scanning](/uk/heating/room-scanning)) or enter them manually. For each room you record its type (which sets the design temperature and air-change assumptions), its dimensions and surfaces, and the existing emitters with their heating circuit. Rooms with missing data are flagged so you can see exactly what's left.
+  </Step>
+  <Step title="Conclusion">
+    autarc checks the survey, lists anything worth reviewing, and — once you've acknowledged the hints — creates the report.
+  </Step>
+</Steps>
+
+## The MCS Heat Loss Report
+
+The finished report is a PDF you can tailor before downloading or sending. In the report dialogue you choose the title, language, and cover image, and select which sections to include:
+
+- **Material details** — the U-values and construction assumptions used
+- **Heat loss by element** — walls, windows, roof, floors, and ventilation
+- **Heat loss by room (summary)** and **Heat loss by room (detailed)**
+- **Heat loss by floor & floor plans**
+- **Heat pump design** — the proposed unit and its capacity at design conditions
+- **Proposed emitter changes** — from [emitter sizing](/uk/heating/emitter-sizing)
+- **Sound assessment** — from the [heat pump details](/uk/heating/heating-design)
+
+You can download the PDF or share it by email straight from the project — to the customer's address on file, plus any additional recipients, with your own subject and message.
+
+{/* screenshot: app=pro route=/projects/:projectId/mcs-heatload/summary name=uk-mcs-report-summary alt="The Conclusion step with the report checks passed and the MCS Heat Loss Report ready to create" */}
+
+## What the Calculation Unlocks
+
+The completed heat loss survey feeds the rest of the project:
+
+- [Emitter sizing & hydraulic balancing](/uk/heating/emitter-sizing) uses the room-by-room loads to check every radiator.
+- The **BUS voucher application** on the [Installation tab](/uk/installation/handover) only unlocks once the MCS calculation is complete and an MCS-certified heat pump is recorded.
+- The report itself is a required document in the [handover pack](/uk/installation/handover).
+- The project's **Overview** tab shows the total heat loss, average heat load, and heat loss by element at a glance.
+
+<Tip>
+  Not ready for a full survey yet? A [heat loss estimate](/uk/heating/estimate) gives the customer an early figure from the EPC alone — the full MCS survey then replaces it once you've surveyed the property.
+</Tip>

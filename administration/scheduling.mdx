@@ -1,0 +1,80 @@
+---
+title: "Jobs: Schedule Your Team's Field Work in autarc"
+sidebarTitle: "Jobs & Scheduling"
+description: "Plan maintenance visits, repairs, and consultations on autarc's jobs timeline — assign team members, avoid overlaps, and send the schedule to the Field App."
+---
+
+Jobs is autarc's scheduling board for field work. Every visit — a consultation, a maintenance appointment, a repair, or an emergency call-out — is a job that you assign to one or more team members with a specific time slot. Open **Jobs** in the sidebar to see your whole team's day on one visual timeline.
+
+<Note>
+  Jobs may not yet be switched on for every company. If you don't see **Jobs** in your sidebar, contact autarc support.
+</Note>
+
+## The Jobs Page at a Glance
+
+The page has two sections:
+
+- **Pending Jobs** (top) — a scrollable row of job cards, showing unscheduled jobs by default. Filter by **Status** (Unscheduled, Scheduled, Completed), **Team Member**, **Type**, and **Date** (this week, next week, this month, next month). Cards are colour-coded by job type.
+- **Timeline** (bottom) — a Gantt-style day planner with one row per team member, showing hours across the day. Besides jobs, it also shows **installation periods** from your projects (read-only — clicking one opens the project), **absences** recorded in time tracking, and **public holidays**, so you never schedule someone who isn't available. A vertical line marks the current time.
+
+{/* screenshot: app=pro route=/jobs name=jobs-board alt="The Jobs page with the pending jobs carousel above the team timeline" */}
+
+## Job Types
+
+Every job has a type, which sets the colour of its card and timeline block: **Consultation**, **Maintenance**, **Repair**, **Emergency**, **Complaint**, or **Other**. You can override the colour per job if you want to highlight something specific.
+
+## Creating a Job
+
+<Steps>
+  <Step title="Open the job form">
+    Click **Create** in the top-right corner — or click directly on the timeline at the time and row you want, and the form opens with that time slot and team member pre-filled.
+  </Step>
+  <Step title="Fill in the details">
+    Give the job a **Title**, pick the **Job Type**, and set the **Start Time** and **End Time** (or mark it as a full-day job). Optionally add a **Description**, link a **Customer** and **Project**, name a **Contact Person**, and set the **Address** — one click copies the customer's address.
+  </Step>
+  <Step title="Assign your team">
+    Select one or more employees under **Assigned employees**. You can also assign a whole team at once, which adds every member of that team.
+  </Step>
+  <Step title="Save">
+    The job appears on the timeline — or, if it has no date yet, in the pending jobs row, ready to be scheduled later.
+  </Step>
+</Steps>
+
+<Tip>
+  For recurring kinds of work, create job templates under **Settings → Templates → Job Templates**. A template pre-fills the title, job type, description, and assigned colleagues — pick it from **From Template** in the job form and only the time slot is left to set.
+</Tip>
+
+## Scheduling by Drag-and-Drop
+
+- **Schedule** — drag a card from the pending jobs row onto the timeline. Dropping it on a team member's row at a time assigns and schedules it in one move.
+- **Reschedule** — drag a job block along the timeline to a new time, or onto a different row to reassign it.
+- **Unschedule** — drag a job block upwards into the **Drop here to unschedule** zone. It loses its date and assignment and returns to the pending list.
+
+{/* screenshot: app=pro route=/jobs name=jobs-drag-schedule alt="Dragging a pending job card onto a team member's row on the timeline" */}
+
+## Overlap Warnings
+
+When a team member has two assignments at the same time, a warning badge appears next to their name, and the affected job shows a warning banner when you open it — click the banner to jump to the conflicting job. autarc also warns you if you try to assign the same person to a job twice.
+
+## Job Details and Reports
+
+Click any job to open its side panel:
+
+- **Job details** — description, customer (with a link to their record), address with a map, contact person, dates, and assigned team members.
+- **Report** — reports your field workers submit on site, including the materials and services used with quantities, any report documents, and the customer's signature. From a report you can create an invoice directly — see [Invoices](/administration/invoices).
+
+## Jobs in the Field App
+
+Jobs assigned to your field workers appear in their [daily planning](/field-app/daily-planning) in the Field App, with the address, contact person, and job details to hand. After the visit, they complete a job report on site and have the customer sign it — see [protocols and reports](/field-app/protocols). The signed report lands in the job's **Report** tab for the office automatically.
+
+## Related Pages
+
+<CardGroup cols={2}>
+  <Card title="Time Tracking" href="/administration/time-tracking">
+    Absences recorded here appear as blocked time on the Jobs timeline.
+  </Card>
+
+  <Card title="Maintenance Contracts" href="/administration/maintenance-contracts">
+    Recurring service agreements schedule their visits as jobs automatically.
+  </Card>
+</CardGroup>

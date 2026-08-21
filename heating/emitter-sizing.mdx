@@ -1,0 +1,62 @@
+---
+title: "Emitter Sizing: Radiators and Underfloor Heating"
+sidebarTitle: "Emitter Sizing"
+description: "Check every room's heating surfaces against its heat load — size radiators and underfloor heating for low flow temperatures in autarc."
+---
+
+A correctly sized heat pump still fails the customer if the heating surfaces cannot deliver the heat into the rooms. Radiators sized for a gas boiler at 70 °C often cannot cover the room's heat load at the lower flow temperatures a heat pump runs efficiently at. autarc's emitter sizing shows, room by room, whether each existing emitter is sufficient at your target flow temperature — and helps you pick replacements where it is not.
+
+You need a completed room-by-room data collection first: the tables only become available once the [heat loss calculation](/heating/heat-loss-calculation) rooms are complete. Open **Projects**, select the project, go to **Survey & Design** and open **Emitter Sizing & Hydraulic Balancing**.
+
+{/* screenshot: app=pro route=/projects/:projectId/system-optimisation name=emitter-sizing-heating-surface-table alt="The heating surface table listing emitters per room with output and status" */}
+
+## Recording the Emitters
+
+Emitters are recorded per room during the room survey — click **Add heating surface** in a room and describe the emitter: flat panel, steel / cast iron, tubular / column, bathroom or valve emitters, convectors, electric emitters, or floor heating. For panel radiators you can pick manufacturer and model, or enter type, height and length manually; autarc determines the standard output from these properties.
+
+For underfloor heating you enter the floor heating type and area. Enable **Expert settings** to refine the output calculation with the actual construction: floor covering, cover thickness, laying distance and pipe outer diameter.
+
+<Tip>
+  With the emitter detection add-on (a paid add-on with a free trial), autarc detects emitters automatically during a [room scan](/heating/room-scanning), including their type and dimensions — no manual measuring.
+</Tip>
+
+## The Heating Surface Table
+
+The **Heating Surface** section lists every water-based emitter, grouped by heating circuit. For each circuit you set the flow and return temperature — the whole table recalculates instantly, so you can try out what a lower flow temperature would mean for the building.
+
+Each row compares the emitter's output at the selected temperatures with the room's heat load:
+
+| Column | What it tells you |
+| --- | --- |
+| **Room / Floor** | Where the emitter sits, with its share of the room's heat load |
+| **Heating surface** | The emitter's type and dimensions |
+| **Standard output** | The emitter's rated output (75/65 °C) |
+| **Performance difference / Q-IST** | Whether the output at your flow/return temperatures covers the room's heat load — the number to watch |
+
+Give every emitter a status: **Keep**, **Remove** or **Add**. This records your plan for the installation and feeds the planning report.
+
+## Replacing and Adding Emitters
+
+Where an emitter falls short, click **Replace** on its row. autarc's assistant suggests matching emitters sized for your selected flow and return temperatures, and you can filter for the same height and length so the replacement fits the existing pipework and niche. You can also duplicate an emitter, restore a replaced one to the original, or jump straight to the room to edit its data.
+
+To add a completely new heating surface — for example underfloor heating in a renovated bathroom — add it in the room survey and give it the status **Add**.
+
+{/* screenshot: app=pro route=/projects/:projectId/system-optimisation name=emitter-sizing-replace-dialog alt="The Replace Emitter dialog suggesting matching emitters for the selected flow temperature" */}
+
+## Electric Emitters
+
+Electric emitters get their own **Electric Emitter** table, since they do not take part in the water-based circuits or hydraulic balancing. The table checks their output against the room heat loads in the same way. Keep in mind that a room fully covered by electric emitters reduces the load on the heat pump system — autarc points this out where it affects other calculations.
+
+## Where the Results Go
+
+The emitter statuses and the chosen flow and return temperatures carry through the rest of the planning:
+
+- The **Hydraulic Balancing** section on the same page calculates flow rates and valve settings from them — see [hydraulic balancing](/heating/hydraulic-balancing).
+- The flow temperature you validated here is the one to plan the heat pump with in [heating design](/heating/heating-design).
+- The heating surface plan appears in the planning report alongside heat load and hydraulic balancing.
+
+## Tips
+
+- Work through the building at the lowest flow temperature you can: every degree less improves the heat pump's efficiency. Replace the few emitters that block a lower temperature rather than raising it for the whole building.
+- Bathroom emitters are an exception — changing the flow and return temperature does not affect their maximum output in the table.
+- If a heating circuit mixes floor heating and radiators, autarc flags it: the two emitter types need different temperatures and should sit on separate circuits.

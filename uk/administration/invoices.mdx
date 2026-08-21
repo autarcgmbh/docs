@@ -1,0 +1,105 @@
+---
+title: "Invoicing in autarc: From Offer to Paid"
+sidebarTitle: "Invoices"
+description: "Create invoices from accepted offers or from scratch — partial and final invoices, credit notes, statuses, and PDF dispatch to your customer."
+---
+
+Create and manage your outgoing invoices in autarc — generated from an accepted offer or written from scratch — and keep track of what's been paid, what's pending, and what's overdue. An incoming-invoices inbox also lets you collect and review supplier invoices in the same place.
+
+## Where to Find Your Invoices
+
+Click **Invoices** in the sidebar. Two tabs separate **Outgoing Invoices** (the invoices you send) from **Incoming Invoices** (supplier invoices you receive). Inside a project, the **Invoices** tab shows the same split for that project only.
+
+A dashboard above the outgoing list sums up **Total**, **Paid**, **Pending**, and **Overdue** amounts at a glance.
+
+{/* screenshot: app=pro route=/invoices name=uk-invoices-list alt="The outgoing invoices list with status badges and the totals dashboard" */}
+
+## Create an Invoice
+
+**From an accepted offer** — the usual route. When you set an offer to Accepted, autarc asks whether to create an invoice right away. You can also use the offer's three-dot menu at any time: **Convert to Invoice** copies all items into a new invoice; the original offer stays unchanged.
+
+**From scratch** — click **Create** on the Outgoing Invoices tab and select a customer (a project is optional). The invoice opens in the same editor as offers: form on the left, live PDF preview on the right, changes saved automatically. Add items from your [product catalogue](/uk/administration/products) or as custom entries, or apply an existing offer's positions via **Apply proposal**.
+
+Useful fields beyond the items:
+
+- **Payment term** and **Payable until** — when payment is due.
+- **Cash discount** — offer a percentage off for early payment within a set discount period.
+- **Personalisation** — cover letter, concluding remarks, and display options, just like on offers.
+
+## Partial and Final Invoices
+
+Bill a project in instalments against an accepted offer:
+
+<Steps>
+  <Step title="Create the first partial invoice">
+    On the accepted offer, choose **Convert to Partial Invoice** and enter the percentage to bill upfront. Alternatively, set the **Invoice Type** to **Partial Invoice** in the invoice's details and select the **Source Proposal**. The source offer is locked while partial invoices exist.
+  </Step>
+  <Step title="Bill the next instalments">
+    On a partial invoice, choose **Create Following Partial Invoice** and enter the next percentage. autarc tracks how much of the offer has been invoiced and how much remains.
+  </Step>
+  <Step title="Close out with the final invoice">
+    **Create Final Invoice** bills the full scope and automatically deducts the previous payments. Use **View invoice overview** at any point to see all invoices in the chain, their percentages, and the remaining amount.
+  </Step>
+</Steps>
+
+## Finalise, Send and Get Paid
+
+A new invoice carries a **Draft** number. Clicking **Finalize** assigns the real invoice number from your numbering sequence and locks the document — positions and customer information can no longer change. You need to be online to finalise.
+
+Then click **Send** to e-mail the PDF to the customer (with optional Cc/Bcc and a follow-up task), or **Download PDF** to send it yourself.
+
+| Status | Meaning |
+| --- | --- |
+| In Progress | Draft, still editable |
+| Finalized | Number assigned, document locked |
+| Sent | E-mailed to the customer |
+| Paid | Full payment received |
+| Partially Paid | Part of the amount received |
+| Overdue | The payment deadline has passed |
+| Canceled | The invoice was voided |
+
+Click the status badge in the list to change a status, and use **Record payment** to log what was received — including applying the cash discount and the payment date.
+
+{/* screenshot: app=pro route=/invoices/:invoiceId name=uk-invoice-editor alt="The invoice editor showing invoice details, items, and the live PDF preview" */}
+
+### Payment Reminders
+
+For overdue invoices, click **Send reminder** and pick the level: **1st Reminder**, **2nd Reminder**, or **3rd Reminder (Final Notice)**. Each level comes with a ready-made e-mail you can adjust before sending, and the reminder history is stored on the invoice. Customise the default texts under **Settings → Dunning Templates**.
+
+## Credit Notes
+
+To refund or correct an issued invoice, open its three-dot menu and choose **Create Credit Note**. Select all line items for a **Full Credit Note** or only some for a **Partial Credit Note**, and record the reason. Credit notes get their own numbering sequence and reference the original invoice.
+
+## Void or Delete an Invoice
+
+- **Void** cancels a finalised invoice; its number is retired and the document is closed. Use **Activate** to restore a voided invoice.
+- **Delete** removes a draft entirely. An invoice that other partial or final invoices depend on can't be deleted until the dependent invoices are removed first.
+
+## Incoming Invoices
+
+The **Incoming Invoices** tab is your inbox for supplier invoices:
+
+- **Upload** a PDF and autarc reads the supplier, invoice number, date, and amount automatically — you just review and correct.
+- Invoices land in **To Review** until someone confirms the check.
+- Track the **Payment Status** (Open or Paid) and classify the document (invoice, down payment, credit note, correction).
+- **Cost Assignment** allocates the amount to one or more projects or jobs, so project costs stay accurate.
+
+A dashboard shows totals for paid, open, unreviewed, and unallocated incoming invoices.
+
+## Exports and Accounting
+
+Export outgoing invoices as a CSV or a ZIP of PDFs for your accountant. See the [accounting integrations](/uk/integrations/accounting) for keeping your accounting software in sync.
+
+## Settings
+
+Under **Settings → Proposals & Invoices** you'll find the **Numbering** tab (prefix, suffix, and next number for invoices and credit notes), default document texts, and **Payment Methods**.
+
+<CardGroup cols={2}>
+  <Card title="Offer Tool" icon="file-signature" href="/uk/administration/offer-tool">
+    Create the offers your invoices are based on.
+  </Card>
+
+  <Card title="Project Management" icon="folder-open" href="/uk/administration/project-management">
+    Invoices are linked to projects and count towards project finances.
+  </Card>
+</CardGroup>
